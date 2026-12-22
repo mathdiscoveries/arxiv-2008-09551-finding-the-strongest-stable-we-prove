@@ -33,7 +33,7 @@ sources:
     location: "https://arxiv.org/abs/2008.09551"
     relationship: background
     author_endorsement: n/a
-    note: "Quart. J. Mech. Appl. Math. 74 (2021), no. 2 (arXiv:2008.09551v2, Zbl 1502.74083); originating posing paper defining eq. (2.11) and conjecturing eqs. (3.12)-(3.13). Note: arXiv abstract metadata uses 'weightless' while the PDF and journal use 'massless'; Section 4.2 prints '1.0776' for '10.776'."
+    note: "Quart. J. Mech. Appl. Math. 74 (2021), no. 2 (arXiv:2008.09551v2, Zbl 1502.74083); originating posing paper defining eq. (2.11), deriving the n = 1 critical load kappa_0 and the n = 2 optimal first-mass site alpha_1* = kappa_0/(kappa_0 + pi) (eq. (3.9)), and conjecturing eqs. (3.12)-(3.13); this package formalizes the n = 1 and n = 2 cases as antecedents and proves the exact n = 3 supremum. Note: arXiv abstract metadata uses 'weightless' while the PDF and journal use 'massless'; Section 4.2 prints '1.0776' for '10.776'."
   - title: "The strongest stable massless column with a follower load and relocatable masses"
     authors:
       - "Oleg N. Kirillov"

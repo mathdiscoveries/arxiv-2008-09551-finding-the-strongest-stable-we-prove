@@ -64,7 +64,7 @@ $$\kappa_{\mathrm{crit}}^{\alpha, \beta} := \sup\Bigl\{\tilde{\kappa} \ge 0 : (\
 and the supremal critical load for $n$ concentrated masses by
 $$\kappa^*(n) := \sup_{(\alpha, \beta) \in \mathcal{P}_n} \kappa_{\mathrm{crit}}^{\alpha, \beta}.$$
 
-*Convention scope:* Throughout, stability is defined by the Section 2 physical rule requiring strictly positive active eigenvalues on $(0, \tilde{\kappa})$, and is distinct from Kirillov–Overton's Section 4 numerical relaxation $\max_k \operatorname{Re}\sqrt{-\lambda_k} = 0$, which permits zero eigenvalues even at interior configurations. All results below also hold identically if semisimplicity at isolated multiple-eigenvalue loads is dropped while retaining strict positivity $\lambda_k > 0$ of active eigenvalues.
+*Convention scope:* Throughout, stability is defined by the Section 2 physical rule requiring strictly positive active eigenvalues on $(0, \tilde{\kappa})$, and is distinct from Kirillov–Overton's Section 4 numerical relaxation $\max_k \operatorname{Re}\sqrt{-\lambda_k} = 0$, which permits zero eigenvalues even at interior configurations. Every compared statement in `Challenge.lean` requires semisimplicity, and this package makes no claim about the weaker convention that drops semisimplicity at multiple-eigenvalue loads.
 
 ### 3. Banded Matrices and Variational Space
 

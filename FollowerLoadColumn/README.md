@@ -1,7 +1,7 @@
 # FollowerLoadColumn Module Guide
 
 - `Defs.lean`: Core definitions (`Delta1`, `kappaRoot`, `kappa0`, `alphaStar`, `IsAdmissible`, `IsInterior`, `deltaMat`, `influenceMat`, `elemSymm`, `IsStableMatrix`, `IsReducedConfig`, `IsActiveStable`, `kappaCritStrict`, `kappaCritActive`, `kappaStarInterior`, `kappaStarStrict`, `kappaStarActive`, `pFun`, `qFun`, `prevNode`, `lastNode`, `gapVec`, `prefixSum`, `tridiagT`, `lowerBanded`, `upperBanded`, `InVariationalSpace`, `quadForm`).
-- `Spec.lean`: Frozen specification module matching `Challenge.lean`.
+- `Spec.lean` (not shipped in this standalone package): the statement-first specification module against which the archived `receipt.json` was produced. The top-level `Challenge.lean` restates its 28 definitions and 8 compared theorem statements (identical after removing comments and layout), and `comparator.json` configures Palomar's Comparator to compare `Solution.lean` against `Challenge.lean`.
 - `Sanity.lean`: Affirmative/negative calibration tests covering all 28 surface definitions plus canonical non-vacuity and outer-binder witnesses for quantified main theorems.
 - `Roots.lean`: Existence, uniqueness, sign structure, and strict monotonicity of roots `κ_m` of `Δ₁(x) = sin x - x cos x`, plus properties of `pFun`, `qFun`, and `auxB`.
 - `Spectral.lean`: Characteristic polynomial rescaling, Cauchy–Binet formula for `elemSymm (A * diag μ) k`, distinct positive real root stability criterion, and critical-load helpers.
