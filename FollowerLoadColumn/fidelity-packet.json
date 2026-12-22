@@ -1,0 +1,500 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.Delta1",
+      "type": "ℝ → ℝ",
+      "value": "fun (x : ℝ) => Real.sin x - x * Real.cos x"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.InVariationalSpace",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (ℝ → ℝ) → (ℝ → ℝ) → Prop",
+      "value": "fun {n : ℕ} (x : Fin n → ℝ) (w w' : ℝ → ℝ) =>\n  MeasureTheory.MemLp w' 2 (MeasureTheory.volume.restrict (Set.Ioc 0 (FollowerLoadColumn.lastNode x))) ∧\n    (∀ ξ ∈ Set.Icc 0 (FollowerLoadColumn.lastNode x), w ξ = ∫ (t : ℝ) in 0..ξ, w' t) ∧\n      ∀ (j : Fin n), ∫ (ξ : ℝ) in FollowerLoadColumn.prevNode x j..x j, w ξ = 0"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.IsActiveStable",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → ℝ → Prop",
+      "value": "fun {n : ℕ} (α β : Fin n → ℝ) (κ : ℝ) =>\n  ∃ (m : ℕ) (αr : Fin m → ℝ) (βr : Fin m → ℝ) (s : ℝ),\n    FollowerLoadColumn.IsReducedConfig α β αr βr s ∧\n      FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat αr βr κ)"
+    },
+    {
+      "equations": [
+        {
+          "name": "FollowerLoadColumn.IsAdmissible.eq_1",
+          "statement": "∀ {n : ℕ} (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β = (Monotone α ∧ (∀ (i : Fin n), 0 ≤ α i ∧ α i ≤ 1) ∧ (∀ (i : Fin n), (↑i : ℕ) + 1 = n → α i = 1 ∧ β i = Real.pi / 4) ∧ ∀ (i : Fin n), (↑i : ℕ) + 1 < n → 0 ≤ β i ∧ β i < Real.pi / 2)"
+        }
+      ],
+      "kind": "def",
+      "name": "FollowerLoadColumn.IsAdmissible",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → Prop",
+      "value": "fun {n : ℕ} (α β : Fin n → ℝ) =>\n  Monotone α ∧\n    (∀ (i : Fin n), 0 ≤ α i ∧ α i ≤ 1) ∧\n      (∀ (i : Fin n), ↑i + 1 = n → α i = 1 ∧ β i = Real.pi / 4) ∧\n        ∀ (i : Fin n), ↑i + 1 < n → 0 ≤ β i ∧ β i < Real.pi / 2",
+      "value_typed": "fun {n : ℕ} (α β : Fin n → ℝ) =>\n  Monotone α ∧\n    (∀ (i : Fin n), 0 ≤ α i ∧ α i ≤ 1) ∧\n      (∀ (i : Fin n), (↑i : ℕ) + 1 = n → α i = 1 ∧ β i = Real.pi / 4) ∧\n        ∀ (i : Fin n), (↑i : ℕ) + 1 < n → 0 ≤ β i ∧ β i < Real.pi / 2"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.IsInterior",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → Prop",
+      "value": "fun {n : ℕ} (α β : Fin n → ℝ) =>\n  StrictMono α ∧\n    (∀ (i : Fin n), 0 < α i ∧ α i ≤ 1) ∧\n      (∀ (i : Fin n), ↑i + 1 = n → α i = 1 ∧ β i = Real.pi / 4) ∧\n        ∀ (i : Fin n), ↑i + 1 < n → 0 < β i ∧ β i < Real.pi / 2",
+      "value_typed": "fun {n : ℕ} (α β : Fin n → ℝ) =>\n  StrictMono α ∧\n    (∀ (i : Fin n), 0 < α i ∧ α i ≤ 1) ∧\n      (∀ (i : Fin n), (↑i : ℕ) + 1 = n → α i = 1 ∧ β i = Real.pi / 4) ∧\n        ∀ (i : Fin n), (↑i : ℕ) + 1 < n → 0 < β i ∧ β i < Real.pi / 2"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.IsReducedConfig",
+      "type": "{n m : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → (Fin m → ℝ) → (Fin m → ℝ) → ℝ → Prop",
+      "value": "fun {n m : ℕ} (α β : Fin n → ℝ) (αr βr : Fin m → ℝ) (s : ℝ) =>\n  FollowerLoadColumn.IsInterior αr βr ∧\n    1 ≤ s ∧\n      Finset.image αr Finset.univ = Finset.image α {i : Fin n | 0 < α i ∧ 0 < Real.tan (β i)} ∧\n        ∀ (r : Fin m), s * Real.tan (βr r) = ∑ i : Fin n with α i = αr r ∧ 0 < Real.tan (β i), Real.tan (β i)"
+    },
+    {
+      "equations": [
+        {
+          "name": "FollowerLoadColumn.IsStableMatrix.eq_1",
+          "statement": "∀ {n : ℕ} (M : Matrix (Fin n) (Fin n) ℝ), FollowerLoadColumn.IsStableMatrix M = ((∀ (z : ℂ), (Polynomial.aeval z : Polynomial ℝ → ℂ) M.charpoly = 0 → z.im = 0 ∧ 0 < z.re) ∧ ∀ (z : ℂ), (((Matrix.toLin' : Matrix (Fin n) (Fin n) ℂ → (Fin n → ℂ) →ₗ[ℂ] Fin n → ℂ) (M.map Complex.ofReal) - z • LinearMap.id) ^ 2).ker ≤ ((Matrix.toLin' : Matrix (Fin n) (Fin n) ℂ → (Fin n → ℂ) →ₗ[ℂ] Fin n → ℂ) (M.map Complex.ofReal) - z • LinearMap.id).ker)"
+        }
+      ],
+      "kind": "def",
+      "name": "FollowerLoadColumn.IsStableMatrix",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℝ → Prop",
+      "value": "fun {n : ℕ} (M : Matrix (Fin n) (Fin n) ℝ) =>\n  (∀ (z : ℂ), (Polynomial.aeval z) M.charpoly = 0 → z.im = 0 ∧ 0 < z.re) ∧\n    ∀ (z : ℂ),\n      ((Matrix.toLin' (M.map Complex.ofReal) - z • LinearMap.id) ^ 2).ker ≤\n        (Matrix.toLin' (M.map Complex.ofReal) - z • LinearMap.id).ker",
+      "value_typed": "fun {n : ℕ} (M : Matrix (Fin n) (Fin n) ℝ) =>\n  (∀ (z : ℂ), (Polynomial.aeval z : Polynomial ℝ → ℂ) M.charpoly = 0 → z.im = 0 ∧ 0 < z.re) ∧\n    ∀ (z : ℂ),\n      (((Matrix.toLin' : Matrix (Fin n) (Fin n) ℂ → (Fin n → ℂ) →ₗ[ℂ] Fin n → ℂ) (M.map Complex.ofReal) -\n              z • LinearMap.id) ^\n            2).ker ≤\n        ((Matrix.toLin' : Matrix (Fin n) (Fin n) ℂ → (Fin n → ℂ) →ₗ[ℂ] Fin n → ℂ) (M.map Complex.ofReal) -\n            z • LinearMap.id).ker"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "FollowerLoadColumn.alphaStar",
+      "type": "(n : ℕ) → Fin n → ℝ",
+      "value": "fun (n : ℕ) (i : Fin n) =>\n  (FollowerLoadColumn.kappa0 + ↑↑i * Real.pi) / (FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)",
+      "value_typed": "fun (n : ℕ) (i : Fin n) =>\n  (FollowerLoadColumn.kappa0 + (↑(↑i : ℕ) : ℝ) * Real.pi) / (FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi)"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.deltaMat",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ",
+      "value": "fun {n : ℕ} (x : Fin n → ℝ) =>\n  Matrix.of fun (i j : Fin n) =>\n    if i ≤ j then Real.sin (x j) - x i * Real.cos (x j) + Real.sin (x i - x j)\n    else Real.sin (x j) - x j + x i * (1 - Real.cos (x j))",
+      "value_typed": "fun {n : ℕ} (x : Fin n → ℝ) =>\n  (Matrix.of : (Fin n → Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ) fun (i j : Fin n) =>\n    if i ≤ j then Real.sin (x j) - x i * Real.cos (x j) + Real.sin (x i - x j)\n    else Real.sin (x j) - x j + x i * (1 - Real.cos (x j))"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.elemSymm",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℝ → ℕ → ℝ",
+      "value": "fun {n : ℕ} (M : Matrix (Fin n) (Fin n) ℝ) (k : ℕ) => (-1) ^ k * M.charpoly.coeff (n - k)",
+      "value_typed": "fun {n : ℕ} (M : Matrix (Fin n) (Fin n) ℝ) (k : ℕ) => (-1) ^ k * (M.charpoly.coeff : ℕ → ℝ) (n - k)"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.gapVec",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Fin n → ℝ",
+      "value": "fun {n : ℕ} (x : Fin n → ℝ) (i : Fin n) => x i - FollowerLoadColumn.prevNode x i"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.influenceMat",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → ℝ → Matrix (Fin n) (Fin n) ℝ",
+      "value": "fun {n : ℕ} (α β : Fin n → ℝ) (κ : ℝ) =>\n  (FollowerLoadColumn.deltaMat fun (i : Fin n) => κ * α i) * Matrix.diagonal fun (i : Fin n) => Real.tan (β i)"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.kappa0",
+      "type": "ℝ",
+      "value": "FollowerLoadColumn.kappaRoot 0"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.kappaCritActive",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (α β : Fin n → ℝ) =>\n  sSup {t : ℝ | 0 ≤ t ∧ ∀ (κ : ℝ), 0 < κ → κ < t → FollowerLoadColumn.IsActiveStable α β κ}"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.kappaCritStrict",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (α β : Fin n → ℝ) =>\n  sSup\n    {t : ℝ |\n      0 ≤ t ∧ ∀ (κ : ℝ), 0 < κ → κ < t → FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat α β κ)}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "FollowerLoadColumn.kappaRoot.eq_1",
+          "statement": "∀ (m : ℕ), FollowerLoadColumn.kappaRoot m = sInf {x : ℝ | ((↑(m + 1) : ℝ) * Real.pi < x ∧ x < ((↑m : ℝ) + 3 / 2) * Real.pi) ∧ FollowerLoadColumn.Delta1 x = 0}"
+        }
+      ],
+      "kind": "def",
+      "name": "FollowerLoadColumn.kappaRoot",
+      "type": "ℕ → ℝ",
+      "value": "fun (m : ℕ) => sInf {x : ℝ | (↑(m + 1) * Real.pi < x ∧ x < (↑m + 3 / 2) * Real.pi) ∧ FollowerLoadColumn.Delta1 x = 0}",
+      "value_typed": "fun (m : ℕ) =>\n  sInf {x : ℝ | ((↑(m + 1) : ℝ) * Real.pi < x ∧ x < ((↑m : ℝ) + 3 / 2) * Real.pi) ∧ FollowerLoadColumn.Delta1 x = 0}"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.kappaStarActive",
+      "type": "ℕ → ℝ",
+      "value": "fun (n : ℕ) =>\n  sSup\n    {c : ℝ |\n      ∃ (α : Fin n → ℝ) (β : Fin n → ℝ),\n        FollowerLoadColumn.IsAdmissible α β ∧ c = FollowerLoadColumn.kappaCritActive α β}"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.kappaStarInterior",
+      "type": "ℕ → ℝ",
+      "value": "fun (n : ℕ) =>\n  sSup\n    {c : ℝ |\n      ∃ (α : Fin n → ℝ) (β : Fin n → ℝ), FollowerLoadColumn.IsInterior α β ∧ c = FollowerLoadColumn.kappaCritStrict α β}"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.kappaStarStrict",
+      "type": "ℕ → ℝ",
+      "value": "fun (n : ℕ) =>\n  sSup\n    {c : ℝ |\n      ∃ (α : Fin n → ℝ) (β : Fin n → ℝ),\n        FollowerLoadColumn.IsAdmissible α β ∧ c = FollowerLoadColumn.kappaCritStrict α β}"
+    },
+    {
+      "equations": [
+        {
+          "name": "FollowerLoadColumn.lastNode.eq_1",
+          "statement": "∀ {n : ℕ} (x : Fin n → ℝ), FollowerLoadColumn.lastNode x = if hn : 0 < n then x ⟨n - 1, ⋯⟩ else 0"
+        }
+      ],
+      "kind": "def",
+      "name": "FollowerLoadColumn.lastNode",
+      "type": "{n : ℕ} → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (x : Fin n → ℝ) => if hn : 0 < n then x ⟨n - 1, ⋯⟩ else 0"
+    },
+    {
+      "equations": [
+        {
+          "name": "FollowerLoadColumn.lowerBanded.eq_1",
+          "statement": "∀ {n : ℕ} (h : Fin n → ℝ), FollowerLoadColumn.lowerBanded h = (Matrix.of : (Fin n → Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ) fun (i j : Fin n) => if i = j then 1 / h i else if (↑j : ℕ) + 1 = (↑i : ℕ) then -(1 / h j + 1 / h i) else if hj : (↑j : ℕ) + 2 = (↑i : ℕ) then 1 / h ⟨(↑j : ℕ) + 1, ⋯⟩ else 0"
+        }
+      ],
+      "kind": "def",
+      "name": "FollowerLoadColumn.lowerBanded",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ",
+      "value": "fun {n : ℕ} (h : Fin n → ℝ) =>\n  Matrix.of fun (i j : Fin n) =>\n    if i = j then 1 / h i\n    else if ↑j + 1 = ↑i then -(1 / h j + 1 / h i) else if hj : ↑j + 2 = ↑i then 1 / h ⟨↑j + 1, ⋯⟩ else 0",
+      "value_typed": "fun {n : ℕ} (h : Fin n → ℝ) =>\n  (Matrix.of : (Fin n → Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ) fun (i j : Fin n) =>\n    if i = j then 1 / h i\n    else\n      if (↑j : ℕ) + 1 = (↑i : ℕ) then -(1 / h j + 1 / h i)\n      else if hj : (↑j : ℕ) + 2 = (↑i : ℕ) then 1 / h ⟨(↑j : ℕ) + 1, ⋯⟩ else 0"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.pFun",
+      "type": "ℝ → ℝ",
+      "value": "fun (h : ℝ) => 1 / h - Real.cos h / Real.sin h"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.prefixSum",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Fin n → ℝ",
+      "value": "fun {n : ℕ} (h : Fin n → ℝ) (i : Fin n) => ∑ j : Fin n with j ≤ i, h j"
+    },
+    {
+      "equations": [
+        {
+          "name": "FollowerLoadColumn.prevNode.eq_1",
+          "statement": "∀ {n : ℕ} (x : Fin n → ℝ) (i : Fin n), FollowerLoadColumn.prevNode x i = if hi : 0 < (↑i : ℕ) then x ⟨(↑i : ℕ) - 1, ⋯⟩ else 0"
+        }
+      ],
+      "kind": "def",
+      "name": "FollowerLoadColumn.prevNode",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Fin n → ℝ",
+      "value": "fun {n : ℕ} (x : Fin n → ℝ) (i : Fin n) => if hi : 0 < ↑i then x ⟨↑i - 1, ⋯⟩ else 0",
+      "value_typed": "fun {n : ℕ} (x : Fin n → ℝ) (i : Fin n) => if hi : 0 < (↑i : ℕ) then x ⟨(↑i : ℕ) - 1, ⋯⟩ else 0"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.qFun",
+      "type": "ℝ → ℝ",
+      "value": "fun (h : ℝ) => 1 / Real.sin h - 1 / h"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.quadForm",
+      "type": "ℝ → (ℝ → ℝ) → (ℝ → ℝ) → ℝ",
+      "value": "fun (L : ℝ) (w w' : ℝ → ℝ) => ∫ (ξ : ℝ) in 0..L, w' ξ ^ 2 - w ξ ^ 2"
+    },
+    {
+      "kind": "def",
+      "name": "FollowerLoadColumn.tridiagT",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ",
+      "value": "fun {n : ℕ} (h : Fin n → ℝ) =>\n  Matrix.of fun (i j : Fin n) =>\n    if i = j then\n      if hi : 0 < ↑i then FollowerLoadColumn.pFun (h ⟨↑i - 1, ⋯⟩) + FollowerLoadColumn.pFun (h i)\n      else FollowerLoadColumn.pFun (h i)\n    else if ↑i + 1 = ↑j then FollowerLoadColumn.qFun (h i) else if ↑j + 1 = ↑i then FollowerLoadColumn.qFun (h j) else 0",
+      "value_typed": "fun {n : ℕ} (h : Fin n → ℝ) =>\n  (Matrix.of : (Fin n → Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ) fun (i j : Fin n) =>\n    if i = j then\n      if hi : 0 < (↑i : ℕ) then FollowerLoadColumn.pFun (h ⟨(↑i : ℕ) - 1, ⋯⟩) + FollowerLoadColumn.pFun (h i)\n      else FollowerLoadColumn.pFun (h i)\n    else\n      if (↑i : ℕ) + 1 = (↑j : ℕ) then FollowerLoadColumn.qFun (h i)\n      else if (↑j : ℕ) + 1 = (↑i : ℕ) then FollowerLoadColumn.qFun (h j) else 0"
+    },
+    {
+      "equations": [
+        {
+          "name": "FollowerLoadColumn.upperBanded.eq_1",
+          "statement": "∀ {n : ℕ} (h : Fin n → ℝ), FollowerLoadColumn.upperBanded h = (Matrix.of : (Fin n → Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ) fun (i j : Fin n) => if i = j then 1 / Real.sin (h i) else if (↑i : ℕ) + 1 = (↑j : ℕ) then -(Real.cos (h i) / Real.sin (h i) + Real.cos (h j) / Real.sin (h j)) else if hi : (↑i : ℕ) + 2 = (↑j : ℕ) then 1 / Real.sin (h ⟨(↑i : ℕ) + 1, ⋯⟩) else 0"
+        }
+      ],
+      "kind": "def",
+      "name": "FollowerLoadColumn.upperBanded",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ",
+      "value": "fun {n : ℕ} (h : Fin n → ℝ) =>\n  Matrix.of fun (i j : Fin n) =>\n    if i = j then 1 / Real.sin (h i)\n    else\n      if ↑i + 1 = ↑j then -(Real.cos (h i) / Real.sin (h i) + Real.cos (h j) / Real.sin (h j))\n      else if hi : ↑i + 2 = ↑j then 1 / Real.sin (h ⟨↑i + 1, ⋯⟩) else 0",
+      "value_typed": "fun {n : ℕ} (h : Fin n → ℝ) =>\n  (Matrix.of : (Fin n → Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ) fun (i j : Fin n) =>\n    if i = j then 1 / Real.sin (h i)\n    else\n      if (↑i : ℕ) + 1 = (↑j : ℕ) then -(Real.cos (h i) / Real.sin (h i) + Real.cos (h j) / Real.sin (h j))\n      else if hi : (↑i : ℕ) + 2 = (↑j : ℕ) then 1 / Real.sin (h ⟨(↑i : ℕ) + 1, ⋯⟩) else 0"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "FollowerLoadColumn.InVariationalSpace",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FollowerLoadColumn.IsAdmissible",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FollowerLoadColumn.IsInterior",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FollowerLoadColumn.alphaStar",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FollowerLoadColumn.degenerate_boundary_reduction",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FollowerLoadColumn.elemSymm",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FollowerLoadColumn.kappaCritActive",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FollowerLoadColumn.kappaCritStrict",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FollowerLoadColumn.kappaRoot",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FollowerLoadColumn.kappaRoot",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FollowerLoadColumn.kappaStarActive",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FollowerLoadColumn.kappaStarInterior",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FollowerLoadColumn.kappaStarStrict",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FollowerLoadColumn.lastNode",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FollowerLoadColumn.lowerBanded",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FollowerLoadColumn.pFun",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FollowerLoadColumn.part2_det_pos_and_lower_bound",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FollowerLoadColumn.part2_det_pos_and_lower_bound",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FollowerLoadColumn.part2_non_attainment_at_alphaStar",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FollowerLoadColumn.part4_first_mass_horizon",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FollowerLoadColumn.prevNode",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FollowerLoadColumn.qFun",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FollowerLoadColumn.quadForm",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FollowerLoadColumn.tridiagT",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FollowerLoadColumn.upperBanded",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "theorems": [
+    {
+      "name": "FollowerLoadColumn.degenerate_boundary_reduction",
+      "statement": "∀ {n : ℕ}, 2 ≤ n → ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → ¬FollowerLoadColumn.IsInterior α β → ∃ (m : ℕ) (αr : Fin m → ℝ) (βr : Fin m → ℝ) (s : ℝ), 1 ≤ m ∧ m < n ∧ FollowerLoadColumn.IsReducedConfig α β αr βr s ∧ (∀ (m' : ℕ) (α' β' : Fin m' → ℝ) (s' : ℝ), FollowerLoadColumn.IsReducedConfig α β α' β' s' → ∃ (hm : m' = m), s' = s ∧ ∀ (r : Fin m'), α' r = αr (Fin.cast hm r) ∧ β' r = βr (Fin.cast hm r)) ∧ (∀ (κ : ℝ), 0 < κ → (FollowerLoadColumn.influenceMat α β κ).charpoly = Polynomial.X ^ (n - m) * (s • FollowerLoadColumn.influenceMat αr βr κ).charpoly ∧ ∀ (z : ℂ), z ≠ 0 → ∀ (k : ℕ), 1 ≤ k → Module.finrank ℂ ↥((Matrix.toLin' ((FollowerLoadColumn.influenceMat α β κ).map Complex.ofReal) - z • LinearMap.id) ^ k).ker = Module.finrank ℂ ↥((Matrix.toLin' ((s • FollowerLoadColumn.influenceMat αr βr κ).map Complex.ofReal) - z • LinearMap.id) ^ k).ker) ∧ FollowerLoadColumn.kappaCritActive α β = FollowerLoadColumn.kappaCritStrict αr βr ∧ FollowerLoadColumn.kappaCritStrict α β = 0",
+      "statement_sha256": "5d90de946e9161bc63be62f5fb6973ce8a4809bbbb49c6861c9c951706cf0af4",
+      "statement_typed": "∀ {n : ℕ}, 2 ≤ n → ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → ¬FollowerLoadColumn.IsInterior α β → ∃ (m : ℕ) (αr : Fin m → ℝ) (βr : Fin m → ℝ) (s : ℝ), 1 ≤ m ∧ m < n ∧ FollowerLoadColumn.IsReducedConfig α β αr βr s ∧ (∀ (m' : ℕ) (α' β' : Fin m' → ℝ) (s' : ℝ), FollowerLoadColumn.IsReducedConfig α β α' β' s' → ∃ (hm : m' = m), s' = s ∧ ∀ (r : Fin m'), α' r = αr (Fin.cast hm r) ∧ β' r = βr (Fin.cast hm r)) ∧ (∀ (κ : ℝ), 0 < κ → (FollowerLoadColumn.influenceMat α β κ).charpoly = Polynomial.X ^ (n - m) * (s • FollowerLoadColumn.influenceMat αr βr κ).charpoly ∧ ∀ (z : ℂ), z ≠ 0 → ∀ (k : ℕ), 1 ≤ k → Module.finrank ℂ ↥(((Matrix.toLin' : Matrix (Fin n) (Fin n) ℂ → (Fin n → ℂ) →ₗ[ℂ] Fin n → ℂ) ((FollowerLoadColumn.influenceMat α β κ).map Complex.ofReal) - z • LinearMap.id) ^ k).ker = Module.finrank ℂ ↥(((Matrix.toLin' : Matrix (Fin m) (Fin m) ℂ → (Fin m → ℂ) →ₗ[ℂ] Fin m → ℂ) ((s • FollowerLoadColumn.influenceMat αr βr κ).map Complex.ofReal) - z • LinearMap.id) ^ k).ker) ∧ FollowerLoadColumn.kappaCritActive α β = FollowerLoadColumn.kappaCritStrict αr βr ∧ FollowerLoadColumn.kappaCritStrict α β = 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "FollowerLoadColumn.part1_banded_factorization_and_minors",
+      "statement": "∀ {n : ℕ} (hn : 1 ≤ n) (x : Fin n → ℝ), 0 < x ⟨0, hn⟩ → StrictMono x → (∀ (j : Fin n) (k : ℕ), 1 ≤ k → FollowerLoadColumn.gapVec x j ≠ ↑k * Real.pi) → FollowerLoadColumn.lowerBanded (FollowerLoadColumn.gapVec x) * FollowerLoadColumn.deltaMat x * FollowerLoadColumn.upperBanded (FollowerLoadColumn.gapVec x) = FollowerLoadColumn.tridiagT (FollowerLoadColumn.gapVec x) ∧ ∀ (k : ℕ), 1 ≤ k → ∀ (hk : k ≤ n), (FollowerLoadColumn.deltaMat fun (i : Fin k) => x ⟨↑i, ⋯⟩).det = (∏ j : Fin k, FollowerLoadColumn.gapVec x ⟨↑j, ⋯⟩ * Real.sin (FollowerLoadColumn.gapVec x ⟨↑j, ⋯⟩)) * (FollowerLoadColumn.tridiagT fun (j : Fin k) => FollowerLoadColumn.gapVec x ⟨↑j, ⋯⟩).det",
+      "statement_sha256": "246f8a22bf96a358201dad044e7fb023a08368c87223fe296f05f6d515efea90",
+      "statement_typed": "∀ {n : ℕ} (hn : 1 ≤ n) (x : Fin n → ℝ), 0 < x ⟨0, hn⟩ → StrictMono x → (∀ (j : Fin n) (k : ℕ), 1 ≤ k → FollowerLoadColumn.gapVec x j ≠ (↑k : ℝ) * Real.pi) → FollowerLoadColumn.lowerBanded (FollowerLoadColumn.gapVec x) * FollowerLoadColumn.deltaMat x * FollowerLoadColumn.upperBanded (FollowerLoadColumn.gapVec x) = FollowerLoadColumn.tridiagT (FollowerLoadColumn.gapVec x) ∧ ∀ (k : ℕ), 1 ≤ k → ∀ (hk : k ≤ n), (FollowerLoadColumn.deltaMat fun (i : Fin k) => x ⟨(↑i : ℕ), ⋯⟩).det = (∏ j : Fin k, FollowerLoadColumn.gapVec x ⟨(↑j : ℕ), ⋯⟩ * Real.sin (FollowerLoadColumn.gapVec x ⟨(↑j : ℕ), ⋯⟩)) * (FollowerLoadColumn.tridiagT fun (j : Fin k) => FollowerLoadColumn.gapVec x ⟨(↑j : ℕ), ⋯⟩).det"
+    },
+    {
+      "name": "FollowerLoadColumn.part1_variational_equivalence",
+      "statement": "∀ {n : ℕ} (hn : 1 ≤ n) (x : Fin n → ℝ), 0 < x ⟨0, hn⟩ → StrictMono x → ((∀ (t : ℝ), 0 < t → t ≤ 1 → 0 < (FollowerLoadColumn.deltaMat fun (i : Fin n) => t * x i).det) ↔ ∀ (w w' : ℝ → ℝ), FollowerLoadColumn.InVariationalSpace x w w' → (∃ ξ ∈ Set.Icc 0 (FollowerLoadColumn.lastNode x), w ξ ≠ 0) → 0 < FollowerLoadColumn.quadForm (FollowerLoadColumn.lastNode x) w w')",
+      "statement_sha256": "58e7023b1d10a6211b67ec0d35194e9d28aebf0aee5952de4b24b059b82bac03"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "FollowerLoadColumn.part2_det_pos_and_lower_bound",
+      "statement": "(∀ (n : ℕ) (hn : 1 ≤ n) (h : Fin n → ℝ), 0 < h ⟨0, hn⟩ → h ⟨0, hn⟩ < FollowerLoadColumn.kappa0 → (∀ (i : Fin n), 0 < ↑i → 0 < h i ∧ h i < Real.pi) → 0 < (FollowerLoadColumn.deltaMat (FollowerLoadColumn.prefixSum h)).det) ∧\n  (∀ (α β : Fin 1 → ℝ), FollowerLoadColumn.IsInterior α β → FollowerLoadColumn.kappaCritStrict α β = FollowerLoadColumn.kappa0) ∧\n    (∀ (n : ℕ),\n        2 ≤ n →\n          ∀ (η : ℝ),\n            0 < η →\n              η < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi →\n                ∃ (ε₀ : ℝ),\n                  0 < ε₀ ∧\n                    ∀ (ε : ℝ),\n                      0 < ε →\n                        ε < ε₀ →\n                          have β := fun (i : Fin n) => Real.arctan (ε ^ (n - 1 - ↑i))⁻¹;\n                          FollowerLoadColumn.IsInterior (FollowerLoadColumn.alphaStar n) β ∧ ∀ (κ : ℝ), 0 < κ → κ ≤ FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi - η → FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β κ) ∧ ∃ (r : Fin n → ℝ), StrictMono r ∧ (∀ (i : Fin n), 0 < r i) ∧ (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β κ).charpoly = ∏ i : Fin n, (Polynomial.X - Polynomial.C (r i))) ∧\n      ∀ (n : ℕ), 1 ≤ n → FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ≤ FollowerLoadColumn.kappaStarInterior n",
+      "statement_sha256": "c4ad89bd5f9c41e5a34c9c2722fa12344986c834268676bcd7eb8e89d18d0b91",
+      "statement_typed": "(∀ (n : ℕ) (hn : 1 ≤ n) (h : Fin n → ℝ), 0 < h ⟨0, hn⟩ → h ⟨0, hn⟩ < FollowerLoadColumn.kappa0 → (∀ (i : Fin n), 0 < (↑i : ℕ) → 0 < h i ∧ h i < Real.pi) → 0 < (FollowerLoadColumn.deltaMat (FollowerLoadColumn.prefixSum h)).det) ∧\n  (∀ (α β : Fin 1 → ℝ), FollowerLoadColumn.IsInterior α β → FollowerLoadColumn.kappaCritStrict α β = FollowerLoadColumn.kappa0) ∧\n    (∀ (n : ℕ),\n        2 ≤ n →\n          ∀ (η : ℝ),\n            0 < η →\n              η < FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi →\n                ∃ (ε₀ : ℝ),\n                  0 < ε₀ ∧\n                    ∀ (ε : ℝ),\n                      0 < ε →\n                        ε < ε₀ →\n                          have β := fun (i : Fin n) => Real.arctan (ε ^ (n - 1 - (↑i : ℕ)))⁻¹;\n                          FollowerLoadColumn.IsInterior (FollowerLoadColumn.alphaStar n) β ∧ ∀ (κ : ℝ), 0 < κ → κ ≤ FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi - η → FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β κ) ∧ ∃ (r : Fin n → ℝ), StrictMono r ∧ (∀ (i : Fin n), 0 < r i) ∧ (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β κ).charpoly = ∏ i : Fin n, (Polynomial.X - (Polynomial.C : ℝ → Polynomial ℝ) (r i))) ∧\n      ∀ (n : ℕ), 1 ≤ n → FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi ≤ FollowerLoadColumn.kappaStarInterior n"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "FollowerLoadColumn.part2_non_attainment_at_alphaStar",
+      "statement": "∀ {n : ℕ}, 2 ≤ n → ∀ (β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible (FollowerLoadColumn.alphaStar n) β → (FollowerLoadColumn.IsInterior (FollowerLoadColumn.alphaStar n) β → FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β (FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)) n = 0 ∧ FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β (FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)) (n - 1) = (∏ j : Fin n with 0 < ↑j ∧ ↑j + 1 < n, Real.tan (β j)) * Real.pi ^ (n - 1) * Real.cos FollowerLoadColumn.kappa0 ∧ FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β (FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)) (n - 1) < 0) ∧ FollowerLoadColumn.kappaCritStrict (FollowerLoadColumn.alphaStar n) β < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ∧ FollowerLoadColumn.kappaCritActive (FollowerLoadColumn.alphaStar n) β < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi",
+      "statement_sha256": "ed2c12f32caa0b7d298eb0a2f3643e9ff49b2b77771f8a5c70eb7b0d51e307aa",
+      "statement_typed": "∀ {n : ℕ}, 2 ≤ n → ∀ (β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible (FollowerLoadColumn.alphaStar n) β → (FollowerLoadColumn.IsInterior (FollowerLoadColumn.alphaStar n) β → FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β (FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi)) n = 0 ∧ FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β (FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi)) (n - 1) = (∏ j : Fin n with 0 < (↑j : ℕ) ∧ (↑j : ℕ) + 1 < n, Real.tan (β j)) * Real.pi ^ (n - 1) * Real.cos FollowerLoadColumn.kappa0 ∧ FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β (FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi)) (n - 1) < 0) ∧ FollowerLoadColumn.kappaCritStrict (FollowerLoadColumn.alphaStar n) β < FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi ∧ FollowerLoadColumn.kappaCritActive (FollowerLoadColumn.alphaStar n) β < FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich",
+      "statement": "∀ {n : ℕ}, 1 ≤ n → (∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → FollowerLoadColumn.kappaCritStrict α β ≤ FollowerLoadColumn.kappaRoot (n - 1) ∧ FollowerLoadColumn.kappaCritActive α β ≤ FollowerLoadColumn.kappaRoot (n - 1)) ∧ (2 ≤ n → ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → ¬FollowerLoadColumn.IsInterior α β → FollowerLoadColumn.kappaCritActive α β < (↑n - 1 / 2) * Real.pi ∧ (↑n - 1 / 2) * Real.pi < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi) ∧ (FollowerLoadColumn.kappaStarActive n = FollowerLoadColumn.kappaStarInterior n ∧ FollowerLoadColumn.kappaStarStrict n = FollowerLoadColumn.kappaStarInterior n) ∧ FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ≤ FollowerLoadColumn.kappaStarActive n ∧ FollowerLoadColumn.kappaStarActive n ≤ FollowerLoadColumn.kappaRoot (n - 1) ∧ FollowerLoadColumn.kappaRoot (n - 1) < (↑n + 1 / 2) * Real.pi ∧ 3 * Real.pi / 2 - FollowerLoadColumn.kappa0 < 219 / 1000",
+      "statement_sha256": "745021e53370802f33df756225ece4626c9221eb9b184bcb86df63f1107ebf67",
+      "statement_typed": "∀ {n : ℕ}, 1 ≤ n → (∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → FollowerLoadColumn.kappaCritStrict α β ≤ FollowerLoadColumn.kappaRoot (n - 1) ∧ FollowerLoadColumn.kappaCritActive α β ≤ FollowerLoadColumn.kappaRoot (n - 1)) ∧ (2 ≤ n → ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → ¬FollowerLoadColumn.IsInterior α β → FollowerLoadColumn.kappaCritActive α β < ((↑n : ℝ) - 1 / 2) * Real.pi ∧ ((↑n : ℝ) - 1 / 2) * Real.pi < FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi) ∧ (FollowerLoadColumn.kappaStarActive n = FollowerLoadColumn.kappaStarInterior n ∧ FollowerLoadColumn.kappaStarStrict n = FollowerLoadColumn.kappaStarInterior n) ∧ FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi ≤ FollowerLoadColumn.kappaStarActive n ∧ FollowerLoadColumn.kappaStarActive n ≤ FollowerLoadColumn.kappaRoot (n - 1) ∧ FollowerLoadColumn.kappaRoot (n - 1) < ((↑n : ℝ) + 1 / 2) * Real.pi ∧ 3 * Real.pi / 2 - FollowerLoadColumn.kappa0 < 219 / 1000"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "FollowerLoadColumn.part4_first_mass_horizon",
+      "statement": "∀ {n : ℕ} (hn : 1 ≤ n), (∀ (α : Fin n → ℝ), StrictMono α → 0 < α ⟨0, hn⟩ → α ⟨n - 1, ⋯⟩ = 1 → α ⟨0, hn⟩ ≤ FollowerLoadColumn.alphaStar n ⟨0, hn⟩ → ∃ (ν : ℝ), 0 < ν ∧ ν ≤ FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ∧ (FollowerLoadColumn.deltaMat fun (i : Fin n) => ν * α i).det = 0 ∧ (α ≠ FollowerLoadColumn.alphaStar n → ν < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)) ∧ ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → α ⟨0, hn⟩ ≤ FollowerLoadColumn.alphaStar n ⟨0, hn⟩ → FollowerLoadColumn.kappaCritActive α β ≤ FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ∧ FollowerLoadColumn.kappaCritStrict α β ≤ FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ∧ (α ≠ FollowerLoadColumn.alphaStar n ∨ 2 ≤ n → FollowerLoadColumn.kappaCritActive α β < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ∧ FollowerLoadColumn.kappaCritStrict α β < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)",
+      "statement_sha256": "497d55a5664adc4ac7b62b2cd982e878b60c359cee141ec46f529581fdd66f3b",
+      "statement_typed": "∀ {n : ℕ} (hn : 1 ≤ n), (∀ (α : Fin n → ℝ), StrictMono α → 0 < α ⟨0, hn⟩ → α ⟨n - 1, ⋯⟩ = 1 → α ⟨0, hn⟩ ≤ FollowerLoadColumn.alphaStar n ⟨0, hn⟩ → ∃ (ν : ℝ), 0 < ν ∧ ν ≤ FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi ∧ (FollowerLoadColumn.deltaMat fun (i : Fin n) => ν * α i).det = 0 ∧ (α ≠ FollowerLoadColumn.alphaStar n → ν < FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi)) ∧ ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → α ⟨0, hn⟩ ≤ FollowerLoadColumn.alphaStar n ⟨0, hn⟩ → FollowerLoadColumn.kappaCritActive α β ≤ FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi ∧ FollowerLoadColumn.kappaCritStrict α β ≤ FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi ∧ (α ≠ FollowerLoadColumn.alphaStar n ∨ 2 ≤ n → FollowerLoadColumn.kappaCritActive α β < FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi ∧ FollowerLoadColumn.kappaCritStrict α β < FollowerLoadColumn.kappa0 + ((↑n : ℝ) - 1) * Real.pi)"
+    },
+    {
+      "name": "FollowerLoadColumn.part5_first_mass_horizon_and_exact_supremum_le_three",
+      "statement": "(∀ (n : ℕ) (hn : 1 ≤ n), n ≤ 3 → ∀ (α β : Fin n → ℝ) (κ : ℝ), FollowerLoadColumn.IsInterior α β → 0 < κ → (∀ ν ∈ Set.Ioc 0 κ, ∀ (k : ℕ), 1 ≤ k → k ≤ n → 0 < FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat α β ν) k) → α ⟨0, hn⟩ * κ < FollowerLoadColumn.kappa0) ∧ (∀ (n : ℕ) (hn : 1 ≤ n), n ≤ 3 → ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsInterior α β → α ⟨0, hn⟩ * FollowerLoadColumn.kappaCritStrict α β ≤ FollowerLoadColumn.kappa0) ∧ (FollowerLoadColumn.kappaStarActive 1 = FollowerLoadColumn.kappa0 ∧ FollowerLoadColumn.kappaStarActive 2 = FollowerLoadColumn.kappa0 + Real.pi ∧ FollowerLoadColumn.kappaStarActive 3 = FollowerLoadColumn.kappa0 + 2 * Real.pi) ∧ (FollowerLoadColumn.kappaStarStrict 1 = FollowerLoadColumn.kappa0 ∧ FollowerLoadColumn.kappaStarStrict 2 = FollowerLoadColumn.kappa0 + Real.pi ∧ FollowerLoadColumn.kappaStarStrict 3 = FollowerLoadColumn.kappa0 + 2 * Real.pi) ∧ FollowerLoadColumn.kappaStarInterior 1 = FollowerLoadColumn.kappa0 ∧ FollowerLoadColumn.kappaStarInterior 2 = FollowerLoadColumn.kappa0 + Real.pi ∧ FollowerLoadColumn.kappaStarInterior 3 = FollowerLoadColumn.kappa0 + 2 * Real.pi",
+      "statement_sha256": "05ac04e9049b2190785a33ffd9d39fccbe465200d08469fb5563b1c2c0d0757b"
+    }
+  ]
+}

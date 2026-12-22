@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Exact Supremal Stability Load for n <= 3, Universal O(1) Sandwich, and Sufficient Divergence Horizon for a Massless Column with a Fixed Tip Mass and Relocatable Masses (Lean 4 Formalization)"
+message: "If you use this formalization, please cite it as below."
+type: software
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+url: "https://mathdiscoveries.org/results/arxiv-2008-09551-finding-the-strongest-stable-we-prove"

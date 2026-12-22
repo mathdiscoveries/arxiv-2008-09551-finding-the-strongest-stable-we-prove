@@ -1,0 +1,2573 @@
+{
+  "status": "PASS",
+  "verify_file": "FollowerLoadColumn/Verify.lean",
+  "print_axioms_statements": 154,
+  "kernel_bound": true,
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 8,
+    "exact_lean_claims": 8,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 8,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "FollowerLoadColumn",
+  "sanity_file": "FollowerLoadColumn/Sanity.lean",
+  "source_files": 15,
+  "sources_sha256": "437e8bb90a8bac8ae0281e545285a00645e55bbf505a8748d78c6487528b35df",
+  "per_file_sha256": {
+    "FollowerLoadColumn.lean": "5adae0092123dc0ccb0cd2b383e6ae2722b1ed4e6fb315631428dff5ce845af7",
+    "FollowerLoadColumn/BoundaryReduction.lean": "32d2f1fc50740ab72b97ef4bedd8616e4f891e30c6ca0c1fc40a946898b962fa",
+    "FollowerLoadColumn/Defs.lean": "88d792ee7240c44352422831edac925a2529e67289381e400f75ce440e97f957",
+    "FollowerLoadColumn/G0.lean": "d7add794e1a01fc4c81f012dc0dfc1e313cbe0b58ac3f9df3217b3acf5c13768",
+    "FollowerLoadColumn/IntervalCert.lean": "a206fc942c6ba98bbb8578f717ce9cb21813debb44964a4ae4b2350ab02e1978",
+    "FollowerLoadColumn/Part1Banded.lean": "7dc451841b9ab5e6cd4b945f9006745df77bb8a85ad4f9e40171315749a50b7b",
+    "FollowerLoadColumn/Part1Variational.lean": "6b960c288e71052bfdcd2e63bf1c93cad431be18bea1b03c33c7c352246da8b4",
+    "FollowerLoadColumn/Part2.lean": "38b06445b9e4e69de45e37a68937838380ba2a278d3caf08908cafd52a8d03dd",
+    "FollowerLoadColumn/Part3.lean": "60873a7c3bf3181abaa37d20524b690b2944ee17caed5b65b4904eb858be4546",
+    "FollowerLoadColumn/Part4.lean": "f4354e4876951aa01e2882407d6c78f1907675cd1738aa004da55338736d164b",
+    "FollowerLoadColumn/Part5.lean": "73148902186aa34b9dbb9e8a96606007f9b8cb42dbf38bc8b41a2f779602085c",
+    "FollowerLoadColumn/Roots.lean": "2e8fed116ffb7a55317492146494aba4d04915279b46375448c4987978c25125",
+    "FollowerLoadColumn/Sanity.lean": "ccf895d9bc6e4b12515cc2e9719f556fa319b19a297b94efdc8d4175cd9e4c13",
+    "FollowerLoadColumn/Spectral.lean": "d30c5c57cda598913b16e17df0db5c1b79285d4587f04593fe48539547c84db6",
+    "FollowerLoadColumn/Verify.lean": "d60ef7bb982a3f8f94d3c418c05a59f44367db8a16e5437b5d03e7caca499b38"
+  },
+  "inputs_sha256": {
+    "FollowerLoadColumn/Verify.lean": "d60ef7bb982a3f8f94d3c418c05a59f44367db8a16e5437b5d03e7caca499b38",
+    "FollowerLoadColumn.lean": "5adae0092123dc0ccb0cd2b383e6ae2722b1ed4e6fb315631428dff5ce845af7",
+    "FollowerLoadColumn/BoundaryReduction.lean": "32d2f1fc50740ab72b97ef4bedd8616e4f891e30c6ca0c1fc40a946898b962fa",
+    "FollowerLoadColumn/Defs.lean": "88d792ee7240c44352422831edac925a2529e67289381e400f75ce440e97f957",
+    "FollowerLoadColumn/G0.lean": "d7add794e1a01fc4c81f012dc0dfc1e313cbe0b58ac3f9df3217b3acf5c13768",
+    "FollowerLoadColumn/IntervalCert.lean": "a206fc942c6ba98bbb8578f717ce9cb21813debb44964a4ae4b2350ab02e1978",
+    "FollowerLoadColumn/Part1Banded.lean": "7dc451841b9ab5e6cd4b945f9006745df77bb8a85ad4f9e40171315749a50b7b",
+    "FollowerLoadColumn/Part1Variational.lean": "6b960c288e71052bfdcd2e63bf1c93cad431be18bea1b03c33c7c352246da8b4",
+    "FollowerLoadColumn/Part2.lean": "38b06445b9e4e69de45e37a68937838380ba2a278d3caf08908cafd52a8d03dd",
+    "FollowerLoadColumn/Part3.lean": "60873a7c3bf3181abaa37d20524b690b2944ee17caed5b65b4904eb858be4546",
+    "FollowerLoadColumn/Part4.lean": "f4354e4876951aa01e2882407d6c78f1907675cd1738aa004da55338736d164b",
+    "FollowerLoadColumn/Part5.lean": "73148902186aa34b9dbb9e8a96606007f9b8cb42dbf38bc8b41a2f779602085c",
+    "FollowerLoadColumn/Roots.lean": "2e8fed116ffb7a55317492146494aba4d04915279b46375448c4987978c25125",
+    "FollowerLoadColumn/Spectral.lean": "d30c5c57cda598913b16e17df0db5c1b79285d4587f04593fe48539547c84db6",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "62c770b7a53ee6f57522cc92c3f64df26c57d3147a0d98e7919109c26cb5a1fa"
+  },
+  "per_file_code_signatures": {
+    "FollowerLoadColumn.lean": {
+      "code_sha256": "1981dcc4c1458c24667bb31219ab4ada50937e23398691eb91de0cfd0c2c0660",
+      "code_lines": 13,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/BoundaryReduction.lean": {
+      "code_sha256": "8c9029930a6a26ce57fae4780ec0342975cfc983e7560c11cb685b6179a24ba8",
+      "code_lines": 812,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          285,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          405,
+          false,
+          "decl_doc"
+        ],
+        [
+          456,
+          false,
+          "decl_doc"
+        ],
+        [
+          510,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Defs.lean": {
+      "code_sha256": "628ef9e4a78e75dcf483bbb224fee6479a1f296c1a202aa9d55d568702907f4f",
+      "code_lines": 106,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/G0.lean": {
+      "code_sha256": "ab9cfca096dd4ffa93e60a7d114d0a5bab17bb7336170bd1856dfaf71054ff55",
+      "code_lines": 557,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          358,
+          false,
+          "decl_doc"
+        ],
+        [
+          477,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/IntervalCert.lean": {
+      "code_sha256": "401d9ac4850ce9f9f95d90181374615898b40be17ae1cf5e78057ca0ae9e55aa",
+      "code_lines": 1506,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          327,
+          false,
+          "mod_doc"
+        ],
+        [
+          525,
+          false,
+          "decl_doc"
+        ],
+        [
+          848,
+          false,
+          "mod_doc"
+        ],
+        [
+          907,
+          false,
+          "mod_doc"
+        ],
+        [
+          1038,
+          false,
+          "mod_doc"
+        ],
+        [
+          1130,
+          false,
+          "mod_doc"
+        ],
+        [
+          1208,
+          false,
+          "mod_doc"
+        ],
+        [
+          1225,
+          false,
+          "decl_doc"
+        ],
+        [
+          1229,
+          false,
+          "decl_doc"
+        ],
+        [
+          1239,
+          false,
+          "decl_doc"
+        ],
+        [
+          1248,
+          false,
+          "decl_doc"
+        ],
+        [
+          1256,
+          false,
+          "decl_doc"
+        ],
+        [
+          1265,
+          false,
+          "decl_doc"
+        ],
+        [
+          1312,
+          false,
+          "decl_doc"
+        ],
+        [
+          1330,
+          false,
+          "decl_doc"
+        ],
+        [
+          1406,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Part1Banded.lean": {
+      "code_sha256": "168d340a4fc741d1935f2d159525c58c9a4a5caeb88fb9c41929b77f4f0ad9df",
+      "code_lines": 736,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          679,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Part1Variational.lean": {
+      "code_sha256": "e2f09f20aa5db21cf820e9b8d95cb1c0cf9f9d774dc2cc924772ce1aecb97694",
+      "code_lines": 1825,
+      "doc_slots": [
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          447,
+          false,
+          "mod_doc"
+        ],
+        [
+          447,
+          false,
+          "decl_doc"
+        ],
+        [
+          610,
+          false,
+          "decl_doc"
+        ],
+        [
+          675,
+          false,
+          "decl_doc"
+        ],
+        [
+          1386,
+          false,
+          "decl_doc"
+        ],
+        [
+          1779,
+          false,
+          "mod_doc"
+        ],
+        [
+          1780,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Part2.lean": {
+      "code_sha256": "71b3ccd3dbdb55943132f78eaf11a59bfa5545e7b5a78915190593afe09234bb",
+      "code_lines": 1951,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          105,
+          false,
+          "mod_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          499,
+          false,
+          "decl_doc"
+        ],
+        [
+          675,
+          false,
+          "mod_doc"
+        ],
+        [
+          675,
+          false,
+          "decl_doc"
+        ],
+        [
+          699,
+          false,
+          "decl_doc"
+        ],
+        [
+          753,
+          false,
+          "mod_doc"
+        ],
+        [
+          784,
+          false,
+          "decl_doc"
+        ],
+        [
+          801,
+          false,
+          "decl_doc"
+        ],
+        [
+          863,
+          false,
+          "decl_doc"
+        ],
+        [
+          910,
+          false,
+          "decl_doc"
+        ],
+        [
+          1033,
+          false,
+          "decl_doc"
+        ],
+        [
+          1161,
+          false,
+          "decl_doc"
+        ],
+        [
+          1528,
+          false,
+          "decl_doc"
+        ],
+        [
+          1680,
+          false,
+          "mod_doc"
+        ],
+        [
+          1680,
+          false,
+          "decl_doc"
+        ],
+        [
+          1758,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Part3.lean": {
+      "code_sha256": "04f5ea4a087f2f52b7bc71e7cbf506fd909f7d2575c5cdc5f80c7ddb65be9060",
+      "code_lines": 767,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          29,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "mod_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          622,
+          false,
+          "mod_doc"
+        ],
+        [
+          623,
+          false,
+          "decl_doc"
+        ],
+        [
+          725,
+          false,
+          "decl_doc"
+        ],
+        [
+          745,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Part4.lean": {
+      "code_sha256": "f555b9d036a95a5ad828fa5efb0a5d5baa10ae9c3130ef3c8c28079a0cbeebb9",
+      "code_lines": 927,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          171,
+          false,
+          "mod_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          541,
+          false,
+          "decl_doc"
+        ],
+        [
+          860,
+          false,
+          "mod_doc"
+        ],
+        [
+          861,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Part5.lean": {
+      "code_sha256": "fcc9d25b0f9d69422a47947230fb0d3e8e69341d104c639841762e22c63f20b1",
+      "code_lines": 1325,
+      "doc_slots": [
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          134,
+          false,
+          "mod_doc"
+        ],
+        [
+          239,
+          false,
+          "mod_doc"
+        ],
+        [
+          492,
+          false,
+          "mod_doc"
+        ],
+        [
+          709,
+          false,
+          "decl_doc"
+        ],
+        [
+          741,
+          false,
+          "decl_doc"
+        ],
+        [
+          871,
+          false,
+          "decl_doc"
+        ],
+        [
+          965,
+          false,
+          "decl_doc"
+        ],
+        [
+          1102,
+          false,
+          "mod_doc"
+        ],
+        [
+          1276,
+          false,
+          "mod_doc"
+        ],
+        [
+          1277,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Roots.lean": {
+      "code_sha256": "1be7b39a64b9a21dca5796feea910d9d9a3c724f27fdb6478b6914818bcfcfad",
+      "code_lines": 447,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Sanity.lean": {
+      "code_sha256": "04b426f9466f5ca71bc7e45e65b1fa22b13ff873239babeeaf5b3cb55b4b4ba9",
+      "code_lines": 415,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "mod_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "mod_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          250,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "mod_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ],
+        [
+          277,
+          false,
+          "decl_doc"
+        ],
+        [
+          279,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          298,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          306,
+          false,
+          "decl_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ],
+        [
+          359,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          363,
+          false,
+          "mod_doc"
+        ],
+        [
+          363,
+          false,
+          "decl_doc"
+        ],
+        [
+          368,
+          false,
+          "decl_doc"
+        ],
+        [
+          380,
+          false,
+          "decl_doc"
+        ],
+        [
+          384,
+          false,
+          "decl_doc"
+        ],
+        [
+          408,
+          false,
+          "decl_doc"
+        ],
+        [
+          411,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Spectral.lean": {
+      "code_sha256": "883b4fcb73ee8359afa4e2dbbbf6fe90d6cab10b5e9645081a6eb44354d89e56",
+      "code_lines": 598,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          410,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FollowerLoadColumn/Verify.lean": {
+      "code_sha256": "6f6c907806cfc8d7719669d36ca80febbd96f314379c6f170bf9618aa42ceb1f",
+      "code_lines": 156,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "62c770b7a53ee6f57522cc92c3f64df26c57d3147a0d98e7919109c26cb5a1fa",
+    "lakefile.toml": "06302cacb42cdbeb43f6ab954f37143bffc0923174fcd4bc7d944e84dd64cfba"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "theorems": [
+      "FollowerLoadColumn.Sanity.sanity_quadForm_zero",
+      "FollowerLoadColumn.Sanity.sanity_boundary_tip_merge_fin2",
+      "FollowerLoadColumn.Sanity.sanity_lowerBanded_fin1_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_kappa0_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_tridiagT_fin1_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_lastNode_fin1",
+      "FollowerLoadColumn.Sanity.sanity_not_isReducedConfig_wrong_scale",
+      "FollowerLoadColumn.Sanity.sanity_lowerBanded_fin1",
+      "FollowerLoadColumn.Sanity.witness_degenerate_boundary_reduction",
+      "FollowerLoadColumn.Sanity.sanity_deltaMat_zero",
+      "FollowerLoadColumn.Sanity.sanity_influenceMat_zero",
+      "FollowerLoadColumn.Sanity.sanity_deltaMat_pi_div_two_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_kappaStarStrict_one_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_kappa0_pos",
+      "FollowerLoadColumn.Sanity.sanity_prefixSum_fin2_ne_two",
+      "FollowerLoadColumn.Sanity.sanity_prevNode_fin2",
+      "FollowerLoadColumn.Sanity.sanity_qFun_pi_div_two",
+      "FollowerLoadColumn.Sanity.sanity_kappaStarInterior_one_ne_zero",
+      "FollowerLoadColumn.Sanity.witness_part1_variational_equivalence",
+      "FollowerLoadColumn.Sanity.sanity_qFun_pi_div_two_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_alphaStar_fin2_last",
+      "FollowerLoadColumn.Sanity.sanity_gapVec_prefixSum_fin2",
+      "FollowerLoadColumn.Sanity.sanity_kappaCritStrict_tip_merge_ne_kappa0",
+      "FollowerLoadColumn.Sanity.sanity_influenceMat_pi_div_two_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_inVariationalSpace_nontrivial",
+      "FollowerLoadColumn.Sanity.sanity_not_isActiveStable_kappa0",
+      "FollowerLoadColumn.Sanity.sanity_kappaStarActive_one_ne_zero",
+      "FollowerLoadColumn.Sanity.witness_part2_non_attainment_at_alphaStar",
+      "FollowerLoadColumn.Sanity.sanity_prevNode_fin2_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_kappaRoot_zero_gt_pi",
+      "FollowerLoadColumn.Sanity.sanity_kappaRoot_zero_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_gapVec_fin2_ne_one",
+      "FollowerLoadColumn.Sanity.sanity_tridiagT_fin1",
+      "FollowerLoadColumn.Sanity.sanity_upperBanded_fin1",
+      "FollowerLoadColumn.Sanity.sanity_Delta1_zero",
+      "FollowerLoadColumn.Sanity.sanity_isStableMatrix_one",
+      "FollowerLoadColumn.Sanity.sanity_kappaStarStrict_one",
+      "FollowerLoadColumn.Sanity.witness_part4_first_mass_horizon",
+      "FollowerLoadColumn.Sanity.sanity_isActiveStable_tip_merge",
+      "FollowerLoadColumn.Sanity.sanity_isInterior_fin2",
+      "FollowerLoadColumn.Sanity.sanity_kappaCritActive_tip_merge_ne_zero",
+      "FollowerLoadColumn.Sanity.witness_part1_banded_factorization_and_minors",
+      "FollowerLoadColumn.Sanity.sanity_elemSymm_zero_ne_one",
+      "FollowerLoadColumn.Sanity.sanity_elemSymm_one",
+      "FollowerLoadColumn.Sanity.sanity_kappaStarActive_one",
+      "FollowerLoadColumn.Sanity.sanity_upperBanded_fin1_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_alphaStar_fin2_zero_ne_one",
+      "FollowerLoadColumn.Sanity.sanity_kappaCritStrict_fin1",
+      "FollowerLoadColumn.Sanity.sanity_not_isStableMatrix_zero",
+      "FollowerLoadColumn.Sanity.witness_part3_universal_upper_bound_and_sandwich",
+      "FollowerLoadColumn.Sanity.sanity_not_isInterior_tip_merge_fin2",
+      "FollowerLoadColumn.Sanity.sanity_kappaStarInterior_one",
+      "FollowerLoadColumn.Sanity.sanity_lastNode_fin1_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_pFun_pi_div_two",
+      "FollowerLoadColumn.Sanity.sanity_Delta1_pi_div_two_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_not_isAdmissible_out_of_range",
+      "FollowerLoadColumn.Sanity.sanity_not_isStableMatrix_jordan_block",
+      "FollowerLoadColumn.Sanity.sanity_pFun_pi_div_two_ne_zero",
+      "FollowerLoadColumn.Sanity.sanity_kappaCritActive_tip_merge",
+      "FollowerLoadColumn.Sanity.sanity_not_inVariationalSpace_const_one",
+      "FollowerLoadColumn.Sanity.sanity_isReducedConfig_tip_merge",
+      "FollowerLoadColumn.Sanity.sanity_quadForm_unit_ne_zero"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 27,
+    "negative_tests": 29,
+    "errors": []
+  },
+  "declarations_verified": 154,
+  "axioms_stdout_sha256": "d67f532a422f40c8a1c07b2677185070ded77f021d28710b12786327f64ab971",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "FollowerLoadColumn.Delta1_add_half_pi": "∀ (k : Nat),   Eq (FollowerLoadColumn.Delta1 (instHMul.hMul (instHAdd.hAdd k.cast (1 / 2)) Real.pi)) (instHPow.hPow (-1) k)",
+      "FollowerLoadColumn.Delta1_kappa0": "Eq (FollowerLoadColumn.Delta1 FollowerLoadColumn.kappa0) 0",
+      "FollowerLoadColumn.Delta1_kappaRoot": "∀ (m : Nat), Eq (FollowerLoadColumn.Delta1 (FollowerLoadColumn.kappaRoot m)) 0",
+      "FollowerLoadColumn.Delta1_mul_pi": "∀ (k : Nat),   Eq (FollowerLoadColumn.Delta1 (instHMul.hMul k.cast Real.pi))     (instHMul.hMul (instHPow.hPow (-1) (instHAdd.hAdd k 1)) (instHMul.hMul k.cast Real.pi))",
+      "FollowerLoadColumn.Delta1_neg_of_Ioo_kappa0_kappa1": "∀ {x : Real},   Real.instLT.lt FollowerLoadColumn.kappa0 x →     Real.instLT.lt x (FollowerLoadColumn.kappaRoot 1) → Real.instLT.lt (FollowerLoadColumn.Delta1 x) 0",
+      "FollowerLoadColumn.Delta1_pos_of_Ioo_kappa1_kappa2": "∀ {x : Real},   Real.instLT.lt (FollowerLoadColumn.kappaRoot 1) x →     Real.instLT.lt x (FollowerLoadColumn.kappaRoot 2) → Real.instLT.lt 0 (FollowerLoadColumn.Delta1 x)",
+      "FollowerLoadColumn.Delta1_pos_of_Ioo_zero_kappa0": "∀ {x : Real},   Real.instLT.lt 0 x → Real.instLT.lt x FollowerLoadColumn.kappa0 → Real.instLT.lt 0 (FollowerLoadColumn.Delta1 x)",
+      "FollowerLoadColumn.G0Mat_det_pos": "∀ {n : Nat} {x : Fin n → Real},   (∀ (i : Fin n), Real.instLT.lt 0 (x i)) → StrictMono x → Real.instLT.lt 0 (FollowerLoadColumn.G0Mat x).det",
+      "FollowerLoadColumn.G0Mat_isHermitian": "∀ {n : Nat} (x : Fin n → Real), (FollowerLoadColumn.G0Mat x).IsHermitian",
+      "FollowerLoadColumn.G0Mat_posDef": "∀ {n : Nat} {x : Fin n → Real},   (∀ (i : Fin n), Real.instLT.lt 0 (x i)) → StrictMono x → (FollowerLoadColumn.G0Mat x).PosDef",
+      "FollowerLoadColumn.LDelta_eq_subdiag": "∀ {n : Nat} {x : Fin n → Real},   (∀ (k : Fin n), Ne (FollowerLoadColumn.gapVec x k) 0) →     ∀ {i j : Fin n},       Eq (instHAdd.hAdd j.val 1) i.val →         Eq           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul             (FollowerLoadColumn.lowerBanded (FollowerLoadColumn.gapVec x)) (FollowerLoadColumn.deltaMat x) i j)           (instHSub.hSub 1 (instHDiv.hDiv (Real.sin (FollowerLoadColumn.gapVec x j)) (FollowerLoadColumn.gapVec x j)))",
+      "FollowerLoadColumn.LDelta_eq_upper": "∀ {n : Nat} {x : Fin n → Real},   (∀ (k : Fin n), Ne (FollowerLoadColumn.gapVec x k) 0) →     ∀ {i j : Fin n},       instLEFin.le i j →         Eq           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul             (FollowerLoadColumn.lowerBanded (FollowerLoadColumn.gapVec x)) (FollowerLoadColumn.deltaMat x) i j)           (if hi : instLTNat.lt 0 i.val then             have i1 := ⟨instHSub.hSub i.val 1, ⋯⟩;             instHSub.hSub               (instHDiv.hDiv                 (instHSub.hSub (Real.sin (instHSub.hSub (x i) (x j))) (Real.sin (instHSub.hSub (x i1) (x j))))                 (FollowerLoadColumn.gapVec x i))               (instHDiv.hDiv                 (instHSub.hSub (Real.sin (instHSub.hSub (x i1) (x j)))                   (Real.sin (instHSub.hSub (FollowerLoadColumn.prevNode x i1) (x j))))                 (FollowerLoadColumn.gapVec x i1))           else             instHAdd.hAdd (Real.instNeg.neg (Real.cos (x j)))               (instHDiv.hDiv (instHAdd.hAdd (Real.sin (instHSub.hSub (x i) (x j))) (Real.sin (x j)))                 (FollowerLoadColumn.gapVec x i)))",
+      "FollowerLoadColumn.LDelta_eq_zero_of_ge_add_two": "∀ {n : Nat} {x : Fin n → Real},   (∀ (k : Fin n), Ne (FollowerLoadColumn.gapVec x k) 0) →     ∀ {i j : Fin n},       instLENat.le (instHAdd.hAdd j.val 2) i.val →         Eq           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul             (FollowerLoadColumn.lowerBanded (FollowerLoadColumn.gapVec x)) (FollowerLoadColumn.deltaMat x) i j)           0",
+      "FollowerLoadColumn.aeval_charpoly_eq_eval_map": "∀ {n : Nat} (M : Matrix (Fin n) (Fin n) Real) (z : Complex),   Eq (AlgHom.funLike.coe (Polynomial.aeval z) M.charpoly)     (Polynomial.eval z (Polynomial.map (Complex.instRCLike.algebraMap Real Complex) M.charpoly))",
+      "FollowerLoadColumn.aeval_charpoly_smul": "∀ {n : Nat} (M : Matrix (Fin n) (Fin n) Real) {s : Real},   Ne s 0 →     ∀ (z : Complex),       Eq (AlgHom.funLike.coe (Polynomial.aeval z) (instHSMul.hSMul s M).charpoly)         (instHMul.hMul (instHPow.hPow (Complex.ofReal s) n)           (AlgHom.funLike.coe (Polynomial.aeval (instHMul.hMul (Complex.instInv.inv (Complex.ofReal s)) z)) M.charpoly))",
+      "FollowerLoadColumn.aeval_toLin'_charpoly_eq_zero": "∀ {n : Nat} (M : Matrix (Fin n) (Fin n) Complex),   Eq (AlgHom.funLike.coe (Polynomial.aeval (EquivLike.toFunLike.coe Matrix.toLin' M)) M.charpoly) 0",
+      "FollowerLoadColumn.alphaStar_last": "∀ {n : Nat} {i : Fin n}, Eq (instHAdd.hAdd i.val 1) n → Eq (FollowerLoadColumn.alphaStar n i) 1",
+      "FollowerLoadColumn.alphaStar_le_one": "∀ {n : Nat}, instLENat.le 1 n → ∀ (i : Fin n), Real.instLE.le (FollowerLoadColumn.alphaStar n i) 1",
+      "FollowerLoadColumn.alphaStar_pos": "∀ {n : Nat}, instLENat.le 1 n → ∀ (i : Fin n), Real.instLT.lt 0 (FollowerLoadColumn.alphaStar n i)",
+      "FollowerLoadColumn.alphaStar_strictMono": "∀ {n : Nat}, instLENat.le 1 n → StrictMono (FollowerLoadColumn.alphaStar n)",
+      "FollowerLoadColumn.auxB_eq_four_sin_half": "∀ (x : Real),   Eq (instHSub.hSub (instHSub.hSub 2 (instHMul.hMul 2 (Real.cos x))) (instHMul.hMul x (Real.sin x)))     (instHMul.hMul (instHMul.hMul 4 (Real.sin (instHDiv.hDiv x 2))) (FollowerLoadColumn.Delta1 (instHDiv.hDiv x 2)))",
+      "FollowerLoadColumn.auxB_neg_of_Ioo_two_pi_two_kappa0": "∀ {x : Real},   Real.instLT.lt (instHMul.hMul 2 Real.pi) x →     Real.instLT.lt x (instHMul.hMul 2 FollowerLoadColumn.kappa0) →       Real.instLT.lt (instHSub.hSub (instHSub.hSub 2 (instHMul.hMul 2 (Real.cos x))) (instHMul.hMul x (Real.sin x))) 0",
+      "FollowerLoadColumn.auxB_pos_of_Ioo_zero_two_pi": "∀ {x : Real},   Real.instLT.lt 0 x →     Real.instLT.lt x (instHMul.hMul 2 Real.pi) →       Real.instLT.lt 0 (instHSub.hSub (instHSub.hSub 2 (instHMul.hMul 2 (Real.cos x))) (instHMul.hMul x (Real.sin x)))",
+      "FollowerLoadColumn.banded_factorization_eq": "∀ {n : Nat} (hn : instLENat.le 1 n) (x : Fin n → Real),   Real.instLT.lt 0 (x ⟨0, hn⟩) →     StrictMono x →       (∀ (j : Fin n) (k : Nat), instLENat.le 1 k → Ne (FollowerLoadColumn.gapVec x j) (instHMul.hMul k.cast Real.pi)) →         Eq           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul             (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul               (FollowerLoadColumn.lowerBanded (FollowerLoadColumn.gapVec x)) (FollowerLoadColumn.deltaMat x))             (FollowerLoadColumn.upperBanded (FollowerLoadColumn.gapVec x)))           (FollowerLoadColumn.tridiagT (FollowerLoadColumn.gapVec x))",
+      "FollowerLoadColumn.bezout_X_sub_C": "∀ {Q : Polynomial Complex} {z : Complex},   Ne (Polynomial.eval z Q) 0 →     Exists fun u =>       Exists fun w =>         Eq           (instHAdd.hAdd (instHMul.hMul u (instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C z)))             (instHMul.hMul w Q))           1",
+      "FollowerLoadColumn.blockB_posDef": "∀ {m : Nat} {h : Fin (instHAdd.hAdd m 2) → Real},   (∀ (i : Fin (instHAdd.hAdd m 2)),       instLTNat.lt 0 i.val → And (Real.instLT.lt 0 (h i)) (Real.instLT.lt (h i) Real.pi)) →     (FollowerLoadColumn.blockB h).PosDef",
+      "FollowerLoadColumn.blockR_eq_explicit": "∀ {m : Nat} (h : Fin (instHAdd.hAdd m 2) → Real) (i j : Fin (instHAdd.hAdd m 1)),   Eq (FollowerLoadColumn.blockR h i j)     (ite (Eq i j)       (instHAdd.hAdd (if _hi : instLTNat.lt 0 i.val then FollowerLoadColumn.pFun (h ⟨i.val, ⋯⟩) else 0)         (FollowerLoadColumn.pFun (h i.succ)))       (ite (Eq (instHAdd.hAdd i.val 1) j.val) (FollowerLoadColumn.qFun (h i.succ))         (ite (Eq (instHAdd.hAdd j.val 1) i.val) (FollowerLoadColumn.qFun (h j.succ)) 0)))",
+      "FollowerLoadColumn.blockR_isHermitian": "∀ {m : Nat} (h : Fin (instHAdd.hAdd m 2) → Real), (FollowerLoadColumn.blockR h).IsHermitian",
+      "FollowerLoadColumn.blockR_posDef": "∀ {m : Nat} {h : Fin (instHAdd.hAdd m 2) → Real},   (∀ (i : Fin (instHAdd.hAdd m 2)),       instLTNat.lt 0 i.val → And (Real.instLT.lt 0 (h i)) (Real.instLT.lt (h i) Real.pi)) →     (FollowerLoadColumn.blockR h).PosDef",
+      "FollowerLoadColumn.blockR_quadForm": "∀ {m : Nat} (h : Fin (instHAdd.hAdd m 2) → Real) (v : Fin (instHAdd.hAdd m 1) → Real),   Eq     (Finset.univ.sum fun i =>       Finset.univ.sum fun j => instHMul.hMul (instHMul.hMul (v i) (FollowerLoadColumn.blockR h i j)) (v j))     (instHAdd.hAdd       (Finset.univ.sum fun k =>         instHAdd.hAdd           (instHAdd.hAdd (instHMul.hMul (FollowerLoadColumn.pFun (h k.castSucc.succ)) (instHPow.hPow (v k.castSucc) 2))             (instHMul.hMul               (instHMul.hMul (instHMul.hMul 2 (FollowerLoadColumn.qFun (h k.castSucc.succ))) (v k.castSucc))               (v k.succ)))           (instHMul.hMul (FollowerLoadColumn.pFun (h k.castSucc.succ)) (instHPow.hPow (v k.succ) 2)))       (instHMul.hMul (FollowerLoadColumn.pFun (h (Fin.last (instHAdd.hAdd m 1)))) (instHPow.hPow (v (Fin.last m)) 2)))",
+      "FollowerLoadColumn.charpoly_eq_prod_real_roots_of_stable": "∀ {n : Nat} {M : Matrix (Fin n) (Fin n) Real},   FollowerLoadColumn.IsStableMatrix M →     Exists fun s =>       And (Eq s.card n)         (And (∀ (r : Real), Multiset.instMembership.mem s r → Real.instLT.lt 0 r)           (Eq M.charpoly             (Multiset.map (fun r => instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C r)) s).prod))",
+      "FollowerLoadColumn.charpoly_fromBlocks_zero_right": "∀ {p : Type u_1} {q : Type u_2} [inst : Fintype p] [inst_1 : Fintype q] [inst_2 : DecidableEq p]   [inst_3 : DecidableEq q] (A : Matrix p p Real) (B : Matrix q p Real),   Eq (Matrix.fromBlocks A 0 B 0).charpoly (instHMul.hMul (instHPow.hPow Polynomial.X (Fintype.card q)) A.charpoly)",
+      "FollowerLoadColumn.charpoly_map_ofReal": "∀ {n : Nat} (M : Matrix (Fin n) (Fin n) Real),   Eq (M.map Complex.ofReal).charpoly (Polynomial.map (Complex.instRCLike.algebraMap Real Complex) M.charpoly)",
+      "FollowerLoadColumn.charpoly_mul_comm_pow": "∀ {p : Type u_1} {q : Type u_2} [inst : Fintype p] [inst_1 : Fintype q] [inst_2 : DecidableEq p]   [inst_3 : DecidableEq q] (E : Matrix p q Real) (F : Matrix q p Real),   Eq     (instHMul.hMul (instHPow.hPow Polynomial.X (Fintype.card q))       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul E F).charpoly)     (instHMul.hMul (instHPow.hPow Polynomial.X (Fintype.card p))       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul F E).charpoly)",
+      "FollowerLoadColumn.charpoly_mul_diagonal": "∀ {n : Nat} (A : Matrix (Fin n) (Fin n) Real) (μ : Fin n → Real),   Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A (Matrix.diagonal μ)).charpoly     (Finset.univ.sum fun I =>       instHMul.hMul         (RingHom.instFunLike.coe Polynomial.C           (instHMul.hMul (instHMul.hMul (instHPow.hPow (-1) I.card) (I.prod fun i => μ i))             (A.submatrix Subtype.val Subtype.val).det))         (instHPow.hPow Polynomial.X (instHSub.hSub n I.card)))",
+      "FollowerLoadColumn.continuous_Delta1": "Continuous FollowerLoadColumn.Delta1",
+      "FollowerLoadColumn.continuous_det_deltaMat_scale": "∀ {n : Nat} (x : Fin n → Real), Continuous fun t => (FollowerLoadColumn.deltaMat fun i => instHMul.hMul t (x i)).det",
+      "FollowerLoadColumn.continuous_matrix_det": "∀ {n : Nat}, Continuous fun M => M.det",
+      "FollowerLoadColumn.continuous_rescaledDeltaMat": "∀ {n : Nat} {x : Fin n → Real}, Monotone x → Continuous (FollowerLoadColumn.rescaledDeltaMat x)",
+      "FollowerLoadColumn.cos_add_nat_mul_pi": "∀ (x : Real) (k : Nat),   Eq (Real.cos (instHAdd.hAdd x (instHMul.hMul k.cast Real.pi))) (instHMul.hMul (instHPow.hPow (-1) k) (Real.cos x))",
+      "FollowerLoadColumn.cos_kappa0_neg": "Real.instLT.lt (Real.cos FollowerLoadColumn.kappa0) 0",
+      "FollowerLoadColumn.cos_kappa1_pos": "Real.instLT.lt 0 (Real.cos (FollowerLoadColumn.kappaRoot 1))",
+      "FollowerLoadColumn.cos_kappaRoot_ne_zero": "∀ (m : Nat), Ne (Real.cos (FollowerLoadColumn.kappaRoot m)) 0",
+      "FollowerLoadColumn.cos_nat_mul_pi": "∀ (k : Nat), Eq (Real.cos (instHMul.hMul k.cast Real.pi)) (instHPow.hPow (-1) k)",
+      "FollowerLoadColumn.cos_taylor2_bound": "∀ (u : Real),   Real.instLE.le (abs (instHSub.hSub (Real.cos u) (instHSub.hSub 1 (instHDiv.hDiv (instHPow.hPow u 2) 2))))     (instHDiv.hDiv (instHPow.hPow (abs u) 4) 24)",
+      "FollowerLoadColumn.degenerate_boundary_reduction": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (α β : Fin n → Real),       FollowerLoadColumn.IsAdmissible α β →         Not (FollowerLoadColumn.IsInterior α β) →           Exists fun m =>             Exists fun αr =>               Exists fun βr =>                 Exists fun s =>                   And (instLENat.le 1 m)                     (And (instLTNat.lt m n)                       (And (FollowerLoadColumn.IsReducedConfig α β αr βr s)                         (And                           (∀ (m' : Nat) (α' β' : Fin m' → Real) (s' : Real),                             FollowerLoadColumn.IsReducedConfig α β α' β' s' →                               Exists fun hm =>                                 And (Eq s' s)                                   (∀ (r : Fin m'),                                     And (Eq (α' r) (αr (Fin.cast hm r))) (Eq (β' r) (βr (Fin.cast hm r)))))                           (And                             (∀ (κ : Real),                               Real.instLT.lt 0 κ →                                 And                                   (Eq (FollowerLoadColumn.influenceMat α β κ).charpoly                                     (instHMul.hMul (instHPow.hPow Polynomial.X (instHSub.hSub n m))                                       (instHSMul.hSMul s (FollowerLoadColumn.influenceMat αr βr κ)).charpoly))                                   (∀ (z : Complex),                                     Ne z 0 →                                       ∀ (k : Nat),                                         instLENat.le 1 k →                                           Eq                                             (Module.finrank Complex                                               (Subtype fun x =>                                                 SetLike.instMembership.mem                                                   (instHPow.hPow                                                       (instHSub.hSub                                                         (EquivLike.toFunLike.coe Matrix.toLin'                                                           ((FollowerLoadColumn.influenceMat α β κ).map Complex.ofReal))                                                         (instHSMul.hSMul z LinearMap.id))                                                       k).ker                                                   x))                                             (Module.finrank Complex                                               (Subtype fun x =>                                                 SetLike.instMembership.mem                                                   (instHPow.hPow                                                       (instHSub.hSub                                                         (EquivLike.toFunLike.coe Matrix.toLin'                                                           ((instHSMul.hSMul s                                                                 (FollowerLoadColumn.influenceMat αr βr κ)).map                                                             Complex.ofReal))                                                         (instHSMul.hSMul z LinearMap.id))                                                       k).ker                                                   x))))                             (And                               (Eq (FollowerLoadColumn.kappaCritActive α β) (FollowerLoadColumn.kappaCritStrict αr βr))                               (Eq (FollowerLoadColumn.kappaCritStrict α β) 0))))))",
+      "FollowerLoadColumn.deltaKernel_zero_left_of_nonneg": "∀ {η : Real}, Real.instLE.le 0 η → Eq (FollowerLoadColumn.deltaKernel 0 η) 0",
+      "FollowerLoadColumn.deltaKernel_zero_right_of_nonneg": "∀ {ξ : Real}, Real.instLE.le 0 ξ → Eq (FollowerLoadColumn.deltaKernel ξ 0) 0",
+      "FollowerLoadColumn.deltaMat_eq_deltaKernel": "∀ {n : Nat} {x : Fin n → Real},   Monotone x → ∀ (i j : Fin n), Eq (FollowerLoadColumn.deltaMat x i j) (FollowerLoadColumn.deltaKernel (x i) (x j))",
+      "FollowerLoadColumn.deriv_Delta1": "∀ (x : Real), Eq (deriv FollowerLoadColumn.Delta1 x) (instHMul.hMul x (Real.sin x))",
+      "FollowerLoadColumn.det_deltaMat_arith_pi": "∀ (m : Nat),   instLENat.le 1 m →     ∀ (a : Real),       Eq (FollowerLoadColumn.deltaMat fun i => instHAdd.hAdd a (instHMul.hMul i.val.cast Real.pi)).det         (instHMul.hMul (instHPow.hPow Real.pi (instHSub.hSub m 1)) (FollowerLoadColumn.Delta1 a))",
+      "FollowerLoadColumn.det_deltaMat_fin2": "∀ (h1 h2 : Real),   Eq (FollowerLoadColumn.deltaMat (Matrix.vecCons h1 (Matrix.vecCons (instHAdd.hAdd h1 h2) Matrix.vecEmpty))).det     (instHAdd.hAdd       (instHMul.hMul (instHSub.hSub (instHSub.hSub 2 (instHMul.hMul 2 (Real.cos h1))) (instHMul.hMul h1 (Real.sin h1)))         (instHMul.hMul h2 (Real.sin h2)))       (instHMul.hMul (FollowerLoadColumn.Delta1 h1) (FollowerLoadColumn.Delta1 h2)))",
+      "FollowerLoadColumn.det_deltaMat_fin3": "∀ (h1 h2 h3 : Real),   Eq     (FollowerLoadColumn.deltaMat         (Matrix.vecCons h1           (Matrix.vecCons (instHAdd.hAdd h1 h2)             (Matrix.vecCons (instHAdd.hAdd (instHAdd.hAdd h1 h2) h3) Matrix.vecEmpty)))).det     (instHAdd.hAdd       (instHMul.hMul (instHSub.hSub (instHSub.hSub 2 (instHMul.hMul 2 (Real.cos h1))) (instHMul.hMul h1 (Real.sin h1)))         (instHAdd.hAdd (instHMul.hMul (FollowerLoadColumn.Delta1 h2) (instHMul.hMul h3 (Real.sin h3)))           (instHMul.hMul (instHMul.hMul h2 (Real.sin h2)) (FollowerLoadColumn.Delta1 h3))))       (instHMul.hMul (FollowerLoadColumn.Delta1 h1)         (instHAdd.hAdd           (instHMul.hMul             (instHSub.hSub (instHSub.hSub 2 (instHMul.hMul 2 (Real.cos h2))) (instHMul.hMul h2 (Real.sin h2)))             (instHMul.hMul h3 (Real.sin h3)))           (instHMul.hMul (FollowerLoadColumn.Delta1 h2) (FollowerLoadColumn.Delta1 h3)))))",
+      "FollowerLoadColumn.det_deltaMat_prefixSum_pos": "∀ {n : Nat} (hn : instLENat.le 1 n) (h : Fin n → Real),   Real.instLT.lt 0 (h ⟨0, hn⟩) →     Real.instLT.lt (h ⟨0, hn⟩) FollowerLoadColumn.kappa0 →       (∀ (i : Fin n), instLTNat.lt 0 i.val → And (Real.instLT.lt 0 (h i)) (Real.instLT.lt (h i) Real.pi)) →         Real.instLT.lt 0 (FollowerLoadColumn.deltaMat (FollowerLoadColumn.prefixSum h)).det",
+      "FollowerLoadColumn.det_lowerBanded": "∀ {n : Nat} (h : Fin n → Real),   Eq (FollowerLoadColumn.lowerBanded h).det (Finset.univ.prod fun j => instHDiv.hDiv 1 (h j))",
+      "FollowerLoadColumn.det_pos_of_isStableMatrix": "∀ {n : Nat},   instLENat.le 1 n → ∀ {M : Matrix (Fin n) (Fin n) Real}, FollowerLoadColumn.IsStableMatrix M → Real.instLT.lt 0 M.det",
+      "FollowerLoadColumn.det_tridiagT_succ_succ": "∀ {m : Nat} (h : Fin (instHAdd.hAdd m 2) → Real),   Eq (FollowerLoadColumn.tridiagT h).det     (instHAdd.hAdd       (instHMul.hMul         (instHSub.hSub (instHPow.hPow (FollowerLoadColumn.pFun (h 0)) 2)           (instHPow.hPow (FollowerLoadColumn.qFun (h 0)) 2))         (FollowerLoadColumn.blockB h).det)       (instHMul.hMul (FollowerLoadColumn.pFun (h 0)) (FollowerLoadColumn.blockR h).det))",
+      "FollowerLoadColumn.det_upperBanded": "∀ {n : Nat} (h : Fin n → Real),   Eq (FollowerLoadColumn.upperBanded h).det (Finset.univ.prod fun j => instHDiv.hDiv 1 (Real.sin (h j)))",
+      "FollowerLoadColumn.diffQ_of_gt": "∀ {n : Nat} {x : Fin n → Real} {i j : Fin n},   instLTFin.lt j i →     Ne (FollowerLoadColumn.gapVec x i) 0 → Eq (FollowerLoadColumn.diffQ x i j) (instHSub.hSub 1 (Real.cos (x j)))",
+      "FollowerLoadColumn.diffQ_of_le": "∀ {n : Nat} {x : Fin n → Real} {i j : Fin n},   instLEFin.le i j →     Ne (FollowerLoadColumn.gapVec x i) 0 →       Eq (FollowerLoadColumn.diffQ x i j)         (instHAdd.hAdd (Real.instNeg.neg (Real.cos (x j)))           (instHDiv.hDiv             (instHSub.hSub (Real.sin (instHSub.hSub (x i) (x j)))               (Real.sin (instHSub.hSub (FollowerLoadColumn.prevNode x i) (x j))))             (FollowerLoadColumn.gapVec x i)))",
+      "FollowerLoadColumn.differentiable_Delta1": "Differentiable Real FollowerLoadColumn.Delta1",
+      "FollowerLoadColumn.elemSymm_mul_diagonal": "∀ {n : Nat} (A : Matrix (Fin n) (Fin n) Real) (μ : Fin n → Real) {k : Nat},   instLENat.le k n →     Eq (FollowerLoadColumn.elemSymm (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A (Matrix.diagonal μ)) k)       ((Finset.powersetCard k Finset.univ).sum fun I =>         instHMul.hMul (I.prod fun i => μ i) (A.submatrix Subtype.val Subtype.val).det)",
+      "FollowerLoadColumn.elemSymm_n_eq_det": "∀ {n : Nat} (M : Matrix (Fin n) (Fin n) Real), Eq (FollowerLoadColumn.elemSymm M n) M.det",
+      "FollowerLoadColumn.elemSymm_pos_of_isStableMatrix": "∀ {n : Nat} {M : Matrix (Fin n) (Fin n) Real},   FollowerLoadColumn.IsStableMatrix M →     ∀ {k : Nat}, instLENat.le 1 k → instLENat.le k n → Real.instLT.lt 0 (FollowerLoadColumn.elemSymm M k)",
+      "FollowerLoadColumn.eq_prod_X_sub_C_of_roots": "∀ {n : Nat} {P : Polynomial Real},   P.Monic →     Eq P.natDegree n →       ∀ {r : Fin n → Real},         StrictMono r →           (∀ (i : Fin n), Eq (Polynomial.eval (r i) P) 0) →             Eq P (Finset.univ.prod fun i => instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C (r i)))",
+      "FollowerLoadColumn.exists_det_eq_zero_of_lastNode_gt_kappaRoot": "∀ {n : Nat} (hn : instLENat.le 1 n) {x : Fin n → Real},   Real.instLT.lt 0 (x ⟨0, hn⟩) →     StrictMono x →       Real.instLT.lt (FollowerLoadColumn.kappaRoot (instHSub.hSub n 1)) (FollowerLoadColumn.lastNode x) →         Exists fun t =>           And (Real.instLT.lt 0 t)             (And (Real.instLE.le t 1) (Eq (FollowerLoadColumn.deltaMat fun i => instHMul.hMul t (x i)).det 0))",
+      "FollowerLoadColumn.exists_det_eq_zero_strict_of_neg_quadForm": "∀ {n : Nat} (hn : instLENat.le 1 n) {x : Fin n → Real},   Real.instLT.lt 0 (x ⟨0, hn⟩) →     StrictMono x →       ∀ {W W' : Real → Real},         Measurable W' →           (Exists fun B =>               ∀ (ξ : Real),                 Set.instMembership.mem (Set.Icc 0 (FollowerLoadColumn.lastNode x)) ξ → Real.instLE.le (abs (W' ξ)) B) →             (∀ (ξ : Real),                 Set.instMembership.mem (Set.Icc 0 (FollowerLoadColumn.lastNode x)) ξ →                   Eq (W ξ) (intervalIntegral (fun t => W' t) 0 ξ Real.measureSpace.volume)) →               (∀ (j : Fin n),                   Eq (intervalIntegral (fun ξ => W ξ) (FollowerLoadColumn.prevNode x j) (x j) Real.measureSpace.volume)                     0) →                 Real.instLT.lt (FollowerLoadColumn.quadForm (FollowerLoadColumn.lastNode x) W W') 0 →                   Exists fun t =>                     And (Real.instLT.lt 0 t)                       (And (Real.instLT.lt t 1) (Eq (FollowerLoadColumn.deltaMat fun i => instHMul.hMul t (x i)).det 0))",
+      "FollowerLoadColumn.exists_isReducedConfig": "∀ {n : Nat},   instLENat.le 1 n →     ∀ {α β : Fin n → Real},       FollowerLoadColumn.IsAdmissible α β →         Exists fun m =>           Exists fun αr =>             Exists fun βr =>               Exists fun s =>                 And (instLENat.le 1 m)                   (And (instLENat.le m n)                     (And (FollowerLoadColumn.IsReducedConfig α β αr βr s)                       (Not (FollowerLoadColumn.IsInterior α β) → instLTNat.lt m n)))",
+      "FollowerLoadColumn.exists_small_t_det_deltaMat_pos": "∀ {n : Nat} {x : Fin n → Real},   (∀ (i : Fin n), Real.instLT.lt 0 (x i)) →     StrictMono x →       Exists fun t₀ =>         And (Real.instLT.lt 0 t₀)           (And (Real.instLE.le t₀ 1)             (∀ (t : Real),               Real.instLT.lt 0 t →                 Real.instLE.le t t₀ →                   Real.instLT.lt 0 (FollowerLoadColumn.deltaMat fun i => instHMul.hMul t (x i)).det))",
+      "FollowerLoadColumn.exists_unique_kappaRoot": "∀ (m : Nat),   ExistsUnique fun x =>     And       (And (Real.instLT.lt (instHMul.hMul (instHAdd.hAdd m 1).cast Real.pi) x)         (Real.instLT.lt x (instHMul.hMul (instHAdd.hAdd m.cast (3 / 2)) Real.pi)))       (Eq (FollowerLoadColumn.Delta1 x) 0)",
+      "FollowerLoadColumn.finrank_ker_fromBlocks_zero_right": "∀ {p : Type u_1} {q : Type u_2} [inst : Fintype p] [inst_1 : Fintype q] [inst_2 : DecidableEq p]   [inst_3 : DecidableEq q] (A : Matrix p p Complex) (B : Matrix q p Complex) {z : Complex},   Ne z 0 →     ∀ (k : Nat),       Eq         (Module.finrank Complex           (Subtype fun x =>             SetLike.instMembership.mem               (instHPow.hPow                   (instHSub.hSub (EquivLike.toFunLike.coe Matrix.toLin' (Matrix.fromBlocks A 0 B 0))                     (instHSMul.hSMul z LinearMap.id))                   k).ker               x))         (Module.finrank Complex           (Subtype fun x =>             SetLike.instMembership.mem               (instHPow.hPow (instHSub.hSub (EquivLike.toFunLike.coe Matrix.toLin' A) (instHSMul.hSMul z LinearMap.id))                   k).ker               x))",
+      "FollowerLoadColumn.finrank_ker_mul_comm": "∀ {p : Type u_1} {q : Type u_2} [inst : Fintype p] [inst_1 : Fintype q] [inst_2 : DecidableEq p]   [inst_3 : DecidableEq q] (E : Matrix p q Complex) (F : Matrix q p Complex) {z : Complex},   Ne z 0 →     ∀ (k : Nat),       Eq         (Module.finrank Complex           (Subtype fun x =>             SetLike.instMembership.mem               (instHPow.hPow                   (instHSub.hSub                     (EquivLike.toFunLike.coe Matrix.toLin' (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul E F))                     (instHSMul.hSMul z LinearMap.id))                   k).ker               x))         (Module.finrank Complex           (Subtype fun x =>             SetLike.instMembership.mem               (instHPow.hPow                   (instHSub.hSub                     (EquivLike.toFunLike.coe Matrix.toLin' (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul F E))                     (instHSMul.hSMul z LinearMap.id))                   k).ker               x))",
+      "FollowerLoadColumn.finrank_ker_mul_comm_le": "∀ {a : Type u_1} {b : Type u_2} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]   [inst_3 : DecidableEq b] (P : Matrix a b Complex) (Q : Matrix b a Complex) {z : Complex},   Ne z 0 →     ∀ (k : Nat),       instLENat.le         (Module.finrank Complex           (Subtype fun x =>             SetLike.instMembership.mem               (instHPow.hPow                   (instHSub.hSub                     (EquivLike.toFunLike.coe Matrix.toLin' (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul P Q))                     (instHSMul.hSMul z LinearMap.id))                   k).ker               x))         (Module.finrank Complex           (Subtype fun x =>             SetLike.instMembership.mem               (instHPow.hPow                   (instHSub.hSub                     (EquivLike.toFunLike.coe Matrix.toLin' (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul Q P))                     (instHSMul.hSMul z LinearMap.id))                   k).ker               x))",
+      "FollowerLoadColumn.fixed_site_hierarchical_sequence": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (η : Real),       Real.instLT.lt 0 η →         Real.instLT.lt η (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)) →           Exists fun ε₀ =>             And (Real.instLT.lt 0 ε₀)               (∀ (ε : Real),                 Real.instLT.lt 0 ε →                   Real.instLT.lt ε ε₀ →                     have β := fun i =>                       Real.arctan (Real.instInv.inv (instHPow.hPow ε (instHSub.hSub (instHSub.hSub n 1) i.val)));                     And (FollowerLoadColumn.IsInterior (FollowerLoadColumn.alphaStar n) β)                       (∀ (κ : Real),                         Real.instLT.lt 0 κ →                           Real.instLE.le κ                               (instHSub.hSub                                 (instHAdd.hAdd FollowerLoadColumn.kappa0                                   (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi))                                 η) →                             And                               (FollowerLoadColumn.IsStableMatrix                                 (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β κ))                               (Exists fun r =>                                 And (StrictMono r)                                   (And (∀ (i : Fin n), Real.instLT.lt 0 (r i))                                     (Eq (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β κ).charpoly                                       (Finset.univ.prod fun i =>                                         instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C (r i))))))))",
+      "FollowerLoadColumn.gapVec_pos": "∀ {n : Nat} (hn : instLENat.le 1 n) {x : Fin n → Real},   Real.instLT.lt 0 (x ⟨0, hn⟩) → StrictMono x → ∀ (i : Fin n), Real.instLT.lt 0 (FollowerLoadColumn.gapVec x i)",
+      "FollowerLoadColumn.gapVec_prefix": "∀ {n k : Nat} (hk : instLENat.le k n) (x : Fin n → Real) (i : Fin k),   Eq (FollowerLoadColumn.gapVec (fun j => x ⟨j.val, ⋯⟩) i) (FollowerLoadColumn.gapVec x ⟨i.val, ⋯⟩)",
+      "FollowerLoadColumn.gapVec_prefixSum": "∀ {n : Nat} (h : Fin n → Real) (i : Fin n), Eq (FollowerLoadColumn.gapVec (FollowerLoadColumn.prefixSum h) i) (h i)",
+      "FollowerLoadColumn.gapVec_succ": "∀ {n : Nat} (x : Fin n → Real) {i j : Fin n},   Eq (instHAdd.hAdd i.val 1) j.val → Eq (x j) (instHAdd.hAdd (x i) (FollowerLoadColumn.gapVec x j))",
+      "FollowerLoadColumn.h_mul_sin_mul_pFun": "∀ {h : Real},   Ne h 0 →     Ne (Real.sin h) 0 →       Eq (instHMul.hMul (instHMul.hMul h (Real.sin h)) (FollowerLoadColumn.pFun h)) (FollowerLoadColumn.Delta1 h)",
+      "FollowerLoadColumn.h_mul_sin_mul_pFun_sq_sub_qFun_sq": "∀ {h : Real},   Ne h 0 →     Ne (Real.sin h) 0 →       Eq         (instHMul.hMul (instHMul.hMul h (Real.sin h))           (instHSub.hSub (instHPow.hPow (FollowerLoadColumn.pFun h) 2) (instHPow.hPow (FollowerLoadColumn.qFun h) 2)))         (instHSub.hSub (instHSub.hSub 2 (instHMul.hMul 2 (Real.cos h))) (instHMul.hMul h (Real.sin h)))",
+      "FollowerLoadColumn.hasDerivAt_Delta1": "∀ (x : Real), HasDerivAt FollowerLoadColumn.Delta1 (instHMul.hMul x (Real.sin x)) x",
+      "FollowerLoadColumn.influenceMat_fin1_charpoly": "∀ (α β : Fin 1 → Real),   FollowerLoadColumn.IsInterior α β →     ∀ (κ : Real),       Eq (FollowerLoadColumn.influenceMat α β κ).charpoly         (instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C (FollowerLoadColumn.Delta1 κ)))",
+      "FollowerLoadColumn.integral_max_sub_mul_max_sub": "∀ {a b L : Real},   Real.instLE.le 0 a →     Real.instLE.le 0 b →       Real.instLE.le a L →         Real.instLE.le b L →           Eq             (intervalIntegral               (fun s => instHMul.hMul (Real.instMax.max (instHSub.hSub a s) 0) (Real.instMax.max (instHSub.hSub b s) 0))               0 L Real.measureSpace.volume)             (instHMul.hMul (instHMul.hMul (1 / 6) (instHPow.hPow (Real.instMin.min a b) 2))               (instHSub.hSub (instHMul.hMul 3 (Real.instMax.max a b)) (Real.instMin.min a b)))",
+      "FollowerLoadColumn.interior_non_attainment_at_alphaStar": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (β : Fin n → Real),       FollowerLoadColumn.IsInterior (FollowerLoadColumn.alphaStar n) β →         And           (Eq             (FollowerLoadColumn.elemSymm               (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β                 (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))               n)             0)           (And             (Eq               (FollowerLoadColumn.elemSymm                 (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β                   (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))                 (instHSub.hSub n 1))               (instHMul.hMul                 (instHMul.hMul                   ((Finset.filter (fun j => And (instLTNat.lt 0 j.val) (instLTNat.lt (instHAdd.hAdd j.val 1) n))                         Finset.univ).prod                     fun j => Real.tan (β j))                   (instHPow.hPow Real.pi (instHSub.hSub n 1)))                 (Real.cos FollowerLoadColumn.kappa0)))             (And               (Real.instLT.lt                 (FollowerLoadColumn.elemSymm                   (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β                     (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))                   (instHSub.hSub n 1))                 0)               (Real.instLT.lt (FollowerLoadColumn.kappaCritStrict (FollowerLoadColumn.alphaStar n) β)                 (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))))",
+      "FollowerLoadColumn.isLeast_pos_root_kappa0": "IsLeast (Set.ofPred fun x => And (Real.instLT.lt 0 x) (Eq (FollowerLoadColumn.Delta1 x) 0)) FollowerLoadColumn.kappa0",
+      "FollowerLoadColumn.isReducedConfig_self_of_isInterior": "∀ {n : Nat} {α β : Fin n → Real}, FollowerLoadColumn.IsInterior α β → FollowerLoadColumn.IsReducedConfig α β α β 1",
+      "FollowerLoadColumn.isReducedConfig_unique": "∀ {n m m' : Nat},   instLENat.le 1 m →     ∀ {α β : Fin n → Real} {αr βr : Fin m → Real} {α' β' : Fin m' → Real} {s s' : Real},       FollowerLoadColumn.IsReducedConfig α β αr βr s →         FollowerLoadColumn.IsReducedConfig α β α' β' s' →           Exists fun hm =>             And (Eq s' s) (∀ (r : Fin m'), And (Eq (α' r) (αr (Fin.cast hm r))) (Eq (β' r) (βr (Fin.cast hm r))))",
+      "FollowerLoadColumn.isStableMatrix_influenceMat_fin1_iff": "∀ (α β : Fin 1 → Real),   FollowerLoadColumn.IsInterior α β →     ∀ (κ : Real),       Iff (FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat α β κ))         (Real.instLT.lt 0 (FollowerLoadColumn.Delta1 κ))",
+      "FollowerLoadColumn.isStableMatrix_of_distinct_pos_roots": "∀ {n : Nat} {M : Matrix (Fin n) (Fin n) Real} {r : Fin n → Real},   StrictMono r →     (∀ (i : Fin n), Real.instLT.lt 0 (r i)) →       Eq M.charpoly           (Finset.univ.prod fun i => instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C (r i))) →         FollowerLoadColumn.IsStableMatrix M",
+      "FollowerLoadColumn.isStableMatrix_of_lt_kappaCritStrict": "∀ {n : Nat} {α β : Fin n → Real} {κ : Real},   Real.instLT.lt 0 κ →     Real.instLT.lt κ (FollowerLoadColumn.kappaCritStrict α β) →       FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat α β κ)",
+      "FollowerLoadColumn.isStableMatrix_smul_iff": "∀ {n : Nat} (M : Matrix (Fin n) (Fin n) Real) {s : Real},   Real.instLT.lt 0 s →     Iff (FollowerLoadColumn.IsStableMatrix (instHSMul.hSMul s M)) (FollowerLoadColumn.IsStableMatrix M)",
+      "FollowerLoadColumn.kappa0_bounds_cert": "And (Real.instLE.le (4493409 / 1000000) FollowerLoadColumn.kappa0)   (Real.instLE.le FollowerLoadColumn.kappa0 (4493410 / 1000000))",
+      "FollowerLoadColumn.kappa0_gt_pi": "Real.instLT.lt Real.pi FollowerLoadColumn.kappa0",
+      "FollowerLoadColumn.kappa0_lt_three_halves_pi": "Real.instLT.lt FollowerLoadColumn.kappa0 (instHMul.hMul (3 / 2) Real.pi)",
+      "FollowerLoadColumn.kappa0_pos": "Real.instLT.lt 0 FollowerLoadColumn.kappa0",
+      "FollowerLoadColumn.kappa1_bounds_cert": "And (Real.instLE.le (7725251 / 1000000) (FollowerLoadColumn.kappaRoot 1))   (Real.instLE.le (FollowerLoadColumn.kappaRoot 1) (7725252 / 1000000))",
+      "FollowerLoadColumn.kappa2_bounds_cert": "And (Real.instLE.le (10904121 / 1000000) (FollowerLoadColumn.kappaRoot 2))   (Real.instLE.le (FollowerLoadColumn.kappaRoot 2) (10904122 / 1000000))",
+      "FollowerLoadColumn.kappaCritActive_eq_kappaCritStrict_of_isInterior": "∀ {n : Nat},   instLENat.le 1 n →     ∀ {α β : Fin n → Real},       FollowerLoadColumn.IsInterior α β →         Eq (FollowerLoadColumn.kappaCritActive α β) (FollowerLoadColumn.kappaCritStrict α β)",
+      "FollowerLoadColumn.kappaCritActive_le_of_not_stable": "∀ {n : Nat} {α β : Fin n → Real} {κ : Real},   Real.instLT.lt 0 κ →     Not (FollowerLoadColumn.IsActiveStable α β κ) → Real.instLE.le (FollowerLoadColumn.kappaCritActive α β) κ",
+      "FollowerLoadColumn.kappaCritStrict_fin1": "∀ (α β : Fin 1 → Real),   FollowerLoadColumn.IsInterior α β → Eq (FollowerLoadColumn.kappaCritStrict α β) FollowerLoadColumn.kappa0",
+      "FollowerLoadColumn.kappaCritStrict_ge_of_stable": "∀ {n : Nat} {α β : Fin n → Real} {t₀ : Real},   Real.instLE.le 0 t₀ →     (∀ (κ : Real),         Real.instLT.lt 0 κ →           Real.instLT.lt κ t₀ → FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat α β κ)) →       BddAbove           (Set.ofPred fun t =>             And (Real.instLE.le 0 t)               (∀ (κ : Real),                 Real.instLT.lt 0 κ →                   Real.instLT.lt κ t → FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat α β κ))) →         Real.instLE.le t₀ (FollowerLoadColumn.kappaCritStrict α β)",
+      "FollowerLoadColumn.kappaCritStrict_le_of_not_stable": "∀ {n : Nat} {α β : Fin n → Real} {κ : Real},   Real.instLT.lt 0 κ →     Not (FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat α β κ)) →       Real.instLE.le (FollowerLoadColumn.kappaCritStrict α β) κ",
+      "FollowerLoadColumn.kappaCritStrict_nonneg": "∀ {n : Nat} (α β : Fin n → Real),   BddAbove       (Set.ofPred fun t =>         And (Real.instLE.le 0 t)           (∀ (κ : Real),             Real.instLT.lt 0 κ →               Real.instLT.lt κ t → FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat α β κ))) →     Real.instLE.le 0 (FollowerLoadColumn.kappaCritStrict α β)",
+      "FollowerLoadColumn.kappaRoot_mem_Ioo": "∀ (m : Nat),   And (Real.instLT.lt (instHMul.hMul (instHAdd.hAdd m 1).cast Real.pi) (FollowerLoadColumn.kappaRoot m))     (Real.instLT.lt (FollowerLoadColumn.kappaRoot m) (instHMul.hMul (instHAdd.hAdd m.cast (3 / 2)) Real.pi))",
+      "FollowerLoadColumn.kappaRoot_pos": "∀ (m : Nat), Real.instLT.lt 0 (FollowerLoadColumn.kappaRoot m)",
+      "FollowerLoadColumn.kappaRoot_spec": "∀ (m : Nat),   And     (And (Real.instLT.lt (instHMul.hMul (instHAdd.hAdd m 1).cast Real.pi) (FollowerLoadColumn.kappaRoot m))       (Real.instLT.lt (FollowerLoadColumn.kappaRoot m) (instHMul.hMul (instHAdd.hAdd m.cast (3 / 2)) Real.pi)))     (Eq (FollowerLoadColumn.Delta1 (FollowerLoadColumn.kappaRoot m)) 0)",
+      "FollowerLoadColumn.kappaRoot_strictMono": "StrictMono FollowerLoadColumn.kappaRoot",
+      "FollowerLoadColumn.kappaRoot_unique": "∀ {m : Nat} {x : Real},   Real.instLE.le (instHMul.hMul (instHAdd.hAdd m 1).cast Real.pi) x →     Real.instLE.le x (instHMul.hMul (instHAdd.hAdd m 2).cast Real.pi) →       Eq (FollowerLoadColumn.Delta1 x) 0 → Eq x (FollowerLoadColumn.kappaRoot m)",
+      "FollowerLoadColumn.lowerBanded_mul_deltaMat_apply": "∀ {n : Nat} (x : Fin n → Real) (i j : Fin n),   Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (FollowerLoadColumn.lowerBanded (FollowerLoadColumn.gapVec x))       (FollowerLoadColumn.deltaMat x) i j)     (if hi : instLTNat.lt 0 i.val then       instHSub.hSub (FollowerLoadColumn.diffQ x i j) (FollowerLoadColumn.diffQ x ⟨instHSub.hSub i.val 1, ⋯⟩ j)     else FollowerLoadColumn.diffQ x i j)",
+      "FollowerLoadColumn.mul_upperBanded_apply": "∀ {n : Nat} (M : Matrix (Fin n) (Fin n) Real) (h : Fin n → Real) (i k : Fin n),   Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul M (FollowerLoadColumn.upperBanded h) i k)     (instHAdd.hAdd (instHMul.hMul (M i k) (instHDiv.hDiv 1 (Real.sin (h k))))       (if hk1 : instLTNat.lt 0 k.val then         have k1 := ⟨instHSub.hSub k.val 1, ⋯⟩;         instHAdd.hAdd           (instHMul.hMul (M i k1)             (Real.instNeg.neg               (instHAdd.hAdd (instHDiv.hDiv (Real.cos (h k1)) (Real.sin (h k1)))                 (instHDiv.hDiv (Real.cos (h k)) (Real.sin (h k))))))           (if hk2 : instLTNat.lt 1 k.val then             have k2 := ⟨instHSub.hSub k.val 2, ⋯⟩;             instHMul.hMul (M i k2) (instHDiv.hDiv 1 (Real.sin (h k1)))           else 0)       else 0))",
+      "FollowerLoadColumn.multiset_prod_X_sub_C_coeff_sign": "∀ (s : Multiset Real) (k : Nat),   instLENat.le k s.card →     Eq       (instHMul.hMul (instHPow.hPow (-1) k)         (Finsupp.instFunLike.coe           (Multiset.map (fun r => instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C r)) s).prod.coeff           (instHSub.hSub s.card k)))       (Multiset.map Multiset.prod (Multiset.powersetCard k s)).sum",
+      "FollowerLoadColumn.multiset_prod_X_sub_C_monic": "∀ (s : Multiset Real),   (Multiset.map (fun r => instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C r)) s).prod.Monic",
+      "FollowerLoadColumn.multiset_prod_X_sub_C_natDegree": "∀ (s : Multiset Real),   Eq (Multiset.map (fun r => instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C r)) s).prod.natDegree     s.card",
+      "FollowerLoadColumn.neg_one_pow_mul_self": "∀ (k : Nat), Eq (instHMul.hMul (instHPow.hPow (-1) k) (instHPow.hPow (-1) k)) 1",
+      "FollowerLoadColumn.neg_one_pow_mul_sin_pos": "∀ {k : Nat} {x : Real},   Real.instLT.lt (instHMul.hMul k.cast Real.pi) x →     Real.instLT.lt x (instHMul.hMul (instHAdd.hAdd k 1).cast Real.pi) →       Real.instLT.lt 0 (instHMul.hMul (instHPow.hPow (-1) k) (Real.sin x))",
+      "FollowerLoadColumn.not_isStableMatrix_of_det_eq_zero": "∀ {n : Nat},   instLENat.le 1 n → ∀ {M : Matrix (Fin n) (Fin n) Real}, Eq M.det 0 → Not (FollowerLoadColumn.IsStableMatrix M)",
+      "FollowerLoadColumn.pFun_add_qFun_pos_of_Ioo_zero_pi": "∀ {h : Real},   Real.instLT.lt 0 h →     Real.instLT.lt h Real.pi → Real.instLT.lt 0 (instHAdd.hAdd (FollowerLoadColumn.pFun h) (FollowerLoadColumn.qFun h))",
+      "FollowerLoadColumn.pFun_pos_of_Ioo_zero_pi": "∀ {h : Real}, Real.instLT.lt 0 h → Real.instLT.lt h Real.pi → Real.instLT.lt 0 (FollowerLoadColumn.pFun h)",
+      "FollowerLoadColumn.pFun_sub_qFun_pos_of_Ioo_zero_pi": "∀ {h : Real},   Real.instLT.lt 0 h →     Real.instLT.lt h Real.pi → Real.instLT.lt 0 (instHSub.hSub (FollowerLoadColumn.pFun h) (FollowerLoadColumn.qFun h))",
+      "FollowerLoadColumn.part1_banded_factorization_and_minors": "∀ {n : Nat} (hn : instLENat.le 1 n) (x : Fin n → Real),   Real.instLT.lt 0 (x ⟨0, hn⟩) →     StrictMono x →       (∀ (j : Fin n) (k : Nat), instLENat.le 1 k → Ne (FollowerLoadColumn.gapVec x j) (instHMul.hMul k.cast Real.pi)) →         And           (Eq             (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul               (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul                 (FollowerLoadColumn.lowerBanded (FollowerLoadColumn.gapVec x)) (FollowerLoadColumn.deltaMat x))               (FollowerLoadColumn.upperBanded (FollowerLoadColumn.gapVec x)))             (FollowerLoadColumn.tridiagT (FollowerLoadColumn.gapVec x)))           (∀ (k : Nat),             instLENat.le 1 k →               ∀ (hk : instLENat.le k n),                 Eq (FollowerLoadColumn.deltaMat fun i => x ⟨i.val, ⋯⟩).det                   (instHMul.hMul                     (Finset.univ.prod fun j =>                       instHMul.hMul (FollowerLoadColumn.gapVec x ⟨j.val, ⋯⟩)                         (Real.sin (FollowerLoadColumn.gapVec x ⟨j.val, ⋯⟩)))                     (FollowerLoadColumn.tridiagT fun j => FollowerLoadColumn.gapVec x ⟨j.val, ⋯⟩).det))",
+      "FollowerLoadColumn.part1_variational_equivalence": "∀ {n : Nat} (hn : instLENat.le 1 n) (x : Fin n → Real),   Real.instLT.lt 0 (x ⟨0, hn⟩) →     StrictMono x →       Iff         (∀ (t : Real),           Real.instLT.lt 0 t →             Real.instLE.le t 1 → Real.instLT.lt 0 (FollowerLoadColumn.deltaMat fun i => instHMul.hMul t (x i)).det)         (∀ (w w' : Real → Real),           FollowerLoadColumn.InVariationalSpace x w w' →             (Exists fun ξ => And (Set.instMembership.mem (Set.Icc 0 (FollowerLoadColumn.lastNode x)) ξ) (Ne (w ξ) 0)) →               Real.instLT.lt 0 (FollowerLoadColumn.quadForm (FollowerLoadColumn.lastNode x) w w'))",
+      "FollowerLoadColumn.part2_det_pos_and_lower_bound": "And   (∀ (n : Nat) (hn : instLENat.le 1 n) (h : Fin n → Real),     Real.instLT.lt 0 (h ⟨0, hn⟩) →       Real.instLT.lt (h ⟨0, hn⟩) FollowerLoadColumn.kappa0 →         (∀ (i : Fin n), instLTNat.lt 0 i.val → And (Real.instLT.lt 0 (h i)) (Real.instLT.lt (h i) Real.pi)) →           Real.instLT.lt 0 (FollowerLoadColumn.deltaMat (FollowerLoadColumn.prefixSum h)).det)   (And     (∀ (α β : Fin 1 → Real),       FollowerLoadColumn.IsInterior α β → Eq (FollowerLoadColumn.kappaCritStrict α β) FollowerLoadColumn.kappa0)     (And       (∀ (n : Nat),         instLENat.le 2 n →           ∀ (η : Real),             Real.instLT.lt 0 η →               Real.instLT.lt η                   (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)) →                 Exists fun ε₀ =>                   And (Real.instLT.lt 0 ε₀)                     (∀ (ε : Real),                       Real.instLT.lt 0 ε →                         Real.instLT.lt ε ε₀ →                           have β := fun i =>                             Real.arctan (Real.instInv.inv (instHPow.hPow ε (instHSub.hSub (instHSub.hSub n 1) i.val)));                           And (FollowerLoadColumn.IsInterior (FollowerLoadColumn.alphaStar n) β)                             (∀ (κ : Real),                               Real.instLT.lt 0 κ →                                 Real.instLE.le κ                                     (instHSub.hSub                                       (instHAdd.hAdd FollowerLoadColumn.kappa0                                         (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi))                                       η) →                                   And                                     (FollowerLoadColumn.IsStableMatrix                                       (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β κ))                                     (Exists fun r =>                                       And (StrictMono r)                                         (And (∀ (i : Fin n), Real.instLT.lt 0 (r i))                                           (Eq                                             (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β                                                 κ).charpoly                                             (Finset.univ.prod fun i =>                                               instHSub.hSub Polynomial.X                                                 (RingHom.instFunLike.coe Polynomial.C (r i)))))))))       (∀ (n : Nat),         instLENat.le 1 n →           Real.instLE.le (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi))             (FollowerLoadColumn.kappaStarInterior n))))",
+      "FollowerLoadColumn.part2_non_attainment_at_alphaStar": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (β : Fin n → Real),       FollowerLoadColumn.IsAdmissible (FollowerLoadColumn.alphaStar n) β →         And           (FollowerLoadColumn.IsInterior (FollowerLoadColumn.alphaStar n) β →             And               (Eq                 (FollowerLoadColumn.elemSymm                   (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β                     (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))                   n)                 0)               (And                 (Eq                   (FollowerLoadColumn.elemSymm                     (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β                       (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))                     (instHSub.hSub n 1))                   (instHMul.hMul                     (instHMul.hMul                       ((Finset.filter (fun j => And (instLTNat.lt 0 j.val) (instLTNat.lt (instHAdd.hAdd j.val 1) n))                             Finset.univ).prod                         fun j => Real.tan (β j))                       (instHPow.hPow Real.pi (instHSub.hSub n 1)))                     (Real.cos FollowerLoadColumn.kappa0)))                 (Real.instLT.lt                   (FollowerLoadColumn.elemSymm                     (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β                       (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))                     (instHSub.hSub n 1))                   0)))           (And             (Real.instLT.lt (FollowerLoadColumn.kappaCritStrict (FollowerLoadColumn.alphaStar n) β)               (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))             (Real.instLT.lt (FollowerLoadColumn.kappaCritActive (FollowerLoadColumn.alphaStar n) β)               (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi))))",
+      "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich": "∀ {n : Nat},   instLENat.le 1 n →     And       (∀ (α β : Fin n → Real),         FollowerLoadColumn.IsAdmissible α β →           And             (Real.instLE.le (FollowerLoadColumn.kappaCritStrict α β) (FollowerLoadColumn.kappaRoot (instHSub.hSub n 1)))             (Real.instLE.le (FollowerLoadColumn.kappaCritActive α β)               (FollowerLoadColumn.kappaRoot (instHSub.hSub n 1))))       (And         (instLENat.le 2 n →           ∀ (α β : Fin n → Real),             FollowerLoadColumn.IsAdmissible α β →               Not (FollowerLoadColumn.IsInterior α β) →                 And                   (Real.instLT.lt (FollowerLoadColumn.kappaCritActive α β)                     (instHMul.hMul (instHSub.hSub n.cast (1 / 2)) Real.pi))                   (Real.instLT.lt (instHMul.hMul (instHSub.hSub n.cast (1 / 2)) Real.pi)                     (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi))))         (And           (And (Eq (FollowerLoadColumn.kappaStarActive n) (FollowerLoadColumn.kappaStarInterior n))             (Eq (FollowerLoadColumn.kappaStarStrict n) (FollowerLoadColumn.kappaStarInterior n)))           (And             (Real.instLE.le (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi))               (FollowerLoadColumn.kappaStarActive n))             (And               (Real.instLE.le (FollowerLoadColumn.kappaStarActive n) (FollowerLoadColumn.kappaRoot (instHSub.hSub n 1)))               (And                 (Real.instLT.lt (FollowerLoadColumn.kappaRoot (instHSub.hSub n 1))                   (instHMul.hMul (instHAdd.hAdd n.cast (1 / 2)) Real.pi))                 (Real.instLT.lt (instHSub.hSub (instHDiv.hDiv (instHMul.hMul 3 Real.pi) 2) FollowerLoadColumn.kappa0)                   (219 / 1000)))))))",
+      "FollowerLoadColumn.part4_first_mass_horizon": "∀ {n : Nat} (hn : instLENat.le 1 n),   And     (∀ (α : Fin n → Real),       StrictMono α →         Real.instLT.lt 0 (α ⟨0, hn⟩) →           Eq (α ⟨instHSub.hSub n 1, ⋯⟩) 1 →             Real.instLE.le (α ⟨0, hn⟩) (FollowerLoadColumn.alphaStar n ⟨0, hn⟩) →               Exists fun ν =>                 And (Real.instLT.lt 0 ν)                   (And                     (Real.instLE.le ν                       (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))                     (And (Eq (FollowerLoadColumn.deltaMat fun i => instHMul.hMul ν (α i)).det 0)                       (Ne α (FollowerLoadColumn.alphaStar n) →                         Real.instLT.lt ν                           (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi))))))     (∀ (α β : Fin n → Real),       FollowerLoadColumn.IsAdmissible α β →         Real.instLE.le (α ⟨0, hn⟩) (FollowerLoadColumn.alphaStar n ⟨0, hn⟩) →           And             (Real.instLE.le (FollowerLoadColumn.kappaCritActive α β)               (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))             (And               (Real.instLE.le (FollowerLoadColumn.kappaCritStrict α β)                 (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))               (Or (Ne α (FollowerLoadColumn.alphaStar n)) (instLENat.le 2 n) →                 And                   (Real.instLT.lt (FollowerLoadColumn.kappaCritActive α β)                     (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi)))                   (Real.instLT.lt (FollowerLoadColumn.kappaCritStrict α β)                     (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul (instHSub.hSub n.cast 1) Real.pi))))))",
+      "FollowerLoadColumn.part5_G_deriv2_pos": "∀ {d : Real},   Real.instLE.le (Real.instNeg.neg (3 / 10)) d →     Real.instLE.le d (3 / 10) →       Real.instLT.lt 0         (instHSub.hSub           (instHMul.hMul Real.pi             (instHSub.hSub (instHMul.hMul (instHMul.hMul 4 FollowerLoadColumn.kappa0) (Real.cos (instHMul.hMul 2 d)))               (instHMul.hMul 4 (Real.sin (instHMul.hMul 2 d)))))           (instHMul.hMul 2             (instHAdd.hAdd               (instHPow.hPow                 (instHSub.hSub (instHMul.hMul FollowerLoadColumn.kappa0 (Real.sin d)) (instHSub.hSub 1 (Real.cos d))) 2)               (instHMul.hMul                 (instHSub.hSub (instHMul.hMul FollowerLoadColumn.kappa0 (instHSub.hSub 1 (Real.cos d)))                   (instHSub.hSub d (Real.sin d)))                 (instHSub.hSub (instHMul.hMul FollowerLoadColumn.kappa0 (Real.cos d)) (Real.sin d))))))",
+      "FollowerLoadColumn.part5_G_deriv_pos": "∀ {d : Real},   Real.instLE.le (instHSub.hSub FollowerLoadColumn.kappa0 (instHMul.hMul 2 Real.pi)) d →     Real.instLE.le d (Real.instNeg.neg (3 / 2)) →       Real.instLT.lt 0         (instHSub.hSub           (instHMul.hMul Real.pi             (instHSub.hSub               (instHAdd.hAdd (instHMul.hMul (instHMul.hMul 2 FollowerLoadColumn.kappa0) (Real.sin (instHMul.hMul 2 d)))                 (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 d))))               2))           (instHMul.hMul 2             (instHMul.hMul               (instHSub.hSub (instHMul.hMul FollowerLoadColumn.kappa0 (instHSub.hSub 1 (Real.cos d)))                 (instHSub.hSub d (Real.sin d)))               (instHSub.hSub (instHMul.hMul FollowerLoadColumn.kappa0 (Real.sin d)) (instHSub.hSub 1 (Real.cos d))))))",
+      "FollowerLoadColumn.part5_G_pos_left": "∀ {d : Real},   Real.instLE.le (Real.instNeg.neg (3 / 2)) d →     Real.instLE.le d (Real.instNeg.neg (3 / 10)) →       Real.instLT.lt 0         (instHSub.hSub           (instHMul.hMul Real.pi             (instHSub.hSub               (instHAdd.hAdd (instHMul.hMul (instHMul.hMul 2 FollowerLoadColumn.kappa0) (instHPow.hPow (Real.sin d) 2))                 (Real.sin (instHMul.hMul 2 d)))               (instHMul.hMul 2 d)))           (instHPow.hPow             (instHSub.hSub (instHMul.hMul FollowerLoadColumn.kappa0 (instHSub.hSub 1 (Real.cos d)))               (instHSub.hSub d (Real.sin d)))             2))",
+      "FollowerLoadColumn.part5_G_pos_right": "∀ {d : Real},   Real.instLE.le (3 / 10) d →     Real.instLE.le d (instHSub.hSub FollowerLoadColumn.kappa0 Real.pi) →       Real.instLT.lt 0         (instHSub.hSub           (instHMul.hMul Real.pi             (instHSub.hSub               (instHAdd.hAdd (instHMul.hMul (instHMul.hMul 2 FollowerLoadColumn.kappa0) (instHPow.hPow (Real.sin d) 2))                 (Real.sin (instHMul.hMul 2 d)))               (instHMul.hMul 2 d)))           (instHPow.hPow             (instHSub.hSub (instHMul.hMul FollowerLoadColumn.kappa0 (instHSub.hSub 1 (Real.cos d)))               (instHSub.hSub d (Real.sin d)))             2))",
+      "FollowerLoadColumn.part5_delta3_bracket_neg": "∀ {y2 y3 : Real},   Real.instLE.le (162 / 100) y2 →     Real.instLE.le y2 (245 / 100) →       Real.instLE.le (instHSub.hSub (1061 / 100) FollowerLoadColumn.kappa0) y3 →         Real.instLE.le y3 (instHMul.hMul 2 Real.pi) →           Real.instLT.lt             (instHAdd.hAdd               (instHMul.hMul (FollowerLoadColumn.Delta1 y2)                 (instHMul.hMul (instHSub.hSub y3 y2) (Real.sin (instHSub.hSub y3 y2))))               (instHMul.hMul (instHMul.hMul y2 (Real.sin y2)) (FollowerLoadColumn.Delta1 (instHSub.hSub y3 y2))))             0",
+      "FollowerLoadColumn.part5_first_mass_horizon_and_exact_supremum_le_three": "And   (∀ (n : Nat) (hn : instLENat.le 1 n),     instLENat.le n 3 →       ∀ (α β : Fin n → Real) (κ : Real),         FollowerLoadColumn.IsInterior α β →           Real.instLT.lt 0 κ →             (∀ (ν : Real),                 Set.instMembership.mem (Set.Ioc 0 κ) ν →                   ∀ (k : Nat),                     instLENat.le 1 k →                       instLENat.le k n →                         Real.instLT.lt 0 (FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat α β ν) k)) →               Real.instLT.lt (instHMul.hMul (α ⟨0, hn⟩) κ) FollowerLoadColumn.kappa0)   (And     (∀ (n : Nat) (hn : instLENat.le 1 n),       instLENat.le n 3 →         ∀ (α β : Fin n → Real),           FollowerLoadColumn.IsInterior α β →             Real.instLE.le (instHMul.hMul (α ⟨0, hn⟩) (FollowerLoadColumn.kappaCritStrict α β))               FollowerLoadColumn.kappa0)     (And       (And (Eq (FollowerLoadColumn.kappaStarActive 1) FollowerLoadColumn.kappa0)         (And (Eq (FollowerLoadColumn.kappaStarActive 2) (instHAdd.hAdd FollowerLoadColumn.kappa0 Real.pi))           (Eq (FollowerLoadColumn.kappaStarActive 3)             (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul 2 Real.pi)))))       (And         (And (Eq (FollowerLoadColumn.kappaStarStrict 1) FollowerLoadColumn.kappa0)           (And (Eq (FollowerLoadColumn.kappaStarStrict 2) (instHAdd.hAdd FollowerLoadColumn.kappa0 Real.pi))             (Eq (FollowerLoadColumn.kappaStarStrict 3)               (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul 2 Real.pi)))))         (And (Eq (FollowerLoadColumn.kappaStarInterior 1) FollowerLoadColumn.kappa0)           (And (Eq (FollowerLoadColumn.kappaStarInterior 2) (instHAdd.hAdd FollowerLoadColumn.kappa0 Real.pi))             (Eq (FollowerLoadColumn.kappaStarInterior 3)               (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul 2 Real.pi))))))))",
+      "FollowerLoadColumn.part5_load9_certs": "∀ {x2 ν : Real},   Real.instLE.le (instHAdd.hAdd FollowerLoadColumn.kappa0 (245 / 100)) x2 →     Real.instLE.le x2 (instHAdd.hAdd FollowerLoadColumn.kappa0 Real.pi) →       Real.instLE.le (1061 / 100) ν →         Real.instLE.le ν (instHAdd.hAdd FollowerLoadColumn.kappa0 (instHMul.hMul 2 Real.pi)) →           have a1 := instHDiv.hDiv (instHMul.hMul 9 FollowerLoadColumn.kappa0) ν;           have a2 := instHDiv.hDiv (instHMul.hMul 9 x2) ν;           have v12 :=             instHAdd.hAdd               (instHMul.hMul                 (instHSub.hSub (instHSub.hSub 2 (instHMul.hMul 2 (Real.cos a1))) (instHMul.hMul a1 (Real.sin a1)))                 (instHMul.hMul (instHSub.hSub a2 a1) (Real.sin (instHSub.hSub a2 a1))))               (instHMul.hMul (FollowerLoadColumn.Delta1 a1) (FollowerLoadColumn.Delta1 (instHSub.hSub a2 a1)));           have v13 :=             instHAdd.hAdd               (instHMul.hMul                 (instHSub.hSub (instHSub.hSub 2 (instHMul.hMul 2 (Real.cos a1))) (instHMul.hMul a1 (Real.sin a1)))                 (instHMul.hMul (instHSub.hSub 9 a1) (Real.sin (instHSub.hSub 9 a1))))               (instHMul.hMul (FollowerLoadColumn.Delta1 a1) (FollowerLoadColumn.Delta1 (instHSub.hSub 9 a1)));           have v23 :=             instHAdd.hAdd               (instHMul.hMul                 (instHSub.hSub (instHSub.hSub 2 (instHMul.hMul 2 (Real.cos a2))) (instHMul.hMul a2 (Real.sin a2)))                 (instHMul.hMul (instHSub.hSub 9 a2) (Real.sin (instHSub.hSub 9 a2))))               (instHMul.hMul (FollowerLoadColumn.Delta1 a2) (FollowerLoadColumn.Delta1 (instHSub.hSub 9 a2)));           And (Real.instLT.lt 0 v12)             (And (Real.instLT.lt v13 0)               (And (Real.instLT.lt v23 0) (Real.instLT.lt (instHAdd.hAdd v13 (instHMul.hMul (22 / 10) v12)) 0)))",
+      "FollowerLoadColumn.part5_staircase_certs": "And   (And     (Real.instLT.lt       (instHDiv.hDiv (FollowerLoadColumn.Delta1 (1061 / 100))         (Real.instNeg.neg (FollowerLoadColumn.Delta1 (7535 / 1000))))       (22 / 10))     (Real.instLT.lt       (instHDiv.hDiv (Real.instNeg.neg (FollowerLoadColumn.Delta1 (10700 / 1000)))         (instHMul.hMul (instHSub.hSub (10700 / 1000) FollowerLoadColumn.kappa0)           (Real.sin (instHSub.hSub (10700 / 1000) FollowerLoadColumn.kappa0))))       (instHDiv.hDiv (Real.instNeg.neg (FollowerLoadColumn.Delta1 (7535 / 1000)))         (instHMul.hMul (instHSub.hSub (7535 / 1000) FollowerLoadColumn.kappa0)           (Real.sin (instHSub.hSub (7535 / 1000) FollowerLoadColumn.kappa0))))))   (And     (And       (Real.instLT.lt         (instHDiv.hDiv (FollowerLoadColumn.Delta1 (10700 / 1000))           (Real.instNeg.neg (FollowerLoadColumn.Delta1 (7594 / 1000))))         (22 / 10))       (Real.instLT.lt         (instHDiv.hDiv (Real.instNeg.neg (FollowerLoadColumn.Delta1 (10739 / 1000)))           (instHMul.hMul (instHSub.hSub (10739 / 1000) FollowerLoadColumn.kappa0)             (Real.sin (instHSub.hSub (10739 / 1000) FollowerLoadColumn.kappa0))))         (instHDiv.hDiv (Real.instNeg.neg (FollowerLoadColumn.Delta1 (7594 / 1000)))           (instHMul.hMul (instHSub.hSub (7594 / 1000) FollowerLoadColumn.kappa0)             (Real.sin (instHSub.hSub (7594 / 1000) FollowerLoadColumn.kappa0))))))     (And       (And         (Real.instLT.lt           (instHDiv.hDiv (FollowerLoadColumn.Delta1 (10739 / 1000))             (Real.instNeg.neg (FollowerLoadColumn.Delta1 (7619 / 1000))))           (22 / 10))         (Real.instLT.lt           (instHDiv.hDiv (Real.instNeg.neg (FollowerLoadColumn.Delta1 (10760 / 1000)))             (instHMul.hMul (instHSub.hSub (10760 / 1000) FollowerLoadColumn.kappa0)               (Real.sin (instHSub.hSub (10760 / 1000) FollowerLoadColumn.kappa0))))           (instHDiv.hDiv (Real.instNeg.neg (FollowerLoadColumn.Delta1 (7619 / 1000)))             (instHMul.hMul (instHSub.hSub (7619 / 1000) FollowerLoadColumn.kappa0)               (Real.sin (instHSub.hSub (7619 / 1000) FollowerLoadColumn.kappa0))))))       (And         (And           (Real.instLT.lt             (instHDiv.hDiv (FollowerLoadColumn.Delta1 (10760 / 1000))               (Real.instNeg.neg (FollowerLoadColumn.Delta1 (7630 / 1000))))             (22 / 10))           (Real.instLT.lt             (instHDiv.hDiv (Real.instNeg.neg (FollowerLoadColumn.Delta1 (10770 / 1000)))               (instHMul.hMul (instHSub.hSub (10770 / 1000) FollowerLoadColumn.kappa0)                 (Real.sin (instHSub.hSub (10770 / 1000) FollowerLoadColumn.kappa0))))             (instHDiv.hDiv (Real.instNeg.neg (FollowerLoadColumn.Delta1 (7630 / 1000)))               (instHMul.hMul (instHSub.hSub (7630 / 1000) FollowerLoadColumn.kappa0)                 (Real.sin (instHSub.hSub (7630 / 1000) FollowerLoadColumn.kappa0))))))         (Real.instLT.lt           (instHDiv.hDiv (FollowerLoadColumn.Delta1 (10770 / 1000))             (Real.instNeg.neg (FollowerLoadColumn.Delta1 (instHAdd.hAdd FollowerLoadColumn.kappa0 Real.pi))))           (22 / 10)))))",
+      "FollowerLoadColumn.part5_ystar_and_Phi_cert": "And   (Real.instLT.lt (Real.instNeg.neg (Real.cos FollowerLoadColumn.kappa0))     (instHDiv.hDiv (Real.sin (255356 / 100000)) (255356 / 100000)))   (And     (Real.instLT.lt (instHDiv.hDiv (Real.sin (255357 / 100000)) (255357 / 100000))       (Real.instNeg.neg (Real.cos FollowerLoadColumn.kappa0)))     (∀ (y : Real),       Real.instLE.le (255356 / 100000) y →         Real.instLE.le y (255357 / 100000) →           Real.instLT.lt             (instHDiv.hDiv (Real.instNeg.neg (FollowerLoadColumn.Delta1 (1061 / 100)))               (instHMul.hMul (instHSub.hSub (1061 / 100) FollowerLoadColumn.kappa0)                 (Real.sin (instHSub.hSub (1061 / 100) FollowerLoadColumn.kappa0))))             (instHDiv.hDiv (Real.instNeg.neg (FollowerLoadColumn.Delta1 (instHAdd.hAdd FollowerLoadColumn.kappa0 y)))               (instHMul.hMul y (Real.sin y)))))",
+      "FollowerLoadColumn.pi_bounds_cert": "And (Real.instLE.le (3141592 / 1000000) Real.pi) (Real.instLE.le Real.pi (3141593 / 1000000))",
+      "FollowerLoadColumn.prefixSum_eq_self_of_gapVec": "∀ {n : Nat} (x : Fin n → Real), Eq (FollowerLoadColumn.prefixSum (FollowerLoadColumn.gapVec x)) x",
+      "FollowerLoadColumn.prefixSum_strictMono": "∀ {n : Nat} {h : Fin n → Real}, (∀ (i : Fin n), Real.instLT.lt 0 (h i)) → StrictMono (FollowerLoadColumn.prefixSum h)",
+      "FollowerLoadColumn.prefixSum_succ": "∀ {n : Nat} (h : Fin n → Real) {k : Nat} (hk : instLTNat.lt (instHAdd.hAdd k 1) n),   Eq (FollowerLoadColumn.prefixSum h ⟨instHAdd.hAdd k 1, hk⟩)     (instHAdd.hAdd (FollowerLoadColumn.prefixSum h ⟨k, ⋯⟩) (h ⟨instHAdd.hAdd k 1, hk⟩))",
+      "FollowerLoadColumn.prefixSum_zero": "∀ {n : Nat} (hn : instLENat.le 1 n) (h : Fin n → Real), Eq (FollowerLoadColumn.prefixSum h ⟨0, hn⟩) (h ⟨0, hn⟩)",
+      "FollowerLoadColumn.prevNode_add_gapVec": "∀ {n : Nat} (x : Fin n → Real) (i : Fin n),   Eq (instHAdd.hAdd (FollowerLoadColumn.prevNode x i) (FollowerLoadColumn.gapVec x i)) (x i)",
+      "FollowerLoadColumn.signed_Delta1_strictMonoOn": "∀ (k : Nat),   StrictMonoOn (fun x => instHMul.hMul (instHPow.hPow (-1) k) (FollowerLoadColumn.Delta1 x))     (Set.Icc (instHMul.hMul k.cast Real.pi) (instHMul.hMul (instHAdd.hAdd k 1).cast Real.pi))",
+      "FollowerLoadColumn.sin_add_nat_mul_pi": "∀ (x : Real) (k : Nat),   Eq (Real.sin (instHAdd.hAdd x (instHMul.hMul k.cast Real.pi))) (instHMul.hMul (instHPow.hPow (-1) k) (Real.sin x))",
+      "FollowerLoadColumn.sin_kappaRoot": "∀ (m : Nat),   Eq (Real.sin (FollowerLoadColumn.kappaRoot m))     (instHMul.hMul (FollowerLoadColumn.kappaRoot m) (Real.cos (FollowerLoadColumn.kappaRoot m)))",
+      "FollowerLoadColumn.sin_nat_mul_pi": "∀ (k : Nat), Eq (Real.sin (instHMul.hMul k.cast Real.pi)) 0",
+      "FollowerLoadColumn.sin_ne_zero_of_ne_nat_mul_pi": "∀ {h : Real},   Real.instLT.lt 0 h → (∀ (k : Nat), instLENat.le 1 k → Ne h (instHMul.hMul k.cast Real.pi)) → Ne (Real.sin h) 0",
+      "FollowerLoadColumn.sin_taylor3_bound": "∀ (u : Real),   Real.instLE.le (abs (instHSub.hSub (Real.sin u) (instHSub.hSub u (instHDiv.hDiv (instHPow.hPow u 3) 6))))     (instHDiv.hDiv (instHPow.hPow (abs u) 5) 120)",
+      "FollowerLoadColumn.strictMono_fin_unique": "∀ {m : Nat} {f g : Fin m → Real},   StrictMono f → StrictMono g → Eq (Finset.image f Finset.univ) (Finset.image g Finset.univ) → Eq f g",
+      "FollowerLoadColumn.sum_rev_lt_of_ne_initial": "∀ {n k : Nat},   instLENat.le k n →     ∀ (I : Finset (Fin n)),       Eq I.card k →         Ne I (Finset.filter (fun i => instLTNat.lt i.val k) Finset.univ) →           instLENat.le (instHAdd.hAdd (I.sum fun i => instHSub.hSub (instHSub.hSub n 1) i.val) 1)             ((Finset.filter (fun i => instLTNat.lt i.val k) Finset.univ).sum fun i =>               instHSub.hSub (instHSub.hSub n 1) i.val)",
+      "FollowerLoadColumn.tan_kappaRoot": "∀ (m : Nat), Eq (Real.tan (FollowerLoadColumn.kappaRoot m)) (FollowerLoadColumn.kappaRoot m)",
+      "FollowerLoadColumn.tendsto_rescaled_deltaMat": "∀ {n : Nat} {x : Fin n → Real},   Monotone x →     Filter.Tendsto       (fun t =>         instHSMul.hSMul (Real.instInv.inv (instHPow.hPow t 3))           (FollowerLoadColumn.deltaMat fun i => instHMul.hMul t (x i)))       (nhdsWithin 0 (Set.instCompl.compl (Set.instSingletonSet.singleton 0))) (nhds (FollowerLoadColumn.G0Mat x))",
+      "FollowerLoadColumn.three_pi_div_two_sub_kappa0_lt": "Real.instLT.lt (instHSub.hSub (instHDiv.hDiv (instHMul.hMul 3 Real.pi) 2) FollowerLoadColumn.kappa0) (219 / 1000)",
+      "FollowerLoadColumn.tridiagT_symm": "∀ {n : Nat} (h : Fin n → Real) (i j : Fin n), Eq (FollowerLoadColumn.tridiagT h i j) (FollowerLoadColumn.tridiagT h j i)",
+      "FollowerLoadColumn.trig_three_term_cos_zero": "∀ (x₁ h₁ h₂ : Real),   Ne (Real.sin h₁) 0 →     Ne (Real.sin h₂) 0 →       Eq         (instHAdd.hAdd           (instHAdd.hAdd (instHMul.hMul (Real.cos (instHSub.hSub x₁ h₁)) (instHDiv.hDiv 1 (Real.sin h₁)))             (instHMul.hMul (Real.cos x₁)               (Real.instNeg.neg                 (instHAdd.hAdd (instHDiv.hDiv (Real.cos h₁) (Real.sin h₁))                   (instHDiv.hDiv (Real.cos h₂) (Real.sin h₂))))))           (instHMul.hMul (Real.cos (instHAdd.hAdd x₁ h₂)) (instHDiv.hDiv 1 (Real.sin h₂))))         0",
+      "FollowerLoadColumn.trig_three_term_sin_zero": "∀ (y x₁ h₁ h₂ : Real),   Ne (Real.sin h₁) 0 →     Ne (Real.sin h₂) 0 →       Eq         (instHAdd.hAdd           (instHAdd.hAdd             (instHMul.hMul (Real.sin (instHSub.hSub y (instHSub.hSub x₁ h₁))) (instHDiv.hDiv 1 (Real.sin h₁)))             (instHMul.hMul (Real.sin (instHSub.hSub y x₁))               (Real.instNeg.neg                 (instHAdd.hAdd (instHDiv.hDiv (Real.cos h₁) (Real.sin h₁))                   (instHDiv.hDiv (Real.cos h₂) (Real.sin h₂))))))           (instHMul.hMul (Real.sin (instHSub.hSub y (instHAdd.hAdd x₁ h₂))) (instHDiv.hDiv 1 (Real.sin h₂))))         0"
+    },
+    "verify_axiom_queries_count": 154,
+    "trusted_definition_surface": [
+      "FollowerLoadColumn.Delta1 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.G0Mat (FollowerLoadColumn.G0)",
+      "FollowerLoadColumn.G0Mat._proof_1 (FollowerLoadColumn.G0)",
+      "FollowerLoadColumn.G0Mat._proof_2 (FollowerLoadColumn.G0)",
+      "FollowerLoadColumn.InVariationalSpace (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.IsActiveStable (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.IsAdmissible (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.IsAdmissible._proof_1 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.IsInterior (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.IsReducedConfig (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.IsStableMatrix._proof_1 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.IsStableMatrix._proof_2 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.IsStableMatrix._proof_3 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.alphaStar (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.blockB (FollowerLoadColumn.Part2)",
+      "FollowerLoadColumn.blockR (FollowerLoadColumn.Part2)",
+      "FollowerLoadColumn.blockR._proof_1 (FollowerLoadColumn.Part2)",
+      "FollowerLoadColumn.blockR._proof_2 (FollowerLoadColumn.Part2)",
+      "FollowerLoadColumn.blockR_eq_explicit._proof_2 (FollowerLoadColumn.Part2)",
+      "FollowerLoadColumn.deltaKernel (FollowerLoadColumn.BoundaryReduction)",
+      "FollowerLoadColumn.deltaMat (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.diffQ (FollowerLoadColumn.Part1Banded)",
+      "FollowerLoadColumn.diffQ._proof_1 (FollowerLoadColumn.Part1Banded)",
+      "FollowerLoadColumn.elemSymm (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.gapVec (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.influenceMat (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.kappa0 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.kappaCritActive (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.kappaCritStrict (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.kappaRoot (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.kappaRoot._proof_1 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.kappaRoot._proof_2 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.kappaStarActive (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.kappaStarInterior (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.kappaStarStrict (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.lastNode (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.lastNode._proof_1 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.lowerBanded (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.lowerBanded._proof_1 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.mul_upperBanded_apply._proof_2 (FollowerLoadColumn.Part1Banded)",
+      "FollowerLoadColumn.pFun (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.prefixSum (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.prevNode (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.prevNode._proof_1 (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.qFun (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.quadForm (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.rescaledDeltaMat (FollowerLoadColumn.G0)",
+      "FollowerLoadColumn.tridiagT (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.upperBanded (FollowerLoadColumn.Defs)",
+      "FollowerLoadColumn.upperBanded._proof_1 (FollowerLoadColumn.Defs)"
+    ],
+    "custom_definition_count": 51,
+    "spec_comparator_checked": 36,
+    "spec_comparator_theorems_checked": 8,
+    "spec_comparator_definitions_checked": 28,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "statements": {
+      "FollowerLoadColumn.degenerate_boundary_reduction": "∀ {n : ℕ}, 2 ≤ n → ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → ¬FollowerLoadColumn.IsInterior α β → ∃ (m : ℕ) (αr : Fin m → ℝ) (βr : Fin m → ℝ) (s : ℝ), 1 ≤ m ∧ m < n ∧ FollowerLoadColumn.IsReducedConfig α β αr βr s ∧ (∀ (m' : ℕ) (α' β' : Fin m' → ℝ) (s' : ℝ), FollowerLoadColumn.IsReducedConfig α β α' β' s' → ∃ (hm : m' = m), s' = s ∧ ∀ (r : Fin m'), α' r = αr (Fin.cast hm r) ∧ β' r = βr (Fin.cast hm r)) ∧ (∀ (κ : ℝ), 0 < κ → (FollowerLoadColumn.influenceMat α β κ).charpoly = Polynomial.X ^ (n - m) * (s • FollowerLoadColumn.influenceMat αr βr κ).charpoly ∧ ∀ (z : ℂ), z ≠ 0 → ∀ (k : ℕ), 1 ≤ k → Module.finrank ℂ ↥((Matrix.toLin' ((FollowerLoadColumn.influenceMat α β κ).map Complex.ofReal) - z • LinearMap.id) ^ k).ker = Module.finrank ℂ ↥((Matrix.toLin' ((s • FollowerLoadColumn.influenceMat αr βr κ).map Complex.ofReal) - z • LinearMap.id) ^ k).ker) ∧ FollowerLoadColumn.kappaCritActive α β = FollowerLoadColumn.kappaCritStrict αr βr ∧ FollowerLoadColumn.kappaCritStrict α β = 0",
+      "FollowerLoadColumn.part1_banded_factorization_and_minors": "∀ {n : ℕ} (hn : 1 ≤ n) (x : Fin n → ℝ), 0 < x ⟨0, hn⟩ → StrictMono x → (∀ (j : Fin n) (k : ℕ), 1 ≤ k → FollowerLoadColumn.gapVec x j ≠ ↑k * Real.pi) → FollowerLoadColumn.lowerBanded (FollowerLoadColumn.gapVec x) * FollowerLoadColumn.deltaMat x * FollowerLoadColumn.upperBanded (FollowerLoadColumn.gapVec x) = FollowerLoadColumn.tridiagT (FollowerLoadColumn.gapVec x) ∧ ∀ (k : ℕ), 1 ≤ k → ∀ (hk : k ≤ n), (FollowerLoadColumn.deltaMat fun (i : Fin k) => x ⟨↑i, ⋯⟩).det = (∏ j : Fin k, FollowerLoadColumn.gapVec x ⟨↑j, ⋯⟩ * Real.sin (FollowerLoadColumn.gapVec x ⟨↑j, ⋯⟩)) * (FollowerLoadColumn.tridiagT fun (j : Fin k) => FollowerLoadColumn.gapVec x ⟨↑j, ⋯⟩).det",
+      "FollowerLoadColumn.part1_variational_equivalence": "∀ {n : ℕ} (hn : 1 ≤ n) (x : Fin n → ℝ), 0 < x ⟨0, hn⟩ → StrictMono x → ((∀ (t : ℝ), 0 < t → t ≤ 1 → 0 < (FollowerLoadColumn.deltaMat fun (i : Fin n) => t * x i).det) ↔ ∀ (w w' : ℝ → ℝ), FollowerLoadColumn.InVariationalSpace x w w' → (∃ ξ ∈ Set.Icc 0 (FollowerLoadColumn.lastNode x), w ξ ≠ 0) → 0 < FollowerLoadColumn.quadForm (FollowerLoadColumn.lastNode x) w w')",
+      "FollowerLoadColumn.part2_det_pos_and_lower_bound": "(∀ (n : ℕ) (hn : 1 ≤ n) (h : Fin n → ℝ), 0 < h ⟨0, hn⟩ → h ⟨0, hn⟩ < FollowerLoadColumn.kappa0 → (∀ (i : Fin n), 0 < ↑i → 0 < h i ∧ h i < Real.pi) → 0 < (FollowerLoadColumn.deltaMat (FollowerLoadColumn.prefixSum h)).det) ∧\n  (∀ (α β : Fin 1 → ℝ), FollowerLoadColumn.IsInterior α β → FollowerLoadColumn.kappaCritStrict α β = FollowerLoadColumn.kappa0) ∧\n    (∀ (n : ℕ),\n        2 ≤ n →\n          ∀ (η : ℝ),\n            0 < η →\n              η < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi →\n                ∃ (ε₀ : ℝ),\n                  0 < ε₀ ∧\n                    ∀ (ε : ℝ),\n                      0 < ε →\n                        ε < ε₀ →\n                          have β := fun (i : Fin n) => Real.arctan (ε ^ (n - 1 - ↑i))⁻¹;\n                          FollowerLoadColumn.IsInterior (FollowerLoadColumn.alphaStar n) β ∧ ∀ (κ : ℝ), 0 < κ → κ ≤ FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi - η → FollowerLoadColumn.IsStableMatrix (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β κ) ∧ ∃ (r : Fin n → ℝ), StrictMono r ∧ (∀ (i : Fin n), 0 < r i) ∧ (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β κ).charpoly = ∏ i : Fin n, (Polynomial.X - Polynomial.C (r i))) ∧\n      ∀ (n : ℕ), 1 ≤ n → FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ≤ FollowerLoadColumn.kappaStarInterior n",
+      "FollowerLoadColumn.part2_non_attainment_at_alphaStar": "∀ {n : ℕ}, 2 ≤ n → ∀ (β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible (FollowerLoadColumn.alphaStar n) β → (FollowerLoadColumn.IsInterior (FollowerLoadColumn.alphaStar n) β → FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β (FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)) n = 0 ∧ FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β (FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)) (n - 1) = (∏ j : Fin n with 0 < ↑j ∧ ↑j + 1 < n, Real.tan (β j)) * Real.pi ^ (n - 1) * Real.cos FollowerLoadColumn.kappa0 ∧ FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat (FollowerLoadColumn.alphaStar n) β (FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)) (n - 1) < 0) ∧ FollowerLoadColumn.kappaCritStrict (FollowerLoadColumn.alphaStar n) β < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ∧ FollowerLoadColumn.kappaCritActive (FollowerLoadColumn.alphaStar n) β < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi",
+      "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich": "∀ {n : ℕ}, 1 ≤ n → (∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → FollowerLoadColumn.kappaCritStrict α β ≤ FollowerLoadColumn.kappaRoot (n - 1) ∧ FollowerLoadColumn.kappaCritActive α β ≤ FollowerLoadColumn.kappaRoot (n - 1)) ∧ (2 ≤ n → ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → ¬FollowerLoadColumn.IsInterior α β → FollowerLoadColumn.kappaCritActive α β < (↑n - 1 / 2) * Real.pi ∧ (↑n - 1 / 2) * Real.pi < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi) ∧ (FollowerLoadColumn.kappaStarActive n = FollowerLoadColumn.kappaStarInterior n ∧ FollowerLoadColumn.kappaStarStrict n = FollowerLoadColumn.kappaStarInterior n) ∧ FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ≤ FollowerLoadColumn.kappaStarActive n ∧ FollowerLoadColumn.kappaStarActive n ≤ FollowerLoadColumn.kappaRoot (n - 1) ∧ FollowerLoadColumn.kappaRoot (n - 1) < (↑n + 1 / 2) * Real.pi ∧ 3 * Real.pi / 2 - FollowerLoadColumn.kappa0 < 219 / 1000",
+      "FollowerLoadColumn.part4_first_mass_horizon": "∀ {n : ℕ} (hn : 1 ≤ n), (∀ (α : Fin n → ℝ), StrictMono α → 0 < α ⟨0, hn⟩ → α ⟨n - 1, ⋯⟩ = 1 → α ⟨0, hn⟩ ≤ FollowerLoadColumn.alphaStar n ⟨0, hn⟩ → ∃ (ν : ℝ), 0 < ν ∧ ν ≤ FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ∧ (FollowerLoadColumn.deltaMat fun (i : Fin n) => ν * α i).det = 0 ∧ (α ≠ FollowerLoadColumn.alphaStar n → ν < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)) ∧ ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsAdmissible α β → α ⟨0, hn⟩ ≤ FollowerLoadColumn.alphaStar n ⟨0, hn⟩ → FollowerLoadColumn.kappaCritActive α β ≤ FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ∧ FollowerLoadColumn.kappaCritStrict α β ≤ FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ∧ (α ≠ FollowerLoadColumn.alphaStar n ∨ 2 ≤ n → FollowerLoadColumn.kappaCritActive α β < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi ∧ FollowerLoadColumn.kappaCritStrict α β < FollowerLoadColumn.kappa0 + (↑n - 1) * Real.pi)",
+      "FollowerLoadColumn.part5_first_mass_horizon_and_exact_supremum_le_three": "(∀ (n : ℕ) (hn : 1 ≤ n), n ≤ 3 → ∀ (α β : Fin n → ℝ) (κ : ℝ), FollowerLoadColumn.IsInterior α β → 0 < κ → (∀ ν ∈ Set.Ioc 0 κ, ∀ (k : ℕ), 1 ≤ k → k ≤ n → 0 < FollowerLoadColumn.elemSymm (FollowerLoadColumn.influenceMat α β ν) k) → α ⟨0, hn⟩ * κ < FollowerLoadColumn.kappa0) ∧ (∀ (n : ℕ) (hn : 1 ≤ n), n ≤ 3 → ∀ (α β : Fin n → ℝ), FollowerLoadColumn.IsInterior α β → α ⟨0, hn⟩ * FollowerLoadColumn.kappaCritStrict α β ≤ FollowerLoadColumn.kappa0) ∧ (FollowerLoadColumn.kappaStarActive 1 = FollowerLoadColumn.kappa0 ∧ FollowerLoadColumn.kappaStarActive 2 = FollowerLoadColumn.kappa0 + Real.pi ∧ FollowerLoadColumn.kappaStarActive 3 = FollowerLoadColumn.kappa0 + 2 * Real.pi) ∧ (FollowerLoadColumn.kappaStarStrict 1 = FollowerLoadColumn.kappa0 ∧ FollowerLoadColumn.kappaStarStrict 2 = FollowerLoadColumn.kappa0 + Real.pi ∧ FollowerLoadColumn.kappaStarStrict 3 = FollowerLoadColumn.kappa0 + 2 * Real.pi) ∧ FollowerLoadColumn.kappaStarInterior 1 = FollowerLoadColumn.kappa0 ∧ FollowerLoadColumn.kappaStarInterior 2 = FollowerLoadColumn.kappa0 + Real.pi ∧ FollowerLoadColumn.kappaStarInterior 3 = FollowerLoadColumn.kappa0 + 2 * Real.pi"
+    },
+    "statement_sha256": {
+      "FollowerLoadColumn.degenerate_boundary_reduction": "5d90de946e9161bc63be62f5fb6973ce8a4809bbbb49c6861c9c951706cf0af4",
+      "FollowerLoadColumn.part1_banded_factorization_and_minors": "246f8a22bf96a358201dad044e7fb023a08368c87223fe296f05f6d515efea90",
+      "FollowerLoadColumn.part1_variational_equivalence": "58e7023b1d10a6211b67ec0d35194e9d28aebf0aee5952de4b24b059b82bac03",
+      "FollowerLoadColumn.part2_det_pos_and_lower_bound": "c4ad89bd5f9c41e5a34c9c2722fa12344986c834268676bcd7eb8e89d18d0b91",
+      "FollowerLoadColumn.part2_non_attainment_at_alphaStar": "ed2c12f32caa0b7d298eb0a2f3643e9ff49b2b77771f8a5c70eb7b0d51e307aa",
+      "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich": "745021e53370802f33df756225ece4626c9221eb9b184bcb86df63f1107ebf67",
+      "FollowerLoadColumn.part4_first_mass_horizon": "497d55a5664adc4ac7b62b2cd982e878b60c359cee141ec46f529581fdd66f3b",
+      "FollowerLoadColumn.part5_first_mass_horizon_and_exact_supremum_le_three": "05ac04e9049b2190785a33ffd9d39fccbe465200d08469fb5563b1c2c0d0757b"
+    },
+    "binders": {
+      "FollowerLoadColumn.degenerate_boundary_reduction": 6,
+      "FollowerLoadColumn.part1_banded_factorization_and_minors": 6,
+      "FollowerLoadColumn.part1_variational_equivalence": 5,
+      "FollowerLoadColumn.part2_det_pos_and_lower_bound": 0,
+      "FollowerLoadColumn.part2_non_attainment_at_alphaStar": 4,
+      "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich": 2,
+      "FollowerLoadColumn.part4_first_mass_horizon": 2,
+      "FollowerLoadColumn.part5_first_mass_horizon_and_exact_supremum_le_three": 0
+    },
+    "witness_coverage": {
+      "FollowerLoadColumn.degenerate_boundary_reduction": "required",
+      "FollowerLoadColumn.part1_banded_factorization_and_minors": "required",
+      "FollowerLoadColumn.part1_variational_equivalence": "required",
+      "FollowerLoadColumn.part2_det_pos_and_lower_bound": "inapplicable",
+      "FollowerLoadColumn.part2_non_attainment_at_alphaStar": "required",
+      "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich": "required",
+      "FollowerLoadColumn.part4_first_mass_horizon": "required",
+      "FollowerLoadColumn.part5_first_mass_horizon_and_exact_supremum_le_three": "inapplicable"
+    },
+    "nonvacuity": {
+      "FollowerLoadColumn.degenerate_boundary_reduction": "∃ (n : ℕ) (_ : 2 ≤ n) (α : Fin n → ℝ) (β : Fin n → ℝ) (_ : FollowerLoadColumn.IsAdmissible α β) (_ : ¬FollowerLoadColumn.IsInterior α β), True",
+      "FollowerLoadColumn.part1_banded_factorization_and_minors": "∃ (n : ℕ) (hn : 1 ≤ n) (x : Fin n → ℝ) (_ : 0 < x ⟨0, hn⟩) (_ : StrictMono x) (_ : ∀ (j : Fin n) (k : ℕ), 1 ≤ k → FollowerLoadColumn.gapVec x j ≠ ↑k * Real.pi), True",
+      "FollowerLoadColumn.part1_variational_equivalence": "∃ (n : ℕ) (hn : 1 ≤ n) (x : Fin n → ℝ) (_ : 0 < x ⟨0, hn⟩) (_ : StrictMono x), True",
+      "FollowerLoadColumn.part2_det_pos_and_lower_bound": "True",
+      "FollowerLoadColumn.part2_non_attainment_at_alphaStar": "∃ (n : ℕ) (_ : 2 ≤ n) (β : Fin n → ℝ) (_ : FollowerLoadColumn.IsAdmissible (FollowerLoadColumn.alphaStar n) β), True",
+      "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich": "∃ (n : ℕ) (_ : 1 ≤ n), True",
+      "FollowerLoadColumn.part4_first_mass_horizon": "∃ (n : ℕ) (_ : 1 ≤ n), True",
+      "FollowerLoadColumn.part5_first_mass_horizon_and_exact_supremum_le_three": "True"
+    },
+    "witnesses": {
+      "FollowerLoadColumn.degenerate_boundary_reduction": [
+        "FollowerLoadColumn.Sanity.witness_degenerate_boundary_reduction"
+      ],
+      "FollowerLoadColumn.part1_banded_factorization_and_minors": [
+        "FollowerLoadColumn.Sanity.witness_part1_banded_factorization_and_minors"
+      ],
+      "FollowerLoadColumn.part1_variational_equivalence": [
+        "FollowerLoadColumn.Sanity.witness_part1_variational_equivalence"
+      ],
+      "FollowerLoadColumn.part2_det_pos_and_lower_bound": [],
+      "FollowerLoadColumn.part2_non_attainment_at_alphaStar": [
+        "FollowerLoadColumn.Sanity.witness_part2_non_attainment_at_alphaStar"
+      ],
+      "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich": [
+        "FollowerLoadColumn.Sanity.witness_part3_universal_upper_bound_and_sandwich",
+        "FollowerLoadColumn.Sanity.witness_part4_first_mass_horizon"
+      ],
+      "FollowerLoadColumn.part4_first_mass_horizon": [
+        "FollowerLoadColumn.Sanity.witness_part3_universal_upper_bound_and_sandwich",
+        "FollowerLoadColumn.Sanity.witness_part4_first_mass_horizon"
+      ],
+      "FollowerLoadColumn.part5_first_mass_horizon_and_exact_supremum_le_three": []
+    },
+    "surface": [
+      "FollowerLoadColumn.kappaCritStrict",
+      "FollowerLoadColumn.influenceMat",
+      "FollowerLoadColumn.deltaMat",
+      "FollowerLoadColumn.IsStableMatrix",
+      "FollowerLoadColumn.kappaCritActive",
+      "FollowerLoadColumn.IsActiveStable",
+      "FollowerLoadColumn.IsReducedConfig",
+      "FollowerLoadColumn.IsInterior",
+      "FollowerLoadColumn.IsAdmissible",
+      "FollowerLoadColumn.tridiagT",
+      "FollowerLoadColumn.qFun",
+      "FollowerLoadColumn.pFun",
+      "FollowerLoadColumn.upperBanded",
+      "FollowerLoadColumn.lowerBanded",
+      "FollowerLoadColumn.gapVec",
+      "FollowerLoadColumn.prevNode",
+      "FollowerLoadColumn.quadForm",
+      "FollowerLoadColumn.lastNode",
+      "FollowerLoadColumn.InVariationalSpace",
+      "FollowerLoadColumn.kappaStarInterior",
+      "FollowerLoadColumn.alphaStar",
+      "FollowerLoadColumn.kappa0",
+      "FollowerLoadColumn.kappaRoot",
+      "FollowerLoadColumn.Delta1",
+      "FollowerLoadColumn.prefixSum",
+      "FollowerLoadColumn.elemSymm",
+      "FollowerLoadColumn.kappaStarStrict",
+      "FollowerLoadColumn.kappaStarActive"
+    ],
+    "domain_model_surface": [
+      "FollowerLoadColumn.kappaCritStrict",
+      "FollowerLoadColumn.influenceMat",
+      "FollowerLoadColumn.deltaMat",
+      "FollowerLoadColumn.IsStableMatrix",
+      "FollowerLoadColumn.kappaCritActive",
+      "FollowerLoadColumn.IsActiveStable",
+      "FollowerLoadColumn.IsReducedConfig",
+      "FollowerLoadColumn.IsInterior",
+      "FollowerLoadColumn.IsAdmissible",
+      "FollowerLoadColumn.tridiagT",
+      "FollowerLoadColumn.qFun",
+      "FollowerLoadColumn.pFun",
+      "FollowerLoadColumn.upperBanded",
+      "FollowerLoadColumn.lowerBanded",
+      "FollowerLoadColumn.gapVec",
+      "FollowerLoadColumn.prevNode",
+      "FollowerLoadColumn.quadForm",
+      "FollowerLoadColumn.lastNode",
+      "FollowerLoadColumn.InVariationalSpace",
+      "FollowerLoadColumn.kappaStarInterior",
+      "FollowerLoadColumn.alphaStar",
+      "FollowerLoadColumn.kappa0",
+      "FollowerLoadColumn.kappaRoot",
+      "FollowerLoadColumn.Delta1",
+      "FollowerLoadColumn.prefixSum",
+      "FollowerLoadColumn.elemSymm",
+      "FollowerLoadColumn.kappaStarStrict",
+      "FollowerLoadColumn.kappaStarActive"
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.quadForm"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_quadForm_zero",
+        "statement": "(FollowerLoadColumn.quadForm 1 (fun (x : ℝ) => 0) fun (x : ℝ) => 0) = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.IsAdmissible",
+          "FollowerLoadColumn.IsInterior"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_boundary_tip_merge_fin2",
+        "statement": "FollowerLoadColumn.IsAdmissible ![1, 1] ![Real.pi / 4, Real.pi / 4] ∧ ¬FollowerLoadColumn.IsInterior ![1, 1] ![Real.pi / 4, Real.pi / 4]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.lowerBanded"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_lowerBanded_fin1_ne_zero",
+        "statement": "FollowerLoadColumn.lowerBanded ![1] 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.kappa0"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappa0_ne_zero",
+        "statement": "FollowerLoadColumn.kappa0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.tridiagT"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_tridiagT_fin1_ne_zero",
+        "statement": "FollowerLoadColumn.tridiagT ![Real.pi / 2] 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.lastNode"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_lastNode_fin1",
+        "statement": "FollowerLoadColumn.lastNode ![1] = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.IsReducedConfig"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_not_isReducedConfig_wrong_scale",
+        "statement": "¬FollowerLoadColumn.IsReducedConfig ![1, 1] ![Real.pi / 4, Real.pi / 4] ![1] ![Real.pi / 4] 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.lowerBanded"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_lowerBanded_fin1",
+        "statement": "FollowerLoadColumn.lowerBanded ![1] 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.IsAdmissible",
+          "FollowerLoadColumn.IsInterior"
+        ],
+        "name": "FollowerLoadColumn.Sanity.witness_degenerate_boundary_reduction",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (α : Fin n → ℝ) (β : Fin n → ℝ) (_ : FollowerLoadColumn.IsAdmissible α β) (_ : ¬FollowerLoadColumn.IsInterior α β), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.deltaMat"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_deltaMat_zero",
+        "statement": "FollowerLoadColumn.deltaMat ![0] 0 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.influenceMat"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_influenceMat_zero",
+        "statement": "FollowerLoadColumn.influenceMat ![1] ![Real.pi / 4] 0 0 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.deltaMat"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_deltaMat_pi_div_two_ne_zero",
+        "statement": "FollowerLoadColumn.deltaMat ![Real.pi / 2] 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.kappaStarStrict"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaStarStrict_one_ne_zero",
+        "statement": "FollowerLoadColumn.kappaStarStrict 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.kappa0"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappa0_pos",
+        "statement": "0 < FollowerLoadColumn.kappa0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.prefixSum"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_prefixSum_fin2_ne_two",
+        "statement": "FollowerLoadColumn.prefixSum ![1, 2] 1 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.prevNode"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_prevNode_fin2",
+        "statement": "FollowerLoadColumn.prevNode ![1, 3] 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.qFun"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_qFun_pi_div_two",
+        "statement": "FollowerLoadColumn.qFun (Real.pi / 2) = 1 - 2 / Real.pi"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.kappaStarInterior"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaStarInterior_one_ne_zero",
+        "statement": "FollowerLoadColumn.kappaStarInterior 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "FollowerLoadColumn.Sanity.witness_part1_variational_equivalence",
+        "statement": "∃ (n : ℕ) (hn : 1 ≤ n) (x : Fin n → ℝ) (_ : 0 < x ⟨0, hn⟩) (_ : StrictMono x), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.qFun"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_qFun_pi_div_two_ne_zero",
+        "statement": "FollowerLoadColumn.qFun (Real.pi / 2) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.alphaStar"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_alphaStar_fin2_last",
+        "statement": "FollowerLoadColumn.alphaStar 2 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.gapVec",
+          "FollowerLoadColumn.prefixSum"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_gapVec_prefixSum_fin2",
+        "statement": "FollowerLoadColumn.gapVec ![1, 3] = ![1, 2] ∧ FollowerLoadColumn.prefixSum ![1, 2] = ![1, 3]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.kappaCritStrict",
+          "FollowerLoadColumn.kappa0"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaCritStrict_tip_merge_ne_kappa0",
+        "statement": "FollowerLoadColumn.kappaCritStrict ![1, 1] ![Real.pi / 4, Real.pi / 4] ≠ FollowerLoadColumn.kappa0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.influenceMat"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_influenceMat_pi_div_two_ne_zero",
+        "statement": "FollowerLoadColumn.influenceMat ![1] ![Real.pi / 4] (Real.pi / 2) 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.InVariationalSpace",
+          "FollowerLoadColumn.lastNode"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_inVariationalSpace_nontrivial",
+        "statement": "(FollowerLoadColumn.InVariationalSpace ![1] (fun (ξ : ℝ) => Real.sin (2 * Real.pi * ξ)) fun (ξ : ℝ) => 2 * Real.pi * Real.cos (2 * Real.pi * ξ)) ∧ ∃ ξ ∈ Set.Icc 0 (FollowerLoadColumn.lastNode ![1]), Real.sin (2 * Real.pi * ξ) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.IsActiveStable",
+          "FollowerLoadColumn.kappa0"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_not_isActiveStable_kappa0",
+        "statement": "¬FollowerLoadColumn.IsActiveStable ![1] ![Real.pi / 4] FollowerLoadColumn.kappa0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.kappaStarActive"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaStarActive_one_ne_zero",
+        "statement": "FollowerLoadColumn.kappaStarActive 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.IsAdmissible",
+          "FollowerLoadColumn.alphaStar"
+        ],
+        "name": "FollowerLoadColumn.Sanity.witness_part2_non_attainment_at_alphaStar",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (β : Fin n → ℝ) (_ : FollowerLoadColumn.IsAdmissible (FollowerLoadColumn.alphaStar n) β), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.prevNode"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_prevNode_fin2_ne_zero",
+        "statement": "FollowerLoadColumn.prevNode ![1, 3] 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.kappaRoot"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaRoot_zero_gt_pi",
+        "statement": "Real.pi < FollowerLoadColumn.kappaRoot 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.kappaRoot"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaRoot_zero_ne_zero",
+        "statement": "FollowerLoadColumn.kappaRoot 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.gapVec"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_gapVec_fin2_ne_one",
+        "statement": "FollowerLoadColumn.gapVec ![1, 3] 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.tridiagT"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_tridiagT_fin1",
+        "statement": "FollowerLoadColumn.tridiagT ![Real.pi / 2] 0 0 = 2 / Real.pi"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.upperBanded"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_upperBanded_fin1",
+        "statement": "FollowerLoadColumn.upperBanded ![Real.pi / 2] 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.Delta1"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_Delta1_zero",
+        "statement": "FollowerLoadColumn.Delta1 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.IsStableMatrix"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_isStableMatrix_one",
+        "statement": "FollowerLoadColumn.IsStableMatrix 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.kappaStarStrict",
+          "FollowerLoadColumn.kappa0"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaStarStrict_one",
+        "statement": "FollowerLoadColumn.kappaStarStrict 1 = FollowerLoadColumn.kappa0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "FollowerLoadColumn.Sanity.witness_part4_first_mass_horizon",
+        "statement": "∃ (n : ℕ) (_ : 1 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.IsActiveStable"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_isActiveStable_tip_merge",
+        "statement": "FollowerLoadColumn.IsActiveStable ![1, 1] ![Real.pi / 4, Real.pi / 4] (Real.pi / 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.IsInterior"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_isInterior_fin2",
+        "statement": "FollowerLoadColumn.IsInterior ![1 / 2, 1] ![Real.pi / 4, Real.pi / 4]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.kappaCritActive"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaCritActive_tip_merge_ne_zero",
+        "statement": "FollowerLoadColumn.kappaCritActive ![1, 1] ![Real.pi / 4, Real.pi / 4] ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.gapVec"
+        ],
+        "name": "FollowerLoadColumn.Sanity.witness_part1_banded_factorization_and_minors",
+        "statement": "∃ (n : ℕ) (hn : 1 ≤ n) (x : Fin n → ℝ) (_ : 0 < x ⟨0, hn⟩) (_ : StrictMono x) (_ : ∀ (j : Fin n) (k : ℕ), 1 ≤ k → FollowerLoadColumn.gapVec x j ≠ ↑k * Real.pi), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.elemSymm"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_elemSymm_zero_ne_one",
+        "statement": "FollowerLoadColumn.elemSymm 0 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.elemSymm"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_elemSymm_one",
+        "statement": "FollowerLoadColumn.elemSymm 1 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.kappaStarActive",
+          "FollowerLoadColumn.kappa0"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaStarActive_one",
+        "statement": "FollowerLoadColumn.kappaStarActive 1 = FollowerLoadColumn.kappa0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.upperBanded"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_upperBanded_fin1_ne_zero",
+        "statement": "FollowerLoadColumn.upperBanded ![Real.pi / 2] 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.alphaStar"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_alphaStar_fin2_zero_ne_one",
+        "statement": "FollowerLoadColumn.alphaStar 2 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.kappaCritStrict",
+          "FollowerLoadColumn.kappa0"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaCritStrict_fin1",
+        "statement": "FollowerLoadColumn.kappaCritStrict ![1] ![Real.pi / 4] = FollowerLoadColumn.kappa0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.IsStableMatrix"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_not_isStableMatrix_zero",
+        "statement": "¬FollowerLoadColumn.IsStableMatrix 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "FollowerLoadColumn.Sanity.witness_part3_universal_upper_bound_and_sandwich",
+        "statement": "∃ (n : ℕ) (_ : 1 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.IsInterior"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_not_isInterior_tip_merge_fin2",
+        "statement": "¬FollowerLoadColumn.IsInterior ![1, 1] ![Real.pi / 4, Real.pi / 4]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.kappaStarInterior",
+          "FollowerLoadColumn.kappa0"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaStarInterior_one",
+        "statement": "FollowerLoadColumn.kappaStarInterior 1 = FollowerLoadColumn.kappa0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.lastNode"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_lastNode_fin1_ne_zero",
+        "statement": "FollowerLoadColumn.lastNode ![1] ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.pFun"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_pFun_pi_div_two",
+        "statement": "FollowerLoadColumn.pFun (Real.pi / 2) = 2 / Real.pi"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.Delta1"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_Delta1_pi_div_two_ne_zero",
+        "statement": "FollowerLoadColumn.Delta1 (Real.pi / 2) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.IsAdmissible"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_not_isAdmissible_out_of_range",
+        "statement": "¬FollowerLoadColumn.IsAdmissible ![2, 1] ![Real.pi / 4, Real.pi / 4]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.IsStableMatrix"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_not_isStableMatrix_jordan_block",
+        "statement": "¬FollowerLoadColumn.IsStableMatrix !![1, 1; 0, 1]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.pFun"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_pFun_pi_div_two_ne_zero",
+        "statement": "FollowerLoadColumn.pFun (Real.pi / 2) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.kappaCritActive",
+          "FollowerLoadColumn.kappa0"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_kappaCritActive_tip_merge",
+        "statement": "FollowerLoadColumn.kappaCritActive ![1, 1] ![Real.pi / 4, Real.pi / 4] = FollowerLoadColumn.kappa0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.InVariationalSpace"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_not_inVariationalSpace_const_one",
+        "statement": "¬FollowerLoadColumn.InVariationalSpace ![1] (fun (x : ℝ) => 1) fun (x : ℝ) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FollowerLoadColumn.IsReducedConfig"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_isReducedConfig_tip_merge",
+        "statement": "FollowerLoadColumn.IsReducedConfig ![1, 1] ![Real.pi / 4, Real.pi / 4] ![1] ![Real.pi / 4] 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FollowerLoadColumn.quadForm"
+        ],
+        "name": "FollowerLoadColumn.Sanity.sanity_quadForm_unit_ne_zero",
+        "statement": "(FollowerLoadColumn.quadForm 1 (fun (x : ℝ) => 0) fun (x : ℝ) => 1) ≠ 0"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "FollowerLoadColumn.Sanity.sanity_Delta1_zero",
+        "FollowerLoadColumn.Sanity.sanity_alphaStar_fin2_last",
+        "FollowerLoadColumn.Sanity.sanity_boundary_tip_merge_fin2",
+        "FollowerLoadColumn.Sanity.sanity_deltaMat_zero",
+        "FollowerLoadColumn.Sanity.sanity_elemSymm_one",
+        "FollowerLoadColumn.Sanity.sanity_gapVec_prefixSum_fin2",
+        "FollowerLoadColumn.Sanity.sanity_inVariationalSpace_nontrivial",
+        "FollowerLoadColumn.Sanity.sanity_influenceMat_zero",
+        "FollowerLoadColumn.Sanity.sanity_isActiveStable_tip_merge",
+        "FollowerLoadColumn.Sanity.sanity_isInterior_fin2",
+        "FollowerLoadColumn.Sanity.sanity_isReducedConfig_tip_merge",
+        "FollowerLoadColumn.Sanity.sanity_isStableMatrix_one",
+        "FollowerLoadColumn.Sanity.sanity_kappa0_pos",
+        "FollowerLoadColumn.Sanity.sanity_kappaCritActive_tip_merge",
+        "FollowerLoadColumn.Sanity.sanity_kappaCritStrict_fin1",
+        "FollowerLoadColumn.Sanity.sanity_kappaRoot_zero_gt_pi",
+        "FollowerLoadColumn.Sanity.sanity_kappaStarActive_one",
+        "FollowerLoadColumn.Sanity.sanity_kappaStarInterior_one",
+        "FollowerLoadColumn.Sanity.sanity_kappaStarStrict_one",
+        "FollowerLoadColumn.Sanity.sanity_lastNode_fin1",
+        "FollowerLoadColumn.Sanity.sanity_lowerBanded_fin1",
+        "FollowerLoadColumn.Sanity.sanity_pFun_pi_div_two",
+        "FollowerLoadColumn.Sanity.sanity_prevNode_fin2",
+        "FollowerLoadColumn.Sanity.sanity_qFun_pi_div_two",
+        "FollowerLoadColumn.Sanity.sanity_quadForm_zero",
+        "FollowerLoadColumn.Sanity.sanity_tridiagT_fin1",
+        "FollowerLoadColumn.Sanity.sanity_upperBanded_fin1"
+      ],
+      "negative": [
+        "FollowerLoadColumn.Sanity.sanity_Delta1_pi_div_two_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_alphaStar_fin2_zero_ne_one",
+        "FollowerLoadColumn.Sanity.sanity_deltaMat_pi_div_two_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_elemSymm_zero_ne_one",
+        "FollowerLoadColumn.Sanity.sanity_gapVec_fin2_ne_one",
+        "FollowerLoadColumn.Sanity.sanity_influenceMat_pi_div_two_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_kappa0_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_kappaCritActive_tip_merge_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_kappaCritStrict_tip_merge_ne_kappa0",
+        "FollowerLoadColumn.Sanity.sanity_kappaRoot_zero_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_kappaStarActive_one_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_kappaStarInterior_one_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_kappaStarStrict_one_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_lastNode_fin1_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_lowerBanded_fin1_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_not_inVariationalSpace_const_one",
+        "FollowerLoadColumn.Sanity.sanity_not_isActiveStable_kappa0",
+        "FollowerLoadColumn.Sanity.sanity_not_isAdmissible_out_of_range",
+        "FollowerLoadColumn.Sanity.sanity_not_isInterior_tip_merge_fin2",
+        "FollowerLoadColumn.Sanity.sanity_not_isReducedConfig_wrong_scale",
+        "FollowerLoadColumn.Sanity.sanity_not_isStableMatrix_jordan_block",
+        "FollowerLoadColumn.Sanity.sanity_not_isStableMatrix_zero",
+        "FollowerLoadColumn.Sanity.sanity_pFun_pi_div_two_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_prefixSum_fin2_ne_two",
+        "FollowerLoadColumn.Sanity.sanity_prevNode_fin2_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_qFun_pi_div_two_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_quadForm_unit_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_tridiagT_fin1_ne_zero",
+        "FollowerLoadColumn.Sanity.sanity_upperBanded_fin1_ne_zero"
+      ]
+    }
+  },
+  "omitted_internal_source_files": 1
+}

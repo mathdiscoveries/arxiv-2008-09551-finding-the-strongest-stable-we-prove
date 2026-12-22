@@ -1,0 +1,168 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Exact Supremal Stability Load for n <= 3, Universal O(1) Sandwich, and Sufficient Divergence Horizon for a Massless Column with a Fixed Tip Mass and Relocatable Masses"
+  description: "Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization of partial progress on the Kirillov-Overton supremal stability load conjecture for a massless elastic column with a fixed tip mass and n - 1 relocatable masses under a tip follower load, under the Section 2 physical stability convention (strictly positive, real, semisimple active eigenvalues on (0, kappa_tilde)). Proves all 8 compared theorems: degenerate boundary reduction preserving nonzero Jordan blocks; banded factorization L(h) Delta(x) U(h) = T_n(h) and variational equivalence; box positivity on (0, kappa_0) x (0, pi)^(n-1), fixed-site sequences approaching kappa_0 + (n - 1)pi, and non-attainment at alpha* for n >= 2; universal upper bound kappa_crit <= kappa_{n-1} pinning kappa*(n) within width 3pi/2 - kappa_0 < 0.219 for all n >= 1; sufficient first-mass horizon alpha_1 <= kappa_0 / (kappa_0 + (n - 1)pi); and exact suprema kappa*(1) = kappa_0, kappa*(2) = kappa_0 + pi, kappa*(3) = kappa_0 + 2pi. Unrestricted n >= 4 remains open. Zero sorry in proofs, zero native_decide, standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-2008-09551-finding-the-strongest-stable-we-prove"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.OC", "math.DS", "math.CA"]
+  msc2020: ["74H55", "74P10", "34B05", "49R05"]
+
+sources:
+  - title: "Exact Supremal Stability Load for n <= 3, Universal O(1) Sandwich, and Sufficient Divergence Horizon for a Massless Column with a Fixed Tip Mass and Relocatable Masses"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-2008-09551-finding-the-strongest-stable-we-prove"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-2008-09551-finding-the-strongest-stable-we-prove"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Standalone formalization archive (8 compared theorems; exact supremum proved for n <= 3, universal sandwich and sufficient first-mass horizon proved for all n >= 1; unrestricted n >= 4 remains open). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Finding the strongest stable massless column with a follower load and relocatable concentrated masses"
+    authors:
+      - "Oleg N. Kirillov"
+      - "Michael L. Overton"
+    id: "https://doi.org/10.1093/qjmam/hbab005"
+    type: paper
+    location: "https://arxiv.org/abs/2008.09551"
+    relationship: background
+    author_endorsement: n/a
+    note: "Quart. J. Mech. Appl. Math. 74 (2021), no. 2 (arXiv:2008.09551v2, Zbl 1502.74083); originating posing paper defining eq. (2.11) and conjecturing eqs. (3.12)-(3.13). Note: arXiv abstract metadata uses 'weightless' while the PDF and journal use 'massless'; Section 4.2 prints '1.0776' for '10.776'."
+  - title: "The strongest stable massless column with a follower load and relocatable masses"
+    authors:
+      - "Oleg N. Kirillov"
+      - "Michael L. Overton"
+    id: "https://researchportal.northumbria.ac.uk/en/publications/the-strongest-stable-massless-column-with-a-follower-load-and-rel/"
+    type: paper
+    location: "https://researchportal.northumbria.ac.uk/en/publications/the-strongest-stable-massless-column-with-a-follower-load-and-rel/"
+    relationship: background
+    author_endorsement: n/a
+    note: "ESMC 2025 talk (judged from search snippet only; full text unread)."
+  - title: "Flutter instability in solids and structures, with a view on biomechanics and metamaterials"
+    authors:
+      - "Davide Bigoni"
+      - "Francesco Dal Corso"
+      - "Oleg N. Kirillov"
+      - "Diego Misseroni"
+      - "Giovanni Noselli"
+      - "Andrea Piccolroaz"
+    id: "https://doi.org/10.1098/rspa.2023.0523"
+    type: paper
+    location: "https://doi.org/10.1098/rspa.2023.0523"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences 479 (2023), 20230523; survey of structural flutter instability citing the Kirillov-Overton mass-relocation problem (metadata and abstract checked via Crossref)."
+  - title: "On the stability of elastic structures subjected to follower forces"
+    authors:
+      - "F. Levi"
+      - "A. Carini"
+    id: "https://doi.org/10.1007/s11012-023-01748-0"
+    type: paper
+    location: "https://doi.org/10.1007/s11012-023-01748-0"
+    relationship: background
+    author_endorsement: n/a
+    note: "Meccanica 59 (2024), 183-192 (metadata and abstract checked via Crossref; full text unread); treats a single fixed tip mass."
+  - title: "On the stabilization of matrices and the convergence of linear iterative processes"
+    authors:
+      - "Michael E. Fisher"
+      - "A. T. Fuller"
+    id: "https://zbmath.org/?q=an:0085.33102"
+    type: paper
+    location: "https://zbmath.org/?q=an:0085.33102"
+    relationship: background
+    author_endorsement: n/a
+    note: "Math. Proc. Cambridge Philos. Soc. (1958), 417-425; classical diagonal-stabilization theorem (a real matrix with positive leading principal minors admits a positive diagonal scaling with positive simple eigenvalues). Cited for the pointwise antecedent of the uniform scaling construction in the lower bound; statement taken from the review of Sun (arXiv:2301.01272), original unread."
+  - title: "A gallery of diagonal stability conditions with structured matrices (and review papers)"
+    authors:
+      - "Zhiyong Sun"
+    id: "https://arxiv.org/abs/2301.01272"
+    type: paper
+    location: "https://arxiv.org/abs/2301.01272"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2301.01272v1 (2023), Theorem 2; states the Fisher-Fuller diagonal-stabilization theorem for a fixed real matrix with positive leading principal minors."
+  - title: "Structural optimization of the Ziegler's pendulum: singularities and exact optimal solutions"
+    authors:
+      - "Oleg N. Kirillov"
+    id: "https://doi.org/10.14311/1400"
+    type: paper
+    location: "https://doi.org/10.14311/1400"
+    relationship: background
+    author_endorsement: n/a
+    note: "Related discrete two-link Ziegler pendulum optimization background."
+  - title: "Coupled Contact Problem of Punch Pressure Under Action of Follower Force"
+    authors:
+      - "B. I. Kuz'menko"
+      - "V. S. Plashenko"
+    id: "https://doi.org/10.1007/s10778-024-01287-5"
+    type: paper
+    location: "https://doi.org/10.1007/s10778-024-01287-5"
+    relationship: background
+    author_endorsement: n/a
+    note: "Int. Appl. Mech. (2024); citing contact-mechanics problem under a follower force."
+  - title: "Decimal expansion of smallest positive root of tan(x) = x"
+    authors:
+      - "OEIS Foundation Inc."
+    id: "https://oeis.org/A115365"
+    type: other
+    location: "https://oeis.org/A115365"
+    relationship: background
+    author_endorsement: n/a
+    note: "OEIS sequence A115365 recording the constant kappa_0 = 4.4934094579..."
+
+related_formalizations: []
+
+status:
+  scope: "Formalizes all 8 of 8 compared theorems (P0, T1a, T1b, T2a, T2b, T3, T4, T5) in pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) under the Kirillov-Overton Section 2 physical stability convention on (0, kappa_tilde). Proves exact global suprema kappa*(1) = kappa_0, kappa*(2) = kappa_0 + pi, and kappa*(3) = kappa_0 + 2pi, universal O(1) sandwich [kappa_0 + (n - 1)pi, kappa_{n-1}] inside [kappa_0 + (n - 1)pi, (n + 1/2)pi) of outer width 3pi/2 - kappa_0 < 0.219 for all n >= 1, and sufficient first-mass divergence horizon alpha_1 <= kappa_0 / (kappa_0 + (n - 1)pi) for all n >= 1. All finite numerical inequalities in the n = 3 proof are certified inside the Lean 4 kernel via fixed-point integer interval arithmetic (decide +kernel). Unrestricted global optimality for n >= 4, necessity of limiting parameters along arbitrary optimizing sequences, and simultaneous flutter-divergence approach remain open. Zero sorry in proof modules (Challenge.lean holds 8 intentional Palomar Comparator sorry placeholders), zero native_decide, standard axioms only."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build"
+      prompting_notes: "The human maintainer built and operated the automated discovery and formalization pipeline; AI systems derived the proof, authored the standalone Lean 4 package, and performed automated statement-fidelity checks."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None; all 8 compared theorems formalize the full statements under the Kirillov-Overton Section 2 physical stability convention (exact global supremum for n <= 3, universal all-n sandwich and sufficient first-mass horizon; unrestricted n >= 4 remains open)."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity checks)"
+  notes: "An automated statement-fidelity review recorded in FollowerLoadColumn/fidelity.json mapped and compared all 8 compared theorem statements and all 28 project-local definitions in Challenge.lean against the informal statements, checking quantifiers, stability conventions, boundary reductions, hypothesis-satisfiability witnesses, flagged API signoffs, and calibration tests in FollowerLoadColumn/Sanity.lean. Locally, the Lean 4.35.0 kernel checks FollowerLoadColumn, Solution.lean, Sanity.lean, and the 154 explicitly listed theorem axiom queries in Verify.lean (8 compared theorems plus 146 supporting lemmas) with zero sorry in proofs, zero native_decide, and standard axioms only; Challenge.lean holds 8 intentional Palomar Comparator sorry placeholders, and Palomar Comparator verification of Solution.lean against Challenge.lean runs after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "FollowerLoadColumn"
+  theorems:
+    - name: "degenerate_boundary_reduction"
+      informal: "For n >= 2 and every degenerate admissible boundary configuration (alpha, beta), there is a unique reduced interior configuration (alpha_r, beta_r) of size 1 <= m < n and merged tip-mass scale s >= 1 such that charpoly(M) = X^(n-m) charpoly(s M_r), all nonzero Jordan block dimensions agree for every kappa > 0, kappa_crit_active(alpha, beta) = kappa_crit_strict(alpha_r, beta_r), and kappa_crit_strict(alpha, beta) = 0."
+    - name: "part1_banded_factorization_and_minors"
+      informal: "For every n >= 1 and 0 < x_1 < ... < x_n with gaps h_j = x_j - x_{j-1} not in pi Z_{>0}, L(h) Delta(x) U(h) = T_n(h) and every leading k x k minor satisfies det Delta(x_1,...,x_k) = (prod_{j=1}^k h_j sin h_j) det T_k(h_1,...,h_k)."
+    - name: "part1_variational_equivalence"
+      informal: "For every n >= 1 and 0 < x_1 < ... < x_n (with no gap restriction), det Delta(t x) > 0 for all t in (0, 1] if and only if quadForm(w, w') > 0 for every nonzero w in InVariationalSpace(x)."
+    - name: "part2_det_pos_and_lower_bound"
+      informal: "det Delta(prefixSum h) > 0 on (0, kappa_0) x (0, pi)^(n-1); kappa_crit = kappa_0 for n = 1; for every n >= 2 and eta in (0, kappa_0 + (n - 1)pi), fixing alpha = alpha* with beta_j(eps) = arctan(eps^-(n-j)) yields n distinct real positive eigenvalues on (0, kappa_0 + (n - 1)pi - eta] for all small eps > 0; hence kappa_0 + (n - 1)pi <= kappaStarInterior(n)."
+    - name: "part2_non_attainment_at_alphaStar"
+      informal: "For every n >= 2 and admissible (alpha*, beta), if (alpha*, beta) is interior then at kappa = kappa_0 + (n - 1)pi one has e_n(M) = 0 and e_{n-1}(M) = (prod_{j=2}^{n-1} tan beta_j) pi^(n-1) cos kappa_0 < 0; and for all admissible beta, both kappaCritStrict(alpha*, beta) and kappaCritActive(alpha*, beta) are strictly less than kappa_0 + (n - 1)pi."
+    - name: "part3_universal_upper_bound_and_sandwich"
+      informal: "For every n >= 1 and admissible (alpha, beta), kappaCritStrict and kappaCritActive are at most kappa_{n-1}; for n >= 2 every boundary configuration satisfies kappaCritActive < (n - 1/2)pi < kappa_0 + (n - 1)pi; all three suprema coincide; and kappa_0 + (n - 1)pi <= kappaStarActive(n) <= kappa_{n-1} < (n + 1/2)pi with 3pi/2 - kappa_0 < 0.219."
+    - name: "part4_first_mass_horizon"
+      informal: "For every n >= 1 and strictly increasing 0 < alpha_1 < ... < alpha_n = 1 with alpha_1 <= alpha*_1, there exists nu in (0, kappa_0 + (n - 1)pi] with det Delta(nu alpha) = 0 (strictly less than kappa_0 + (n - 1)pi when alpha != alpha*), and for all admissible (alpha, beta) with alpha_1 <= alpha*_1 both kappaCritActive and kappaCritStrict are at most kappa_0 + (n - 1)pi (strictly when alpha != alpha* or n >= 2)."
+    - name: "part5_first_mass_horizon_and_exact_supremum_le_three"
+      informal: "For n in {1, 2, 3} and every interior (alpha, beta), strict positivity of e_k(M(alpha, beta, nu)) for all 1 <= k <= n and nu in (0, kappa] forces alpha_1 kappa < kappa_0; hence alpha_1 kappaCritStrict(alpha, beta) <= kappa_0, and kappa*(1) = kappa_0, kappa*(2) = kappa_0 + pi, kappa*(3) = kappa_0 + 2pi across active-mode, strict, and interior suprema."

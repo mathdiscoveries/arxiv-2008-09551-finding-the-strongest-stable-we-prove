@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FollowerLoadColumn.degenerate_boundary_reduction",
+    "FollowerLoadColumn.part1_banded_factorization_and_minors",
+    "FollowerLoadColumn.part1_variational_equivalence",
+    "FollowerLoadColumn.part2_det_pos_and_lower_bound",
+    "FollowerLoadColumn.part2_non_attainment_at_alphaStar",
+    "FollowerLoadColumn.part3_universal_upper_bound_and_sandwich",
+    "FollowerLoadColumn.part4_first_mass_horizon",
+    "FollowerLoadColumn.part5_first_mass_horizon_and_exact_supremum_le_three"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}
