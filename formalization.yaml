@@ -98,14 +98,14 @@ sources:
     note: "Related discrete two-link Ziegler pendulum optimization background."
   - title: "Coupled Contact Problem of Punch Pressure Under Action of Follower Force"
     authors:
-      - "B. I. Kuz'menko"
-      - "V. S. Plashenko"
+      - "V. I. Kuz'menko"
+      - "S. O. Plashenko"
     id: "https://doi.org/10.1007/s10778-024-01287-5"
     type: paper
     location: "https://doi.org/10.1007/s10778-024-01287-5"
     relationship: background
     author_endorsement: n/a
-    note: "Int. Appl. Mech. (2024); citing contact-mechanics problem under a follower force."
+    note: "International Applied Mechanics 60 (2024), 341-348; citing contact-mechanics problem under a follower force."
   - title: "Decimal expansion of smallest positive root of tan(x) = x"
     authors:
       - "OEIS Foundation Inc."

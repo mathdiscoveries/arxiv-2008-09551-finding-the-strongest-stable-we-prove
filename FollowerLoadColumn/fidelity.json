@@ -1,5 +1,6 @@
 {
   "schema_version": 2,
+  "discipline": "control-opt",
   "sources_sha256": "437e8bb90a8bac8ae0281e545285a00645e55bbf505a8748d78c6487528b35df",
   "scope": {
     "axiom_reports": 154,
@@ -185,7 +186,7 @@
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "Arguments κ α include κ at the tip. Right multiplication weights column j by tan βⱼ and gives tip weight 1."
+      "notes": "The arguments passed to deltaMat are κ αᵢ, so a site with αᵢ = 1 gives the argument κ. Right multiplication weights column j by tan βⱼ, which is 1 when βⱼ = π/4. Nothing is assumed about α, β or κ."
     },
     {
       "decl": "FollowerLoadColumn.elemSymm",
@@ -218,7 +219,7 @@
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "The image lists distinct positive sites carrying positive mass. The sum counts indices, including duplicates. The reduced tip tangent is 1, fixing s to the merged tip weight. Strict order and injective tangent fix all remaining data."
+      "notes": "The image condition says that the values of αr are exactly the distinct positive sites αᵢ with tan βᵢ > 0. The sum counts indices, including duplicates. If some reduced tangent tan(βr r) equals 1, then s is the merged weight at that site; if m = 0, the last condition is vacuous and does not fix s. For given αr and s, it determines every tan(βr r)."
     },
     {
       "decl": "FollowerLoadColumn.IsActiveStable",
@@ -229,7 +230,7 @@
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "The original unit tip forces m ≥ 1. Existence and uniqueness fix the same reduction at every load, including the identity reduction in the interior. Positive scaling preserves stability. A zero in the reduced spectrum still fails."
+      "notes": "Some reduction of (α, β) in the sense of IsReducedConfig has a stable influence matrix at load κ. The reduction conditions do not involve κ. The factor s does not enter the tested matrix; positive scaling preserves stability. A zero in the reduced spectrum still fails. Nothing is assumed about α and β: m = 0 is not excluded, and the property is false when no reduction exists."
     },
     {
       "decl": "FollowerLoadColumn.kappaCritStrict",
@@ -251,7 +252,7 @@
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "The same open interval uses the normalized grouped system. Only the structural null coordinates disappear. No stability test at the right endpoint enters the supremum."
+      "notes": "The supremum of the t ≥ 0 for which IsActiveStable holds at every load κ in the open interval (0, t). No stability test at the right endpoint κ = t enters. Nothing is assumed about α and β: if IsActiveStable fails at every positive load, for instance because no reduced system exists, the value is 0. Lean's real supremum is also 0 if the set is unbounded."
     },
     {
       "decl": "FollowerLoadColumn.kappaStarInterior",
@@ -394,7 +395,7 @@
         "definition"
       ],
       "fidelity": "exact",
-      "notes": "An L² primitive anchored at zero is precisely the absolutely continuous representative of a left-zero H¹ class. Each interval mean vanishes. Continuity makes a nonzero point equivalent to a nonzero class, regardless of extension outside the segment."
+      "notes": ""
     },
     {
       "decl": "FollowerLoadColumn.quadForm",
