@@ -1,0 +1,556 @@
+{
+  "checks": [
+    {
+      "detail": "k_m in ((m+1)pi,(m+3/2)pi)",
+      "name": "kappa_brackets",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_below_219",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c0_closed_form",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sandwich_n1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sandwich_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sandwich_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sandwich_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sandwich_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sandwich_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sandwich_n7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sandwich_n8",
+      "ok": true
+    },
+    {
+      "detail": "w_n = (3pi/2 - kappa0) - arctan(1/kappa_{n-1})",
+      "name": "width_identity_n1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_below_const_n1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_increasing_n1",
+      "ok": true
+    },
+    {
+      "detail": "w_n = (3pi/2 - kappa0) - arctan(1/kappa_{n-1})",
+      "name": "width_identity_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_below_const_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_increasing_n2",
+      "ok": true
+    },
+    {
+      "detail": "w_n = (3pi/2 - kappa0) - arctan(1/kappa_{n-1})",
+      "name": "width_identity_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_below_const_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_increasing_n3",
+      "ok": true
+    },
+    {
+      "detail": "w_n = (3pi/2 - kappa0) - arctan(1/kappa_{n-1})",
+      "name": "width_identity_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_below_const_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_increasing_n4",
+      "ok": true
+    },
+    {
+      "detail": "scaled residual within 0.05 of -2/3",
+      "name": "asym_scaled_close_n4",
+      "ok": true
+    },
+    {
+      "detail": "w_n = (3pi/2 - kappa0) - arctan(1/kappa_{n-1})",
+      "name": "width_identity_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_below_const_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_increasing_n5",
+      "ok": true
+    },
+    {
+      "detail": "w_n = (3pi/2 - kappa0) - arctan(1/kappa_{n-1})",
+      "name": "width_identity_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_below_const_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_increasing_n6",
+      "ok": true
+    },
+    {
+      "detail": "w_n = (3pi/2 - kappa0) - arctan(1/kappa_{n-1})",
+      "name": "width_identity_n7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_below_const_n7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_increasing_n7",
+      "ok": true
+    },
+    {
+      "detail": "w_n = (3pi/2 - kappa0) - arctan(1/kappa_{n-1})",
+      "name": "width_identity_n8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_below_const_n8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_increasing_n8",
+      "ok": true
+    },
+    {
+      "detail": "scaled residual within 0.05 of -2/3",
+      "name": "asym_scaled_close_n8",
+      "ok": true
+    },
+    {
+      "detail": "40-digit determinant-zero corroboration at x* for n = 3",
+      "name": "extremal_det_zero_n3",
+      "ok": true
+    },
+    {
+      "detail": "L Delta U = T",
+      "name": "factorization_residual",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "boundary_reduction_spectrum",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "det_zero_n2",
+      "ok": true
+    },
+    {
+      "detail": "e_{n-1} formula",
+      "name": "e_nminus1_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "e_nminus1_negative_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "det_zero_n3",
+      "ok": true
+    },
+    {
+      "detail": "e_{n-1} formula",
+      "name": "e_nminus1_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "e_nminus1_negative_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "det_zero_n4",
+      "ok": true
+    },
+    {
+      "detail": "e_{n-1} formula",
+      "name": "e_nminus1_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "e_nminus1_negative_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "det_zero_n5",
+      "ok": true
+    },
+    {
+      "detail": "e_{n-1} formula",
+      "name": "e_nminus1_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "e_nminus1_negative_n5",
+      "ok": true
+    },
+    {
+      "detail": "zero is the middle eigenvalue at kappa0 + 2*pi",
+      "name": "endpoint_signs_e1",
+      "ok": true
+    },
+    {
+      "detail": "zero is the middle eigenvalue at kappa0 + 2*pi",
+      "name": "endpoint_signs_e3",
+      "ok": true
+    },
+    {
+      "detail": "real positive spectrum on grid",
+      "name": "witness_n2",
+      "ok": true
+    },
+    {
+      "detail": "real positive spectrum on grid",
+      "name": "witness_n3",
+      "ok": true
+    },
+    {
+      "detail": "real positive spectrum on grid",
+      "name": "witness_n4",
+      "ok": true
+    },
+    {
+      "detail": "sampled critical loads respect the proved bounds up to the grid step",
+      "name": "sample_bound_n2",
+      "ok": true
+    },
+    {
+      "detail": "sampled critical loads respect the proved bounds up to the grid step",
+      "name": "sample_bound_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "phi_gap",
+      "ok": true
+    },
+    {
+      "detail": "staircase ratio bound below 2.20",
+      "name": "stair_ratio_1",
+      "ok": true
+    },
+    {
+      "detail": "staircase Phi separation margin positive",
+      "name": "stair_phi_1",
+      "ok": true
+    },
+    {
+      "detail": "staircase ratio bound below 2.20",
+      "name": "stair_ratio_2",
+      "ok": true
+    },
+    {
+      "detail": "staircase Phi separation margin positive",
+      "name": "stair_phi_2",
+      "ok": true
+    },
+    {
+      "detail": "staircase ratio bound below 2.20",
+      "name": "stair_ratio_3",
+      "ok": true
+    },
+    {
+      "detail": "staircase Phi separation margin positive",
+      "name": "stair_phi_3",
+      "ok": true
+    },
+    {
+      "detail": "staircase ratio bound below 2.20",
+      "name": "stair_ratio_4",
+      "ok": true
+    },
+    {
+      "detail": "staircase Phi separation margin positive",
+      "name": "stair_phi_4",
+      "ok": true
+    },
+    {
+      "detail": "staircase ratio bound below 2.20",
+      "name": "stair_ratio_5",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "sandwich_rows": "1 & 4.4934 & 4.4935 & $0$ (exact) \\\\\n2 & 7.6350 & 7.7253 & 0.0903 \\\\\n3 & 10.7765 & 10.9042 & 0.1276 \\\\\n4 & 13.9181 & 14.0662 & 0.1481 \\\\\n5 & 17.0597 & 17.2208 & 0.1610 \\\\\n6 & 20.2013 & 20.3714 & 0.1700 \\\\\n7 & 23.3429 & 23.5195 & 0.1765 \\\\\n8 & 26.4845 & 26.6661 & 0.1815 \\\\",
+    "staircase_rows": "10.610 & 10.700 & 7.535 & 2.1677 & 0.1062 \\\\\n10.700 & 10.739 & 7.594 & 2.1915 & 0.2671 \\\\\n10.739 & 10.760 & 7.619 & 2.1937 & 1.2230 \\\\\n10.760 & 10.770 & 7.630 & 2.1385 & 11.2223 \\\\\n10.770 & $\\kz+2\\pi$ & $\\kz+\\pi$ & 2.1016 & --- \\\\",
+    "witness_rows": "2 & 7.1350 & 120 \\\\\n3 & 10.2765 & 120 \\\\\n4 & 13.4181 & 120 \\\\"
+  },
+  "values": {
+    "asym_scaled_n4": {
+      "auxiliary": false,
+      "key": "asym_scaled_n4",
+      "note": "a_n^3 (kappa_{n-1} - a_n + 1/a_n), tends to -2/3",
+      "ratio": null,
+      "raw": "-0.6710381709010955",
+      "tex": "-0.671",
+      "word": null
+    },
+    "asym_scaled_n8": {
+      "auxiliary": false,
+      "key": "asym_scaled_n8",
+      "note": "a_n^3 (kappa_{n-1} - a_n + 1/a_n), tends to -2/3",
+      "ratio": null,
+      "raw": "-0.6678847948358939",
+      "tex": "-0.668",
+      "word": null
+    },
+    "c0_value": {
+      "auxiliary": false,
+      "key": "c0_value",
+      "note": "2-2cos k0 - k0 sin k0",
+      "ratio": null,
+      "raw": "6.820572476962922",
+      "tex": "6.820572",
+      "word": null
+    },
+    "cos_kappa0": {
+      "auxiliary": false,
+      "key": "cos_kappa0",
+      "note": "cos kappa0 < 0",
+      "ratio": null,
+      "raw": "-0.21723362821122166",
+      "tex": "-0.217234",
+      "word": null
+    },
+    "factor_trials": {
+      "auxiliary": false,
+      "key": "factor_trials",
+      "note": "random banded-factorization tests",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    },
+    "kappa0": {
+      "auxiliary": false,
+      "key": "kappa0",
+      "note": "smallest positive root of tan x = x",
+      "ratio": null,
+      "raw": "4.493409457909064",
+      "tex": "4.493409",
+      "word": null
+    },
+    "kappa1": {
+      "auxiliary": false,
+      "key": "kappa1",
+      "note": "second positive root of tan x = x",
+      "ratio": null,
+      "raw": "7.725251836937707",
+      "tex": "7.725252",
+      "word": null
+    },
+    "kappa2": {
+      "auxiliary": false,
+      "key": "kappa2",
+      "note": "third positive root of tan x = x",
+      "ratio": null,
+      "raw": "10.904121659428899",
+      "tex": "10.904122",
+      "word": null
+    },
+    "n2_gap": {
+      "auxiliary": false,
+      "key": "n2_gap",
+      "note": "kappa1 - kappa0 - pi",
+      "ratio": null,
+      "raw": "0.09024972543884975",
+      "tex": "0.090",
+      "word": null
+    },
+    "phi_cut": {
+      "auxiliary": false,
+      "key": "phi_cut",
+      "note": "Phi(10.61-kappa0)",
+      "ratio": null,
+      "raw": "3.020597067570662",
+      "tex": "3.02060",
+      "word": null
+    },
+    "phi_star": {
+      "auxiliary": false,
+      "key": "phi_star",
+      "note": "Phi(y_*)",
+      "ratio": null,
+      "raw": "3.104663057878753",
+      "tex": "3.10466",
+      "word": null
+    },
+    "sample_count_n2": {
+      "auxiliary": false,
+      "key": "sample_count_n2",
+      "note": "random configurations",
+      "ratio": null,
+      "raw": "300",
+      "tex": "300",
+      "word": "three hundred"
+    },
+    "sample_count_n3": {
+      "auxiliary": false,
+      "key": "sample_count_n3",
+      "note": "random configurations",
+      "ratio": null,
+      "raw": "300",
+      "tex": "300",
+      "word": "three hundred"
+    },
+    "sample_max_horizon_n2": {
+      "auxiliary": false,
+      "key": "sample_max_horizon_n2",
+      "note": "max alpha1*kcrit/kappa0 over samples",
+      "ratio": null,
+      "raw": "0.9965914669397681",
+      "tex": "0.997",
+      "word": null
+    },
+    "sample_max_horizon_n3": {
+      "auxiliary": false,
+      "key": "sample_max_horizon_n3",
+      "note": "max alpha1*kcrit/kappa0 over samples",
+      "ratio": null,
+      "raw": "0.9703587595841092",
+      "tex": "0.970",
+      "word": null
+    },
+    "sample_max_ratio_n2": {
+      "auxiliary": false,
+      "key": "sample_max_ratio_n2",
+      "note": "max kcrit/(kappa0+(n-1)pi) over samples",
+      "ratio": null,
+      "raw": "0.9927960581155447",
+      "tex": "0.993",
+      "word": null
+    },
+    "sample_max_ratio_n3": {
+      "auxiliary": false,
+      "key": "sample_max_ratio_n3",
+      "note": "max kcrit/(kappa0+(n-1)pi) over samples",
+      "ratio": null,
+      "raw": "0.7683317578966048",
+      "tex": "0.768",
+      "word": null
+    },
+    "sandwich_nmax": {
+      "auxiliary": false,
+      "key": "sandwich_nmax",
+      "note": "largest n in the sandwich table",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "sandwich_width": {
+      "auxiliary": false,
+      "key": "sandwich_width",
+      "note": "3pi/2 - kappa0",
+      "ratio": null,
+      "raw": "0.2189795224756257",
+      "tex": "0.21898",
+      "word": null
+    },
+    "table_rows": {
+      "auxiliary": false,
+      "key": "table_rows",
+      "note": "rows in the sandwich table",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "witness_eps": {
+      "auxiliary": false,
+      "key": "witness_eps",
+      "note": "epsilon = 10^-witness_eps",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "y_star": {
+      "auxiliary": false,
+      "key": "y_star",
+      "note": "minimizer of Phi on (0,pi)",
+      "ratio": null,
+      "raw": "2.5535658092510065",
+      "tex": "2.55357",
+      "word": null
+    }
+  }
+}
