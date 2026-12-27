@@ -30,10 +30,10 @@ sources:
       - "Michael L. Overton"
     id: "https://doi.org/10.1093/qjmam/hbab005"
     type: paper
-    location: "https://arxiv.org/abs/2008.09551"
-    relationship: background
+    location: "arXiv:2008.09551v2, Sections 2 and 3, equations (2.11), (3.3), (3.7), (3.9)-(3.13)"
+    relationship: adapts
     author_endorsement: n/a
-    note: "Quart. J. Mech. Appl. Math. 74 (2021), no. 2 (arXiv:2008.09551v2, Zbl 1502.74083); originating posing paper defining eq. (2.11), deriving the n = 2 optimal first-mass site alpha_1* = kappa_0/(kappa_0 + pi) (eq. (3.9)) with load kappa_0 + pi, and conjecturing eqs. (3.12)-(3.13); the n = 1 critical load kappa_0 is elementary, and this package proves the n = 1, n = 2 and n = 3 suprema, the n = 2 case as the supremum over all two-mass configurations, which the searches logged with the paper did not find proved earlier. Note: arXiv abstract metadata uses 'weightless' while the PDF and journal use 'massless'; Section 4.2 prints '1.0776' for '10.776'."
+    note: "Quart. J. Mech. Appl. Math. 74 (2021), no. 2 (arXiv:2008.09551v2, Zbl 1502.74083); source of the model, of the influence coefficients (2.11), and of the conjecture, eqs. (3.12)-(3.13). For n = 2 its Section 3 proposes an analytical solution: the boundaries (3.3) and (3.7) meet at the first-mass site alpha_1* = kappa_0/(kappa_0 + pi) and the load kappa_0 + pi (eqs. (3.9)-(3.13)). part5_first_mass_horizon_and_exact_supremum_le_three takes up this case and proves that kappa_0 + pi is the supremum; the n = 1 critical load kappa_0 is elementary, and this package proves the n = 1, n = 2 and n = 3 suprema, the n = 2 case as the supremum over all two-mass configurations, which the searches logged with the paper did not find proved earlier. Note: arXiv abstract metadata uses 'weightless' while the PDF and journal use 'massless'; Section 4.2 prints '1.0776' for '10.776'."
   - title: "The strongest stable massless column with a follower load and relocatable masses"
     authors:
       - "Oleg N. Kirillov"
