@@ -87,7 +87,7 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "arXiv:2301.01272v1 (2023), Theorem 2; states the Fisher-Fuller diagonal-stabilization theorem for a fixed real matrix with positive leading principal minors."
-  - title: "Structural optimization of the Ziegler's pendulum: singularities and exact optimal solutions"
+  - title: "Singularities in Structural Optimization of the Ziegler Pendulum"
     authors:
       - "Oleg N. Kirillov"
     id: "https://doi.org/10.14311/1400"
@@ -95,7 +95,7 @@ sources:
     location: "https://doi.org/10.14311/1400"
     relationship: background
     author_endorsement: n/a
-    note: "Related discrete two-link Ziegler pendulum optimization background."
+    note: "Acta Polytechnica 51 (2011), no. 4 (metadata and abstract checked via Crossref; full text unread); optimal mass distribution in a classical Ziegler pendulum, a different model."
   - title: "Coupled Contact Problem of Punch Pressure Under Action of Follower Force"
     authors:
       - "V. I. Kuz'menko"
