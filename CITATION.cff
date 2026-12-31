@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Exact Supremal Stability Load for n <= 3, Universal O(1) Sandwich, and Sufficient Divergence Horizon for a Massless Column with a Fixed Tip Mass and Relocatable Masses (Lean 4 Formalization)"
+title: "Supremal Follower Load with a Fixed Tip Mass (n<=3 & All-n Bounds)"
 message: "If you use this formalization, please cite it as below."
 type: software
 authors:

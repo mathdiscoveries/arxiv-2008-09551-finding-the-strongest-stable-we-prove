@@ -1,4 +1,4 @@
-# Exact Supremal Stability Load for $n \le 3$, Universal $O(1)$ Sandwich, and Sufficient Divergence Horizon for a Massless Column with a Fixed Tip Mass and Relocatable Masses (Lean 4)
+# Supremal Follower Load with a Fixed Tip Mass (n<=3 & All-n Bounds) (Lean 4)
 
 Pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization of partial progress on the Kirillov–Overton supremal stability load conjecture (`arXiv:2008.09551v2` / QJMAM 2021) for a massless elastic column with a fixed tip mass and $n - 1$ relocatable concentrated masses under a tip follower load. Let $\kappa_0 \approx 4.4934$ denote the smallest positive root of $\Delta_1(x) = \sin x - x \cos x$, and more generally $\kappa_m \in ((m + 1)\pi, (m + \tfrac{3}{2})\pi)$ its $(m+1)$-st positive root. Stability is formulated under the Kirillov–Overton Section 2 physical convention on the open load interval $(0, \tilde{\kappa})$ requiring all active eigenvalues of the influence matrix $\mathbf{M}(\alpha, \beta, \kappa) = \Delta(\kappa \alpha)\operatorname{diag}(\tan \beta)$ to be real, strictly positive, and semisimple. This package proves all 8 compared theorems:
 
